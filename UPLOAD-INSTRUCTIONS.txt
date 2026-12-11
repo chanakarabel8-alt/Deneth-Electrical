@@ -1,0 +1,8 @@
+DENETH ELECTRICAL WEBSITE UPDATE
+
+Upload these two files to the ROOT of your existing GitHub repository:
+1. index.html (replace the existing index.html)
+2. deneth-logo-transparent.png (add or replace the existing logo file)
+
+Do NOT delete the gallery folder. The updated page continues to use your existing gallery image paths.
+After uploading, commit the changes to the main branch. Your existing GitHub Pages URL should remain unchanged.
