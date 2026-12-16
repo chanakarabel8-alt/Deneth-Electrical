@@ -1,0 +1,58 @@
+[
+  {
+    "file": "IMG_20230111_153450.jpg",
+    "title_si": "විදුලි පැනල් වැඩ",
+    "title_en": "Electrical Panel Work",
+    "description_si": "විදුලි බෙදාහැරීමේ පුවරු සවිකිරීම හා පරීක්ෂාව.",
+    "description_en": "Electrical distribution board installation and inspection."
+  },
+  {
+    "file": "20250326_201633.jpg",
+    "title_si": "පැනල් කේබල් සැකසීම",
+    "title_en": "Panel Cable Arrangement",
+    "description_si": "පිළිවෙළට සිදුකළ කේබල් සම්බන්ධතා හා සැකසීම.",
+    "description_en": "Neat cable routing and panel connections."
+  },
+  {
+    "file": "20250522_114711.jpg",
+    "title_si": "Control Panel ස්ථාපනය",
+    "title_en": "Control Panel Installation",
+    "description_si": "Control Panel wiring සහ ස්ථාපන කටයුතු.",
+    "description_en": "Control panel wiring and installation."
+  },
+  {
+    "file": "20250707_125248.jpg",
+    "title_si": "විදුලි කේබල් සවිකිරීම",
+    "title_en": "Electrical Cable Installation",
+    "description_si": "විදුලි කේබල් ඇදීම හා සවිකිරීම.",
+    "description_en": "Electrical cable routing and installation."
+  },
+  {
+    "file": "deneth-electrical-equipment-wiring.jpg",
+    "title_si": "විදුලි උපකරණ Wiring",
+    "title_en": "Electrical Equipment Wiring",
+    "description_si": "විදුලි උපකරණවල terminal wiring හා සම්බන්ධතා.",
+    "description_en": "Equipment terminal wiring and cable connections."
+  },
+  {
+    "file": "deneth-control-panel.jpg",
+    "title_si": "විදුලි Control Panel",
+    "title_en": "Electrical Control Panel",
+    "description_si": "Control Panel wiring සහ component සැකසීම.",
+    "description_en": "Control panel wiring and component layout."
+  },
+  {
+    "file": "deneth-tree-lighting-night.jpg",
+    "title_si": "අලංකාර LED ආලෝකකරණය",
+    "title_en": "Decorative Tree Lighting",
+    "description_si": "රාත්‍රී කාලයට අලංකාර LED ආලෝකකරණ ස්ථාපනය.",
+    "description_en": "Warm LED decorative lighting installation."
+  },
+  {
+    "file": "deneth-garden-decorative-lighting.jpg",
+    "title_si": "උද්‍යාන හා පිටත ආලෝකකරණය",
+    "title_en": "Garden & Outdoor Lighting",
+    "description_si": "පිටත පරිසරය සඳහා අලංකාර ආලෝකකරණය.",
+    "description_en": "Outdoor decorative lighting installation."
+  }
+]
