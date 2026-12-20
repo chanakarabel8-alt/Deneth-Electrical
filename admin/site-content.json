@@ -66,7 +66,11 @@
     "headingSi": "ඔබේ විදුලි අවශ්‍යතාවලට විශ්වාසනීය විසඳුමක්!",
     "descriptionSi": "නිවාස සහ ව්‍යාපාරික ස්ථාන සඳහා නව විදුලි ස්ථාපන, Wiring, CCTV, දෝෂ පරීක්ෂා කිරීම සහ නඩත්තු සේවා. Colombo & Galle Areas.",
     "primaryButtonSi": "දැන් අමතන්න",
-    "secondaryButtonSi": "WhatsApp පණිවිඩයක්"
+    "secondaryButtonSi": "WhatsApp පණිවිඩයක්",
+    "headingEn": "Reliable Solutions for All Your Electrical Needs!",
+    "descriptionEn": "Professional electrical services for homes and businesses, including new electrical installations, house wiring, electrical modifications, CCTV installations, fault inspections, repairs and maintenance services across Colombo and Galle.",
+    "primaryButtonEn": "Call Now",
+    "secondaryButtonEn": "Send a WhatsApp Message"
   },
   "sections": [
     {
@@ -74,53 +78,64 @@
       "enabled": true,
       "titleSi": "නිවාස විදුලි වැඩ",
       "titleEn": "Home Electrical Work",
-      "descriptionSi": "නිවාස විදුලි පද්ධති, Wiring, Lighting සහ Electrical Panel සේවා."
+      "descriptionSi": "නිවාස විදුලි පද්ධති, Wiring, Lighting සහ Electrical Panel සේවා.",
+      "descriptionEn": "Professional electrical work for new homes and buildings, including house wiring, lighting installations, electrical panels and electrical modifications."
     },
     {
       "id": "services",
       "enabled": true,
       "titleSi": "නව විදුලි වැඩ",
       "titleEn": "New Electrical Work",
-      "descriptionSi": "නව ස්ථාපන, නිවාස Wiring සහ ව්‍යාපාරික විදුලි වැඩ සඳහා වෘත්තීය සේවාව."
+      "descriptionSi": "නව ස්ථාපන, නිවාස Wiring සහ ව්‍යාපාරික විදුලි වැඩ සඳහා වෘත්තීය සේවාව.",
+      "descriptionEn": "Reliable electrical maintenance services, including fault inspections, troubleshooting, repairs and routine maintenance for residential and commercial properties."
     },
     {
       "id": "maintenance",
       "enabled": true,
       "titleSi": "විදුලි නඩත්තු සේවා",
       "titleEn": "Electrical Maintenance Services",
-      "descriptionSi": "ආරක්ෂිත සහ විශ්වාසනීය ක්‍රියාකාරිත්වය පවත්වා ගැනීමට නඩත්තු හා අලුත්වැඩියා සේවා."
+      "descriptionSi": "ආරක්ෂිත සහ විශ්වාසනීය ක්‍රියාකාරිත්වය පවත්වා ගැනීමට නඩත්තු හා අලුත්වැඩියා සේවා.",
+      "descriptionEn": "Professional electrical services and maintenance solutions designed to ensure safety, reliability and efficient operation of your electrical systems."
     },
     {
       "id": "other-services",
       "enabled": true,
       "titleSi": "අපගේ අනෙකුත් සේවා",
       "titleEn": "Our Other Services",
-      "descriptionSi": "අවශ්‍යතාවය අනුව ලබාගත හැකි අමතර නඩත්තු සේවා."
+      "descriptionSi": "අවශ්‍යතාවය අනුව ලබාගත හැකි අමතර නඩත්තු සේවා.",
+      "descriptionEn": "Additional maintenance services to support the safety, performance and long-term reliability of your electrical systems."
     },
     {
       "id": "gallery",
       "enabled": true,
       "titleSi": "අපගේ සැබෑ වැඩ",
       "titleEn": "Our Projects",
-      "descriptionSi": "DENETH ELECTRICAL විසින් සිදුකළ විදුලි වැඩවල ඡායාරූප."
+      "descriptionSi": "DENETH ELECTRICAL විසින් සිදුකළ විදුලි වැඩවල ඡායාරූප.",
+      "descriptionEn": "Explore our completed electrical projects and see the quality of our workmanship, professional standards and commitment to customer satisfaction."
     },
     {
       "id": "about",
       "enabled": true,
       "titleSi": "DENETH ELECTRICAL ගැන",
-      "titleEn": "About Us"
+      "titleEn": "About Us",
+      "descriptionSi": "DENETH ELECTRICAL (PVT) LTD. ආයතනය ලෙස අපි ආරක්ෂාව, උසස් තත්ත්වයේ වැඩ නිමාව සහ පාරිභෝගික තෘප්තිය ප්‍රමුඛ කරගනිමින් විශ්වාසනීය විදුලි සේවා සපයන්නෙමු. කොළඹ සහ ගාල්ල අවට නිවාස හා ව්‍යාපාරික පාරිභෝගිකයන් සඳහා අපගේ සේවාවන් ලබා දෙන්නෙමු.",
+      "descriptionEn": "At DENETH ELECTRICAL (PVT) LTD., we provide dependable electrical solutions with a strong commitment to safety, quality workmanship and customer satisfaction. We proudly serve residential and commercial customers across Colombo and Galle."
     },
     {
       "id": "whatsapp-qr",
       "enabled": true,
       "titleSi": "WhatsApp Business",
-      "titleEn": "WhatsApp Business"
+      "titleEn": "WhatsApp Business",
+      "descriptionSi": "අපගේ WhatsApp QR කේතය Scan කිරීමෙන් DENETH ELECTRICAL (PVT) LTD. ආයතනය සමඟ ඉක්මනින් සහ පහසුවෙන් සම්බන්ධ වී විදුලි සේවා පිළිබඳ විමසීම් සහ සේවා ඉල්ලීම් ඉදිරිපත් කළ හැකිය.",
+      "descriptionEn": "Scan our WhatsApp QR code to contact DENETH ELECTRICAL (PVT) LTD. quickly and conveniently for inquiries and electrical service requests."
     },
     {
       "id": "contact",
       "enabled": true,
       "titleSi": "අදම අප අමතන්න",
-      "titleEn": "Contact Us"
+      "titleEn": "Contact Us",
+      "descriptionSi": "වෘත්තීය විදුලි සේවා, නඩත්තු කටයුතු, විමසීම් සහ මිල ගණන් ලබා ගැනීම සඳහා DENETH ELECTRICAL (PVT) LTD. ආයතනය අමතන්න. ඔබට අවශ්‍ය සහාය ලබාදීමට අපගේ කණ්ඩායම සූදානම්.",
+      "descriptionEn": "Contact DENETH ELECTRICAL (PVT) LTD. for professional electrical services, maintenance, inquiries and quotations. Our team is ready to assist you."
     }
   ],
   "services": {
@@ -205,7 +220,7 @@
   },
   "about": {
     "descriptionSi": "ඔබගේ නිවසේ හෝ ව්‍යාපාරික ස්ථානයේ විදුලි දෝෂයක්, අලුත්වැඩියාවක් හෝ නව ස්ථාපනයක් අවශ්‍ය වූ විට අප අමතන්න. ආරක්ෂාව, ගුණාත්මකභාවය සහ පාරිභෝගික තෘප්තිය අපගේ ප්‍රමුඛතාවයයි.",
-    "descriptionEn": "Contact us for electrical faults, repairs or new installations at your home or business. Safety, quality and customer satisfaction are our priorities."
+    "descriptionEn": "DENETH ELECTRICAL (PVT) LTD. is your trusted electrical partner, providing reliable and professional electrical solutions for residential and commercial properties. Our services include new electrical installations, house wiring, electrical modifications, CCTV systems, fault finding, repairs and maintenance. We are committed to quality workmanship, safety and customer satisfaction across Colombo and Galle."
   },
   "promise": {
     "headingSi": "ඔබේ ආරක්ෂාව අපේ වගකීමයි!",
