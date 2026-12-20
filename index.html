@@ -247,15 +247,15 @@ section{padding:clamp(44px,6vw,76px) 7%}
     const promise=$('.promise h2');if(promise)promise.textContent=choose(data.promise.headingSi,data.promise.headingEn);
     const qr=section('whatsapp-qr');setTitle('#whatsapp-qr .title h2',qr.titleSi,qr.titleEn);setPara('#whatsapp-qr .title p',qr.descriptionSi,qr.descriptionEn);
     const contact=section('contact');setTitle('#contact h2',contact.titleSi,contact.titleEn);
-    const phones=$('#contact .phone');if(phones[0]){phones[0].textContent=data.contact.phone1;phones[0].href='tel:'+data.contact.phone1Link;}if(phones[1]){phones[1].textContent=data.contact.phone2;phones[1].href='tel:'+data.contact.phone2Link;}
+    const phones=$all('#contact .phone');if(phones[0]){phones[0].textContent=data.contact.phone1;phones[0].href='tel:'+data.contact.phone1Link;}if(phones[1]){phones[1].textContent=data.contact.phone2;phones[1].href='tel:'+data.contact.phone2Link;}
     const email=$('#contact .contact-email');if(email){email.textContent='✉ '+data.contact.email;email.href='mailto:'+data.contact.email;}
-    const social=$('#contact .social-links a');[data.contact.facebook,data.contact.tiktok,data.contact.instagram].forEach((url,i)=>{if(social[i])social[i].href=url;});
+    const social=$all('#contact .social-links a');[data.contact.facebook,data.contact.tiktok,data.contact.instagram].forEach((url,i)=>{if(social[i])social[i].href=url;});
     const wa='https://wa.me/'+data.contact.whatsapp;
-    $('.whatsapp-float, #whatsapp-qr .btn, #contact .btn.alt').forEach(a=>a.href=wa);
-    $('#contact .btn:not(.alt)').forEach(a=>{a.href='tel:'+data.contact.phone1Link;a.textContent=choose(data.hero.primaryButtonSi,data.hero.primaryButtonEn);});
+    $all('.whatsapp-float, #whatsapp-qr .btn, #contact .btn.alt').forEach(a=>a.href=wa);
+    $all('#contact .btn:not(.alt)').forEach(a=>{a.href='tel:'+data.contact.phone1Link;a.textContent=choose(data.hero.primaryButtonSi,data.hero.primaryButtonEn);});
     const qrImg=$('#whatsapp-qr img');if(qrImg)qrImg.src=data.contact.whatsappQr;
   }
-  function $(s){return Array.from(document.querySelectorAll(s));}
+  function $all(s){return Array.from(document.querySelectorAll(s));}
   switcher.addEventListener('click',()=>{lang=lang==='si'?'en':'si';apply();});
   apply();
 })();
