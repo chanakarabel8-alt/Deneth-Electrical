@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "site": {
+    "companyName": "DENETH ELECTRICAL (PVT) LTD.",
+    "tagline": "Your Trusted Electrical Partner",
+    "registrationNo": "PV 00351465",
+    "serviceAreasSi": "කොළඹ සහ ගාල්ල අවට",
+    "serviceAreasEn": "Colombo & Galle Areas, Sri Lanka",
+    "language": [
+      "si",
+      "en"
+    ],
+    "seo": {
+      "title": "DENETH ELECTRICAL (PVT) LTD | Your Trusted Electrical Partner",
+      "description": "Professional new electrical installations, wiring, CCTV, repairs and maintenance services around Colombo and Galle, Sri Lanka."
+    }
+  },
+  "branding": {
+    "logo": "assets/deneth-electrical-logo.png",
+    "heroImage": "assets/deneth-home-hero.png",
+    "colors": {
+      "navy": "#07172f",
+      "navy2": "#0b2e57",
+      "gold": "#ffd22f",
+      "blue": "#0878df",
+      "ink": "#14263d",
+      "muted": "#60748d",
+      "pale": "#edf4fc"
+    },
+    "fontFamily": "Arial, Noto Sans Sinhala, sans-serif"
+  },
+  "navigation": [
+    {
+      "id": "new-work",
+      "labelSi": "නව විදුලි වැඩ",
+      "labelEn": "New Work",
+      "target": "home-work"
+    },
+    {
+      "id": "maintenance",
+      "labelSi": "නඩත්තු සේවා",
+      "labelEn": "Maintenance",
+      "target": "maintenance"
+    },
+    {
+      "id": "about",
+      "labelSi": "අප ගැන",
+      "labelEn": "About",
+      "target": "about"
+    },
+    {
+      "id": "projects",
+      "labelSi": "ව්‍යාපෘති",
+      "labelEn": "Projects",
+      "target": "gallery"
+    },
+    {
+      "id": "contact",
+      "labelSi": "අමතන්න",
+      "labelEn": "Contact",
+      "target": "contact"
+    }
+  ],
+  "hero": {
+    "eyebrow": "DENETH ELECTRICAL (PVT) LTD. · Your Trusted Electrical Partner",
+    "headingSi": "ඔබේ විදුලි අවශ්‍යතාවලට විශ්වාසනීය විසඳුමක්!",
+    "descriptionSi": "නිවාස සහ ව්‍යාපාරික ස්ථාන සඳහා නව විදුලි ස්ථාපන, Wiring, CCTV, දෝෂ පරීක්ෂා කිරීම සහ නඩත්තු සේවා. Colombo & Galle Areas.",
+    "primaryButtonSi": "දැන් අමතන්න",
+    "secondaryButtonSi": "WhatsApp පණිවිඩයක්"
+  },
+  "sections": [
+    {
+      "id": "home-work",
+      "enabled": true,
+      "titleSi": "නිවාස විදුලි වැඩ",
+      "titleEn": "Home Electrical Work",
+      "descriptionSi": "නිවාස විදුලි පද්ධති, Wiring, Lighting සහ Electrical Panel සේවා."
+    },
+    {
+      "id": "services",
+      "enabled": true,
+      "titleSi": "නව විදුලි වැඩ",
+      "titleEn": "New Electrical Work",
+      "descriptionSi": "නව ස්ථාපන, නිවාස Wiring සහ ව්‍යාපාරික විදුලි වැඩ සඳහා වෘත්තීය සේවාව."
+    },
+    {
+      "id": "maintenance",
+      "enabled": true,
+      "titleSi": "විදුලි නඩත්තු සේවා",
+      "titleEn": "Electrical Maintenance Services",
+      "descriptionSi": "ආරක්ෂිත සහ විශ්වාසනීය ක්‍රියාකාරිත්වය පවත්වා ගැනීමට නඩත්තු හා අලුත්වැඩියා සේවා."
+    },
+    {
+      "id": "other-services",
+      "enabled": true,
+      "titleSi": "අපගේ අනෙකුත් සේවා",
+      "titleEn": "Our Other Services",
+      "descriptionSi": "අවශ්‍යතාවය අනුව ලබාගත හැකි අමතර නඩත්තු සේවා."
+    },
+    {
+      "id": "gallery",
+      "enabled": true,
+      "titleSi": "අපගේ සැබෑ වැඩ",
+      "titleEn": "Our Projects",
+      "descriptionSi": "DENETH ELECTRICAL විසින් සිදුකළ විදුලි වැඩවල ඡායාරූප."
+    },
+    {
+      "id": "about",
+      "enabled": true,
+      "titleSi": "DENETH ELECTRICAL ගැන",
+      "titleEn": "About Us"
+    },
+    {
+      "id": "whatsapp-qr",
+      "enabled": true,
+      "titleSi": "WhatsApp Business",
+      "titleEn": "WhatsApp Business"
+    },
+    {
+      "id": "contact",
+      "enabled": true,
+      "titleSi": "අදම අප අමතන්න",
+      "titleEn": "Contact Us"
+    }
+  ],
+  "services": {
+    "newWork": [
+      {
+        "id": "house-wiring",
+        "titleSi": "නිවාස නව Wiring",
+        "titleEn": "New House Wiring",
+        "descriptionSi": "නව නිවාස සහ ගොඩනැගිලි සඳහා සැලසුම්ගත විදුලි රැහැන් පද්ධති ස්ථාපනය."
+      },
+      {
+        "id": "modifications",
+        "titleSi": "විදුලි වෙනස්කම් සහ එකතු කිරීම්",
+        "titleEn": "Modifications & Additions",
+        "descriptionSi": "පවතින විදුලි පද්ධතිවලට අවශ්‍ය නව ලක්ෂ්‍ය, පරිපථ සහ වෙනස්කම් සිදු කිරීම."
+      },
+      {
+        "id": "lighting",
+        "titleSi": "ආලෝකකරණ ස්ථාපනය",
+        "titleEn": "Lighting & LED Installation",
+        "descriptionSi": "නිවාස, ව්‍යාපාරික සහ එළිමහන් ආලෝකකරණ ස්ථාපන."
+      },
+      {
+        "id": "cctv",
+        "titleSi": "CCTV ස්ථාපනය",
+        "titleEn": "CCTV Installation",
+        "descriptionSi": "නිවාස සහ ව්‍යාපාරික ස්ථාන සඳහා CCTV කැමරා සහ අදාළ පද්ධති ස්ථාපනය."
+      },
+      {
+        "id": "commercial",
+        "titleSi": "ව්‍යාපාරික සහ ආයතනික විදුලි වැඩ",
+        "titleEn": "Commercial Electrical Work",
+        "descriptionSi": "ව්‍යාපාරික සහ ආයතනික ස්ථාන සඳහා නව විදුලි ස්ථාපන හා සම්බන්ධ වැඩ."
+      },
+      {
+        "id": "panel-installation",
+        "titleSi": "විදුලි පැනල් ස්ථාපනය",
+        "titleEn": "Electrical Panel Installation",
+        "descriptionSi": "විදුලි පැනල්, ආරක්ෂණ උපාංග සහ අවශ්‍ය සම්බන්ධතා ස්ථාපනය."
+      }
+    ],
+    "maintenance": [
+      {
+        "id": "fault-finding",
+        "titleSi": "විදුලි දෝෂ පරීක්ෂාව",
+        "titleEn": "Fault Finding",
+        "descriptionSi": "නිවාස සහ ව්‍යාපාරික ස්ථානවල විදුලි දෝෂ හඳුනාගෙන පරීක්ෂා කිරීම."
+      },
+      {
+        "id": "repairs",
+        "titleSi": "විදුලි අලුත්වැඩියාව",
+        "titleEn": "Electrical Repairs",
+        "descriptionSi": "විදුලි පද්ධති හා උපාංගවල ඇති දෝෂ සඳහා අලුත්වැඩියා සේවා."
+      },
+      {
+        "id": "institutional",
+        "titleSi": "ආයතනික නඩත්තු සේවා",
+        "titleEn": "Institutional Maintenance",
+        "descriptionSi": "ආයතන සහ ව්‍යාපාරික ස්ථාන සඳහා සැලසුම්ගත විදුලි නඩත්තු සේවා."
+      }
+    ],
+    "other": [
+      {
+        "id": "periodic-inspection",
+        "titleSi": "වරින් වර පරීක්ෂා කිරීම",
+        "titleEn": "Periodic Inspection",
+        "descriptionSi": "විදුලි පද්ධතිවල තත්ත්වය පරීක්ෂා කර නඩත්තු අවශ්‍යතා හඳුනාගැනීම."
+      },
+      {
+        "id": "lighting-maintenance",
+        "titleSi": "ආලෝකකරණ නඩත්තුව",
+        "titleEn": "Lighting Maintenance",
+        "descriptionSi": "පවතින ආලෝකකරණ පද්ධතිවල දෝෂ පරීක්ෂා කිරීම සහ නඩත්තු කිරීම."
+      },
+      {
+        "id": "panel-maintenance",
+        "titleSi": "පැනල් සහ සම්බන්ධතා නඩත්තුව",
+        "titleEn": "Panel & Connection Maintenance",
+        "descriptionSi": "විදුලි පැනල් සහ සම්බන්ධතා පරීක්ෂා කිරීම හා අවශ්‍ය නඩත්තු කටයුතු."
+      }
+    ]
+  },
+  "about": {
+    "descriptionSi": "ඔබගේ නිවසේ හෝ ව්‍යාපාරික ස්ථානයේ විදුලි දෝෂයක්, අලුත්වැඩියාවක් හෝ නව ස්ථාපනයක් අවශ්‍ය වූ විට අප අමතන්න. ආරක්ෂාව, ගුණාත්මකභාවය සහ පාරිභෝගික තෘප්තිය අපගේ ප්‍රමුඛතාවයයි.",
+    "descriptionEn": "Contact us for electrical faults, repairs or new installations at your home or business. Safety, quality and customer satisfaction are our priorities."
+  },
+  "promise": {
+    "headingSi": "ඔබේ ආරක්ෂාව අපේ වගකීමයි!",
+    "headingEn": "Your Safety... Our Priority..."
+  },
+  "contact": {
+    "phone1": "0773 905 977",
+    "phone1Link": "+94773905977",
+    "phone2": "0719 31 61 73",
+    "phone2Link": "+94719316173",
+    "whatsapp": "94773905977",
+    "email": "denethelectrical@gmail.com",
+    "facebook": "https://www.facebook.com/share/18bVHcwc9S/",
+    "tiktok": "https://www.tiktok.com/@chanaka.rabel5?_r=1&_t=ZS-9BSmUTnhJwa",
+    "instagram": "https://www.instagram.com/deneth_electrical?gwpx=MWFkdDk1aHk5ZTN2aw==",
+    "whatsappQr": "gallery/whatsapp-business-qr.jpg"
+  },
+  "gallery": [
+    {
+      "id": "project-1",
+      "file": "IMG_20230111_153450.jpg",
+      "titleSi": "විදුලි පැනල් වැඩ",
+      "titleEn": "Electrical Panel Work",
+      "descriptionSi": "විදුලි බෙදාහැරීමේ පුවරු සවිකිරීම හා පරීක්ෂාව.",
+      "descriptionEn": "Electrical distribution board installation and inspection.",
+      "category": "Electrical"
+    },
+    {
+      "id": "project-2",
+      "file": "20250326_201633.jpg",
+      "titleSi": "පැනල් කේබල් සැකසීම",
+      "titleEn": "Panel Cable Arrangement",
+      "descriptionSi": "පිළිවෙළට සිදුකළ කේබල් සම්බන්ධතා හා සැකසීම.",
+      "descriptionEn": "Neat cable routing and panel connections.",
+      "category": "Electrical"
+    },
+    {
+      "id": "project-3",
+      "file": "20250522_114711.jpg",
+      "titleSi": "Control Panel ස්ථාපනය",
+      "titleEn": "Control Panel Installation",
+      "descriptionSi": "Control Panel wiring සහ ස්ථාපන කටයුතු.",
+      "descriptionEn": "Control panel wiring and installation.",
+      "category": "Electrical"
+    },
+    {
+      "id": "project-4",
+      "file": "20250707_125248.jpg",
+      "titleSi": "විදුලි කේබල් සවිකිරීම",
+      "titleEn": "Electrical Cable Installation",
+      "descriptionSi": "විදුලි කේබල් ඇදීම හා සවිකිරීම.",
+      "descriptionEn": "Electrical cable routing and installation.",
+      "category": "Electrical"
+    },
+    {
+      "id": "project-5",
+      "file": "deneth-electrical-equipment-wiring.jpg",
+      "titleSi": "විදුලි උපකරණ Wiring",
+      "titleEn": "Electrical Equipment Wiring",
+      "descriptionSi": "විදුලි උපකරණවල terminal wiring හා සම්බන්ධතා.",
+      "descriptionEn": "Equipment terminal wiring and cable connections.",
+      "category": "Electrical"
+    },
+    {
+      "id": "project-6",
+      "file": "deneth-control-panel.jpg",
+      "titleSi": "විදුලි Control Panel",
+      "titleEn": "Electrical Control Panel",
+      "descriptionSi": "Control Panel wiring සහ component සැකසීම.",
+      "descriptionEn": "Control panel wiring and component layout.",
+      "category": "Electrical"
+    },
+    {
+      "id": "project-7",
+      "file": "deneth-tree-lighting-night.jpg",
+      "titleSi": "අලංකාර LED ආලෝකකරණය",
+      "titleEn": "Decorative Tree Lighting",
+      "descriptionSi": "රාත්‍රී කාලයට අලංකාර LED ආලෝකකරණ ස්ථාපනය.",
+      "descriptionEn": "Warm LED decorative lighting installation.",
+      "category": "Lighting"
+    },
+    {
+      "id": "project-8",
+      "file": "deneth-garden-decorative-lighting.jpg",
+      "titleSi": "උද්‍යාන හා පිටත ආලෝකකරණය",
+      "titleEn": "Garden & Outdoor Lighting",
+      "descriptionSi": "පිටත පරිසරය සඳහා අලංකාර ආලෝකකරණය.",
+      "descriptionEn": "Outdoor decorative lighting installation.",
+      "category": "Lighting"
+    }
+  ]
+}
