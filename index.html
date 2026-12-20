@@ -243,7 +243,7 @@ section{padding:clamp(44px,6vw,76px) 7%}
     renderCards('#other-services .grid',data.services.other,['🔧','💡','🔌']);
     const gal=section('gallery');setTitle('#gallery .title h2',gal.titleSi,gal.titleEn);setPara('#gallery .title p',gal.descriptionSi,gal.descriptionEn);renderGallery();
     const about=section('about');setTitle('#about .title h2',about.titleSi,about.titleEn);setPara('#about .about-card p:first-child',data.about.descriptionSi,data.about.descriptionEn);
-    const aboutPs=$('#about .about-card p');if(aboutPs[1])aboutPs[1].innerHTML='<strong>'+choose(data.site.serviceAreasSi,data.site.serviceAreasEn)+'</strong>';
+    const aboutPs=$all('#about .about-card p');if(aboutPs[1])aboutPs[1].innerHTML='<strong>'+choose(data.site.serviceAreasSi,data.site.serviceAreasEn)+'</strong>';
     const promise=$('.promise h2');if(promise)promise.textContent=choose(data.promise.headingSi,data.promise.headingEn);
     const qr=section('whatsapp-qr');setTitle('#whatsapp-qr .title h2',qr.titleSi,qr.titleEn);setPara('#whatsapp-qr .title p',qr.descriptionSi,qr.descriptionEn);
     const contact=section('contact');setTitle('#contact h2',contact.titleSi,contact.titleEn);
