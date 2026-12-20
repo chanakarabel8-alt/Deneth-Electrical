@@ -51,7 +51,7 @@ section{padding:clamp(44px,6vw,76px) 7%}
 .phone{display:block;margin:7px auto;color:var(--gold);font-size:1.45rem;font-weight:900;text-decoration:none}
 .contact-email{color:var(--gold);font-weight:800;text-decoration:none}
 .social-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:20px auto 4px}
-.social-links a{display:inline-flex;align-items:center;justify-content:center;padding:10px 15px;border:1px solid #3c91df;border-radius:10px;color:#fff;text-decoration:none;font-weight:700;background:#ffffff10}
+.social-links a{display:inline-flex;align-items:center;justify-content:center;margin:4px;padding:10px 15px;border:1px solid #3c91df;border-radius:10px;color:#fff;text-decoration:none;font-weight:700;background:#ffffff10}
 .social-links a:hover{background:var(--blue)}
 .footer{text-align:center;background:#041023;color:#b6c4d7;padding:20px 14px;font-size:.9rem}
 .whatsapp-float{position:fixed;right:18px;bottom:18px;z-index:30;background:#20c766;color:#062b19;text-decoration:none;font-weight:900;padding:12px 17px;border-radius:999px;box-shadow:0 10px 28px #00152d55;border:2px solid #fff}
@@ -146,7 +146,7 @@ section{padding:clamp(44px,6vw,76px) 7%}
 </div>
 </section>
 
-<div class="promise"><h2>ඔබේ ආරක්ෂාව අපේ වගකීමයි!</h2>Your Safety... Our Priority...</div>
+<div class="promise"><h2>ඔබේ ආරක්ෂාව අපේ වගකීමයි!</h2><p class="promise-subtitle">Your Safety... Our Priority...</p></div>
 
 <section class="band" id="whatsapp-qr">
 <div class="title"><h2>WhatsApp Business</h2><p>Scan this QR code to start a WhatsApp chat with DENETH Electrical.</p></div>
@@ -234,7 +234,7 @@ section{padding:clamp(44px,6vw,76px) 7%}
     const gal=section('gallery');setTitle('#gallery .title h2',gal.titleSi,gal.titleEn);setPara('#gallery .title p',gal.descriptionSi,gal.descriptionEn);renderGallery();
     const about=section('about');setTitle('#about .title h2',about.titleSi,about.titleEn);setPara('#about .about-card p:first-child',data.about.descriptionSi,data.about.descriptionEn);
     const aboutPs=$all('#about .about-card p');if(aboutPs[1])aboutPs[1].innerHTML='<strong>'+choose(data.site.serviceAreasSi,data.site.serviceAreasEn)+'</strong>';
-    const promise=$('.promise h2');if(promise)promise.textContent=choose(data.promise.headingSi,data.promise.headingEn);
+    const promise=$('.promise h2');if(promise)promise.textContent=choose(data.promise.headingSi,data.promise.headingEn);const promiseSubtitle=$('.promise-subtitle');if(promiseSubtitle)promiseSubtitle.hidden=lang==='en';
     const qr=section('whatsapp-qr');setTitle('#whatsapp-qr .title h2',qr.titleSi,qr.titleEn);setPara('#whatsapp-qr .title p',qr.descriptionSi,qr.descriptionEn);
     const contact=section('contact');setTitle('#contact h2',contact.titleSi,contact.titleEn);
     const phones=$all('#contact .phone');if(phones[0]){phones[0].textContent=data.contact.phone1;phones[0].href='tel:'+data.contact.phone1Link;}if(phones[1]){phones[1].textContent=data.contact.phone2;phones[1].href='tel:'+data.contact.phone2Link;}
