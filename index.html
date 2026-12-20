@@ -185,5 +185,80 @@ section{padding:clamp(44px,6vw,76px) 7%}
 <a class="whatsapp-float" href="https://wa.me/94773905977" target="_blank" rel="noopener" aria-label="Chat with DENETH Electrical on WhatsApp">WhatsApp Chat</a>
 <footer class="footer">© <span id="y"></span> DENETH ELECTRICAL (PVT) LTD. · Company Registration No: PV 00351465 · Your Trusted Electrical Partner</footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+
+<script id="DENETH-CONTENT-JSON-INTEGRATION">
+(async function(){
+  const $=(s,r=document)=>r.querySelector(s);
+  const make=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e;};
+  let data;
+  try{const response=await fetch('admin/site-content.json',{cache:'no-store'});if(!response.ok)throw new Error('JSON not available');data=await response.json();}catch(error){console.warn('DENETH content JSON could not be loaded; showing built-in page content.',error);return;}
+  let lang='si';
+  const nav=$('header nav');
+  const switcher=make('button','language-switch','English');
+  switcher.type='button';switcher.setAttribute('aria-label','Switch website language');
+  switcher.style.cssText='margin-left:8px;padding:7px 12px;border:1px solid #ffd22f;border-radius:8px;background:#ffd22f;color:#07172f;font-weight:800;cursor:pointer';
+  if(nav)nav.after(switcher);
+  const choose=(si,en)=>lang==='si'?(si||en||''):(en||si||'');
+  const section=(id)=>data.sections.find(x=>x.id===id)||{};
+  function setTitle(sel,si,en){const el=$(sel);if(el)el.textContent=choose(si,en);}
+  function setPara(sel,si,en){const el=$(sel);if(el)el.textContent=choose(si,en);}
+  function renderCards(selector,items,icons){
+    const grid=$(selector);if(!grid)return;
+    grid.replaceChildren();
+    items.forEach((item,i)=>{
+      const card=make('div','card service-card');
+      card.append(make('h3','',(icons[i]||'⚡')+' '+choose(item.titleSi,item.titleEn)));
+      card.append(make('p','',choose(item.descriptionSi,item.descriptionEn)));
+      grid.append(card);
+    });
+  }
+  function renderGallery(){
+    const grid=$('#gallery .grid');if(!grid)return;
+    grid.replaceChildren();
+    data.gallery.forEach(item=>{
+      const card=make('div','card gallery-card'),img=make('img');
+      img.src='gallery/'+item.file;img.alt=choose(item.titleSi,item.titleEn);img.loading='lazy';
+      const body=make('div');body.append(make('h3','',choose(item.titleSi,item.titleEn)),make('p','',choose(item.descriptionSi,item.descriptionEn)));
+      card.append(img,body);grid.append(card);
+    });
+  }
+  function apply(){
+    document.documentElement.lang=lang;
+    document.title=data.site.seo.title;
+    const desc=$('meta[name="description"]');if(desc)desc.content=data.site.seo.description;
+    if(nav){nav.replaceChildren();data.navigation.forEach(item=>{const a=make('a','',choose(item.labelSi,item.labelEn));a.href='#'+item.target;nav.append(a);});}
+    switcher.textContent=lang==='si'?'English':'සිංහල';
+    setTitle('.hero .eyebrow',data.hero.eyebrow,data.hero.eyebrow);
+    const heroTitle=$('.hero h1');if(heroTitle)heroTitle.textContent=choose(data.hero.headingSi,data.hero.headingEn);
+    setPara('.hero p',data.hero.descriptionSi,data.hero.descriptionEn);
+    const heroBtns=$('.hero').querySelectorAll('a.btn');
+    if(heroBtns[0])heroBtns[0].textContent=choose(data.hero.primaryButtonSi,data.hero.primaryButtonEn);
+    if(heroBtns[1])heroBtns[1].textContent=choose(data.hero.secondaryButtonSi,data.hero.secondaryButtonEn);
+    const home=section('home-work');setTitle('#home-work .title h2',home.titleSi,'Electrical Work');setPara('#home-work .title p',home.descriptionSi,home.descriptionEn);
+    const services=section('services');setTitle('#services .title h2',services.titleSi,services.titleEn);setPara('#services .title p',services.descriptionSi,'Professional new electrical installations for homes, businesses and institutions, including wiring, lighting, electrical modifications and panel installations.');
+    const maint=section('maintenance');setTitle('#maintenance .title h2',maint.titleSi,maint.titleEn);setPara('#maintenance .title p',maint.descriptionSi,maint.descriptionEn);
+    const other=section('other-services');setTitle('#other-services .title h2',other.titleSi,other.titleEn);setPara('#other-services .title p',other.descriptionSi,other.descriptionEn);
+    renderCards('#services .grid',data.services.newWork,['🏠','🔌','💡','📹','🏢','⚡']);
+    renderCards('#maintenance .grid',data.services.maintenance,['🔍','🛠️','🏭']);
+    renderCards('#other-services .grid',data.services.other,['🔧','💡','🔌']);
+    const gal=section('gallery');setTitle('#gallery .title h2',gal.titleSi,gal.titleEn);setPara('#gallery .title p',gal.descriptionSi,gal.descriptionEn);renderGallery();
+    const about=section('about');setTitle('#about .title h2',about.titleSi,about.titleEn);setPara('#about .about-card p:first-child',data.about.descriptionSi,data.about.descriptionEn);
+    const aboutPs=$('#about .about-card p');if(aboutPs[1])aboutPs[1].innerHTML='<strong>'+choose(data.site.serviceAreasSi,data.site.serviceAreasEn)+'</strong>';
+    const promise=$('.promise h2');if(promise)promise.textContent=choose(data.promise.headingSi,data.promise.headingEn);
+    const qr=section('whatsapp-qr');setTitle('#whatsapp-qr .title h2',qr.titleSi,qr.titleEn);setPara('#whatsapp-qr .title p',qr.descriptionSi,qr.descriptionEn);
+    const contact=section('contact');setTitle('#contact h2',contact.titleSi,contact.titleEn);
+    const phones=$('#contact .phone');if(phones[0]){phones[0].textContent=data.contact.phone1;phones[0].href='tel:'+data.contact.phone1Link;}if(phones[1]){phones[1].textContent=data.contact.phone2;phones[1].href='tel:'+data.contact.phone2Link;}
+    const email=$('#contact .contact-email');if(email){email.textContent='✉ '+data.contact.email;email.href='mailto:'+data.contact.email;}
+    const social=$('#contact .social-links a');[data.contact.facebook,data.contact.tiktok,data.contact.instagram].forEach((url,i)=>{if(social[i])social[i].href=url;});
+    const wa='https://wa.me/'+data.contact.whatsapp;
+    $('.whatsapp-float, #whatsapp-qr .btn, #contact .btn.alt').forEach(a=>a.href=wa);
+    $('#contact .btn:not(.alt)').forEach(a=>{a.href='tel:'+data.contact.phone1Link;a.textContent=choose(data.hero.primaryButtonSi,data.hero.primaryButtonEn);});
+    const qrImg=$('#whatsapp-qr img');if(qrImg)qrImg.src=data.contact.whatsappQr;
+  }
+  function $(s){return Array.from(document.querySelectorAll(s));}
+  switcher.addEventListener('click',()=>{lang=lang==='si'?'en':'si';apply();});
+  apply();
+})();
+</script>
 </body>
 </html>
