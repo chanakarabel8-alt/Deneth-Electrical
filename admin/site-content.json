@@ -77,7 +77,7 @@
       "id": "home-work",
       "enabled": true,
       "titleSi": "නිවාස විදුලි වැඩ",
-      "titleEn": "Home Electrical Work",
+      "titleEn": "Electrical Work",
       "descriptionSi": "නිවාස විදුලි පද්ධති, Wiring, Lighting සහ Electrical Panel සේවා.",
       "descriptionEn": "Professional electrical work for new homes and buildings, including house wiring, lighting installations, electrical panels and electrical modifications."
     },
@@ -87,7 +87,7 @@
       "titleSi": "නව විදුලි වැඩ",
       "titleEn": "New Electrical Work",
       "descriptionSi": "නව ස්ථාපන, නිවාස Wiring සහ ව්‍යාපාරික විදුලි වැඩ සඳහා වෘත්තීය සේවාව.",
-      "descriptionEn": "Reliable electrical maintenance services, including fault inspections, troubleshooting, repairs and routine maintenance for residential and commercial properties."
+      "descriptionEn": "Professional new electrical installations for homes, businesses and institutions, including wiring, lighting, electrical modifications and panel installations."
     },
     {
       "id": "maintenance",
@@ -144,37 +144,43 @@
         "id": "house-wiring",
         "titleSi": "නිවාස නව Wiring",
         "titleEn": "New House Wiring",
-        "descriptionSi": "නව නිවාස සහ ගොඩනැගිලි සඳහා සැලසුම්ගත විදුලි රැහැන් පද්ධති ස්ථාපනය."
+        "descriptionSi": "නව නිවාස සහ ගොඩනැගිලි සඳහා සැලසුම්ගත විදුලි රැහැන් පද්ධති ස්ථාපනය.",
+        "descriptionEn": "Planned electrical wiring installations for new homes and buildings, designed for safety and reliability."
       },
       {
         "id": "modifications",
         "titleSi": "විදුලි වෙනස්කම් සහ එකතු කිරීම්",
         "titleEn": "Modifications & Additions",
-        "descriptionSi": "පවතින විදුලි පද්ධතිවලට අවශ්‍ය නව ලක්ෂ්‍ය, පරිපථ සහ වෙනස්කම් සිදු කිරීම."
+        "descriptionSi": "පවතින විදුලි පද්ධතිවලට අවශ්‍ය නව ලක්ෂ්‍ය, පරිපථ සහ වෙනස්කම් සිදු කිරීම.",
+        "descriptionEn": "Adding new electrical points and circuits, and making required changes to existing electrical systems."
       },
       {
         "id": "lighting",
         "titleSi": "ආලෝකකරණ ස්ථාපනය",
         "titleEn": "Lighting & LED Installation",
-        "descriptionSi": "නිවාස, ව්‍යාපාරික සහ එළිමහන් ආලෝකකරණ ස්ථාපන."
+        "descriptionSi": "නිවාස, ව්‍යාපාරික සහ එළිමහන් ආලෝකකරණ ස්ථාපන.",
+        "descriptionEn": "Lighting and LED installations for homes, commercial properties and outdoor areas."
       },
       {
         "id": "cctv",
         "titleSi": "CCTV ස්ථාපනය",
         "titleEn": "CCTV Installation",
-        "descriptionSi": "නිවාස සහ ව්‍යාපාරික ස්ථාන සඳහා CCTV කැමරා සහ අදාළ පද්ධති ස්ථාපනය."
+        "descriptionSi": "නිවාස සහ ව්‍යාපාරික ස්ථාන සඳහා CCTV කැමරා සහ අදාළ පද්ධති ස්ථාපනය.",
+        "descriptionEn": "CCTV camera and related security system installations for homes and business premises."
       },
       {
         "id": "commercial",
         "titleSi": "ව්‍යාපාරික සහ ආයතනික විදුලි වැඩ",
         "titleEn": "Commercial Electrical Work",
-        "descriptionSi": "ව්‍යාපාරික සහ ආයතනික ස්ථාන සඳහා නව විදුලි ස්ථාපන හා සම්බන්ධ වැඩ."
+        "descriptionSi": "ව්‍යාපාරික සහ ආයතනික ස්ථාන සඳහා නව විදුලි ස්ථාපන හා සම්බන්ධ වැඩ.",
+        "descriptionEn": "New electrical installations and related electrical work for commercial properties and institutions."
       },
       {
         "id": "panel-installation",
         "titleSi": "විදුලි පැනල් ස්ථාපනය",
         "titleEn": "Electrical Panel Installation",
-        "descriptionSi": "විදුලි පැනල්, ආරක්ෂණ උපාංග සහ අවශ්‍ය සම්බන්ධතා ස්ථාපනය."
+        "descriptionSi": "විදුලි පැනල්, ආරක්ෂණ උපාංග සහ අවශ්‍ය සම්බන්ධතා ස්ථාපනය.",
+        "descriptionEn": "Installation of electrical panels, protective devices and required electrical connections."
       }
     ],
     "maintenance": [
@@ -182,19 +188,22 @@
         "id": "fault-finding",
         "titleSi": "විදුලි දෝෂ පරීක්ෂාව",
         "titleEn": "Fault Finding",
-        "descriptionSi": "නිවාස සහ ව්‍යාපාරික ස්ථානවල විදුලි දෝෂ හඳුනාගෙන පරීක්ෂා කිරීම."
+        "descriptionSi": "නිවාස සහ ව්‍යාපාරික ස්ථානවල විදුලි දෝෂ හඳුනාගෙන පරීක්ෂා කිරීම.",
+        "descriptionEn": "Inspection and identification of electrical faults in residential and commercial properties."
       },
       {
         "id": "repairs",
         "titleSi": "විදුලි අලුත්වැඩියාව",
         "titleEn": "Electrical Repairs",
-        "descriptionSi": "විදුලි පද්ධති හා උපාංගවල ඇති දෝෂ සඳහා අලුත්වැඩියා සේවා."
+        "descriptionSi": "විදුලි පද්ධති හා උපාංගවල ඇති දෝෂ සඳහා අලුත්වැඩියා සේවා.",
+        "descriptionEn": "Repair services for faults in electrical systems, wiring and equipment."
       },
       {
         "id": "institutional",
         "titleSi": "ආයතනික නඩත්තු සේවා",
         "titleEn": "Institutional Maintenance",
-        "descriptionSi": "ආයතන සහ ව්‍යාපාරික ස්ථාන සඳහා සැලසුම්ගත විදුලි නඩත්තු සේවා."
+        "descriptionSi": "ආයතන සහ ව්‍යාපාරික ස්ථාන සඳහා සැලසුම්ගත විදුලි නඩත්තු සේවා.",
+        "descriptionEn": "Planned electrical maintenance services for institutions and commercial premises."
       }
     ],
     "other": [
@@ -202,19 +211,22 @@
         "id": "periodic-inspection",
         "titleSi": "වරින් වර පරීක්ෂා කිරීම",
         "titleEn": "Periodic Inspection",
-        "descriptionSi": "විදුලි පද්ධතිවල තත්ත්වය පරීක්ෂා කර නඩත්තු අවශ්‍යතා හඳුනාගැනීම."
+        "descriptionSi": "විදුලි පද්ධතිවල තත්ත්වය පරීක්ෂා කර නඩත්තු අවශ්‍යතා හඳුනාගැනීම.",
+        "descriptionEn": "Routine inspections to assess electrical system condition and identify maintenance requirements."
       },
       {
         "id": "lighting-maintenance",
         "titleSi": "ආලෝකකරණ නඩත්තුව",
         "titleEn": "Lighting Maintenance",
-        "descriptionSi": "පවතින ආලෝකකරණ පද්ධතිවල දෝෂ පරීක්ෂා කිරීම සහ නඩත්තු කිරීම."
+        "descriptionSi": "පවතින ආලෝකකරණ පද්ධතිවල දෝෂ පරීක්ෂා කිරීම සහ නඩත්තු කිරීම.",
+        "descriptionEn": "Inspection, troubleshooting and maintenance of existing lighting systems."
       },
       {
         "id": "panel-maintenance",
         "titleSi": "පැනල් සහ සම්බන්ධතා නඩත්තුව",
         "titleEn": "Panel & Connection Maintenance",
-        "descriptionSi": "විදුලි පැනල් සහ සම්බන්ධතා පරීක්ෂා කිරීම හා අවශ්‍ය නඩත්තු කටයුතු."
+        "descriptionSi": "විදුලි පැනල් සහ සම්බන්ධතා පරීක්ෂා කිරීම හා අවශ්‍ය නඩත්තු කටයුතු.",
+        "descriptionEn": "Inspection and maintenance of electrical panels and electrical connections."
       }
     ]
   },
