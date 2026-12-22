@@ -331,6 +331,15 @@
       "descriptionSi": "උද්‍යාන ආලෝකකරණය සහ අනෙකුත් විදුලි අවශ්‍යතා සඳහා භූගත හා පිටත විදුලි කේබල් ඇදීම සහ සවිකිරීම.",
       "descriptionEn": "Electrical cable routing and installation for garden lighting and outdoor electrical requirements.",
       "category": "Outdoor Electrical Work"
+    },
+    {
+      "id": "project-4fc4948e-2fd9-4cc9-9c24-73175a265419",
+      "file": "1797976108636-img-20230502-104059.jpg",
+      "titleSi": "ප්‍රධාන විදුලි පුවරුව බිත්තියට සවි කිරීම",
+      "titleEn": "Main Distribution Board Wall Mounting",
+      "descriptionSi": "ප්‍රධාන විදුලි බෙදාහැරීමේ පුවරුව නිසි ස්ථානයේ බිත්තියට ආරක්ෂිතව සවි කිරීම.",
+      "descriptionEn": "Secure wall mounting of the main electrical distribution board at the designated location.",
+      "category": "ElectricalElectrical Panel Installation"
     }
   ]
 }
