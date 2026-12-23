@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 1,
+  "site": {
+    "companyName": "DENETH ELECTRICAL (PVT) LTD.",
+    "tagline": "Your Trusted Electrical Partner",
+    "registrationNo": "PV 00351465",
+    "serviceAreasSi": "කොළඹ සහ ගාල්ල අවට",
+    "serviceAreasEn": "Colombo & Galle Areas, Sri Lanka",
+    "language": [
+      "si",
+      "en"
+    ],
+    "seo": {
+      "title": "DENETH ELECTRICAL (PVT) LTD | Your Trusted Electrical Partner",
+      "description": "Professional new electrical installations, wiring, CCTV, repairs and maintenance services around Colombo and Galle, Sri Lanka."
+    }
+  },
+  "branding": {
+    "logo": "assets/logo-1797979390305-deneth-electrical-services-l.png",
+    "heroImage": "assets/hero-1797980163486-trusted-electrical-solutions.png",
+    "colors": {
+      "navy": "#07172f",
+      "navy2": "#0b2e57",
+      "gold": "#ffd22f",
+      "blue": "#0878df",
+      "ink": "#14263d",
+      "muted": "#60748d",
+      "pale": "#edf4fc"
+    },
+    "fontFamily": "Arial, Noto Sans Sinhala, sans-serif"
+  },
+  "navigation": [
+    {
+      "id": "new-work",
+      "labelSi": "නව විදුලි වැඩ",
+      "labelEn": "New Work",
+      "target": "home-work"
+    },
+    {
+      "id": "maintenance",
+      "labelSi": "නඩත්තු සේවා",
+      "labelEn": "Maintenance",
+      "target": "maintenance"
+    },
+    {
+      "id": "about",
+      "labelSi": "අප ගැන",
+      "labelEn": "About",
+      "target": "about"
+    },
+    {
+      "id": "projects",
+      "labelSi": "ව්‍යාපෘති",
+      "labelEn": "Projects",
+      "target": "gallery"
+    },
+    {
+      "id": "contact",
+      "labelSi": "අමතන්න",
+      "labelEn": "Contact",
+      "target": "contact"
+    }
+  ],
+  "hero": {
+    "eyebrow": "DENETH ELECTRICAL (PVT) LTD. · Your Trusted Electrical Partner",
+    "headingSi": "ඔබේ විදුලි අවශ්‍යතාවලට විශ්වාසනීය විසඳුමක්!",
+    "descriptionSi": "නිවාස සහ ව්‍යාපාරික ස්ථාන සඳහා නව විදුලි ස්ථාපන, Wiring, CCTV, දෝෂ පරීක්ෂා කිරීම සහ නඩත්තු සේවා. Colombo & Galle Areas.",
+    "primaryButtonSi": "දැන් අමතන්න",
+    "secondaryButtonSi": "WhatsApp පණිවිඩයක්",
+    "headingEn": "Reliable Solutions for All Your Electrical Needs!",
+    "descriptionEn": "Professional electrical services for homes and businesses, including new electrical installations, house wiring, electrical modifications, CCTV installations, fault inspections, repairs and maintenance services across Colombo and Galle.",
+    "primaryButtonEn": "Call Now",
+    "secondaryButtonEn": "Send a WhatsApp Message"
+  },
+  "sections": [
+    {
+      "id": "home-work",
+      "enabled": true,
+      "titleSi": "නිවාස විදුලි වැඩ",
+      "titleEn": "Electrical Work",
+      "descriptionSi": "නිවාස විදුලි පද්ධති, Wiring, Lighting සහ Electrical Panel සේවා.",
+      "descriptionEn": "Professional electrical work for new homes and buildings, including house wiring, lighting installations, electrical panels and electrical modifications."
+    },
+    {
+      "id": "services",
+      "enabled": true,
+      "titleSi": "නව විදුලි වැඩ",
+      "titleEn": "New Electrical Work",
+      "descriptionSi": "නව ස්ථාපන, නිවාස Wiring සහ ව්‍යාපාරික විදුලි වැඩ සඳහා වෘත්තීය සේවාව.",
+      "descriptionEn": "Professional new electrical installations for homes, businesses and institutions, including wiring, lighting, electrical modifications and panel installations."
+    },
+    {
+      "id": "maintenance",
+      "enabled": true,
+      "titleSi": "විදුලි නඩත්තු සේවා",
+      "titleEn": "Electrical Maintenance Services",
+      "descriptionSi": "ආරක්ෂිත සහ විශ්වාසනීය ක්‍රියාකාරිත්වය පවත්වා ගැනීමට නඩත්තු හා අලුත්වැඩියා සේවා.",
+      "descriptionEn": "Professional electrical services and maintenance solutions designed to ensure safety, reliability and efficient operation of your electrical systems."
+    },
+    {
+      "id": "other-services",
+      "enabled": true,
+      "titleSi": "අපගේ අනෙකුත් සේවා",
+      "titleEn": "Our Other Services",
+      "descriptionSi": "අවශ්‍යතාවය අනුව ලබාගත හැකි අමතර නඩත්තු සේවා.",
+      "descriptionEn": "Additional maintenance services to support the safety, performance and long-term reliability of your electrical systems."
+    },
+    {
+      "id": "gallery",
+      "enabled": true,
+      "titleSi": "අපගේ නිම කළ ව්‍යාපෘති",
+      "titleEn": "Our Completed Projects",
+      "descriptionSi": "DENETH ELECTRICAL විසින් සිදුකළ විදුලි වැඩවල ඡායාරූප.",
+      "descriptionEn": "Explore our completed electrical projects and see the quality of our workmanship, professional standards and commitment to customer satisfaction."
+    },
+    {
+      "id": "about",
+      "enabled": true,
+      "titleSi": "DENETH ELECTRICAL ගැන",
+      "titleEn": "About Us",
+      "descriptionSi": "DENETH ELECTRICAL (PVT) LTD. ආයතනය ලෙස අපි ආරක්ෂාව, උසස් තත්ත්වයේ වැඩ නිමාව සහ පාරිභෝගික තෘප්තිය ප්‍රමුඛ කරගනිමින් විශ්වාසනීය විදුලි සේවා සපයන්නෙමු. කොළඹ සහ ගාල්ල අවට නිවාස හා ව්‍යාපාරික පාරිභෝගිකයන් සඳහා අපගේ සේවාවන් ලබා දෙන්නෙමු.",
+      "descriptionEn": "At DENETH ELECTRICAL (PVT) LTD., we provide dependable electrical solutions with a strong commitment to safety, quality workmanship and customer satisfaction. We proudly serve residential and commercial customers across Colombo and Galle."
+    },
+    {
+      "id": "whatsapp-qr",
+      "enabled": true,
+      "titleSi": "WhatsApp Business",
+      "titleEn": "WhatsApp Business",
+      "descriptionSi": "අපගේ WhatsApp QR කේතය Scan කිරීමෙන් DENETH ELECTRICAL (PVT) LTD. ආයතනය සමඟ ඉක්මනින් සහ පහසුවෙන් සම්බන්ධ වී විදුලි සේවා පිළිබඳ විමසීම් සහ සේවා ඉල්ලීම් ඉදිරිපත් කළ හැකිය.",
+      "descriptionEn": "Scan our WhatsApp QR code to contact DENETH ELECTRICAL (PVT) LTD. quickly and conveniently for inquiries and electrical service requests."
+    },
+    {
+      "id": "contact",
+      "enabled": true,
+      "titleSi": "අදම අප අමතන්න",
+      "titleEn": "Contact Us",
+      "descriptionSi": "වෘත්තීය විදුලි සේවා, නඩත්තු කටයුතු, විමසීම් සහ මිල ගණන් ලබා ගැනීම සඳහා DENETH ELECTRICAL (PVT) LTD. ආයතනය අමතන්න. ඔබට අවශ්‍ය සහාය ලබාදීමට අපගේ කණ්ඩායම සූදානම්.",
+      "descriptionEn": "Contact DENETH ELECTRICAL (PVT) LTD. for professional electrical services, maintenance, inquiries and quotations. Our team is ready to assist you."
+    }
+  ],
+  "services": {
+    "newWork": [
+      {
+        "id": "house-wiring",
+        "titleSi": "නව නිවාස විදුලි Wiring කිරීම",
+        "titleEn": "New House Electrical Wiring",
+        "descriptionSi": "නව නිවාස සහ ගොඩනැගිලි සඳහා සැලසුම් සහගතව, ආරක්ෂිතව විදුලි රැහැන් පද්ධති සවිකිරීම.",
+        "descriptionEn": "Planned and safe electrical wiring installations for newly built houses and buildings.",
+        "detailSi": "විදුලි ලක්ෂ්‍ය සැලසුම් කිරීම, conduit සහ switch box සවිකිරීම, concealed wiring සහ පරිපථ සම්බන්ධතා ඇතුළත් වේ. වැඩ ආරම්භයට පෙර අවශ්‍යතාවය අනුව උපදෙස් ලබා දෙන්නෙමු.",
+        "detailEn": "Includes planning electrical points, installing conduits and switch boxes, concealed wiring and circuit connections. We discuss the requirements before work begins.",
+        "image": "https://images.pexels.com/photos/29871587/pexels-photo-29871587/free-photo-of-electrician-working-on-renovation-project-in-turkiye.jpeg?auto=compress&dpr=1&h=750&w=1260"
+      },
+      {
+        "id": "cctv",
+        "titleSi": "CCTV කැමරා ස්ථාපනය",
+        "titleEn": "CCTV Camera Installation",
+        "descriptionSi": "නිවාස, කාර්යාල සහ ව්‍යාපාරික ස්ථාන සඳහා CCTV කැමරා පද්ධති ස්ථාපනය හා සම්බන්ධතා.",
+        "descriptionEn": "CCTV camera system installation and connections for homes, offices and commercial premises.",
+        "detailSi": "ස්ථානයට ගැළපෙන කැමරා ස්ථාන තෝරාගැනීම, කේබල් මාර්ග සැලසුම් කිරීම, කැමරා සහ පටිගත කිරීමේ පද්ධති සම්බන්ධ කිරීම ඇතුළත් වේ.",
+        "detailEn": "Includes selecting suitable camera positions, planning cable routes, installing cameras and connecting the recording system.",
+        "image": "https://images.pexels.com/photos/37591155/pexels-photo-37591155.jpeg?cs=srgb&dl=pexels-giantasparagus-37591155.jpg&fm=jpg"
+      },
+      {
+        "id": "lighting",
+        "titleSi": "විදුලි ලාම්පු සහ Lighting Fittings සවිකිරීම",
+        "titleEn": "Lighting Fittings Installation",
+        "descriptionSi": "නිවාස සහ ව්‍යාපාරික ස්ථාන සඳහා LED ලාම්පු, අලංකාර ලාම්පු සහ අනෙකුත් Lighting Fittings සවිකිරීම.",
+        "descriptionEn": "Installation of LED lights, decorative light fittings and other lighting fixtures for homes and commercial premises.",
+        "detailSi": "අභ්‍යන්තර හා බාහිර ආලෝකකරණ, LED ලාම්පු, decorative lighting සහ අවශ්‍ය wiring සවිකිරීම් සිදු කරයි.",
+        "detailEn": "Includes indoor and outdoor lighting, LED fittings, decorative lighting and the required electrical wiring.",
+        "image": "https://images.pexels.com/photos/4792521/pexels-photo-4792521.jpeg?auto=compress&dpr=1&h=750&w=1260"
+      },
+      {
+        "id": "commercial",
+        "titleSi": "ව්‍යාපාරික විදුලි ස්ථාපන",
+        "titleEn": "Commercial Electrical Work",
+        "descriptionSi": "කාර්යාල, වෙළඳසැල් සහ අනෙකුත් ව්‍යාපාරික ගොඩනැගිලි සඳහා විදුලි ස්ථාපන හා වැඩිදියුණු කිරීම්.",
+        "descriptionEn": "Electrical installations and upgrades for offices, shops and other commercial buildings.",
+        "detailSi": "නව පරිපථ, ආලෝකකරණ, බල සම්බන්ධතා සහ පැනල් ආශ්‍රිත වැඩ ව්‍යාපෘතියේ අවශ්‍යතාවයට අනුව සිදු කරයි.",
+        "detailEn": "New circuits, lighting, power connections and panel-related work are carried out according to project requirements.",
+        "image": "https://images.pexels.com/photos/9679179/pexels-photo-9679179.jpeg?auto=compress&dpr=1&h=750&w=1260"
+      },
+      {
+        "id": "temporary-db",
+        "titleSi": "විදුලි සැපයුම ලබාගැනීම සඳහා තාවකාලික DB සවිකිරීම",
+        "titleEn": "Temporary Distribution Board (DB) Installation",
+        "descriptionSi": "ඉදිකිරීම් සහ අනෙකුත් ව්‍යාපෘති කටයුතු සඳහා අවශ්‍ය තාවකාලික විදුලි සැපයුම ලබාගැනීමට, අදාළ ආරක්ෂක අවශ්‍යතා අනුව තාවකාලික DB පුවරුවක් සවිකිරීම.",
+        "descriptionEn": "Installation of a temporary distribution board to support temporary electricity supply for construction and other project work, subject to applicable safety requirements.",
+        "detailSi": "තාවකාලික DB පුවරුව, ආරක්ෂණ උපාංග සහ සම්බන්ධතා ව්‍යාපෘතියේ අවශ්‍යතාවය හා අදාළ විදුලි ආරක්ෂක ප්‍රමිතීන් අනුව සකස් කර පරීක්ෂා කරනු ලැබේ.",
+        "detailEn": "The temporary DB, protective devices and connections are selected and checked according to project requirements and applicable electrical safety standards.",
+        "image": "https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&dpr=1&h=750&w=1260"
+      }
+    ],
+    "maintenance": [
+      {
+        "id": "fault-finding",
+        "titleSi": "විදුලි දෝෂ පරීක්ෂාව",
+        "titleEn": "Fault Finding",
+        "descriptionSi": "නිවාස සහ ව්‍යාපාරික ස්ථානවල විදුලි දෝෂ හඳුනාගෙන පරීක්ෂා කිරීම.",
+        "descriptionEn": "Inspection and identification of electrical faults in residential and commercial properties."
+      },
+      {
+        "id": "repairs",
+        "titleSi": "විදුලි අලුත්වැඩියා සේවා",
+        "titleEn": "Electrical Repairs",
+        "descriptionSi": "විදුලි රැහැන්, ස්විච්, සොකට්, ලාම්පු, DB සහ අනෙකුත් විදුලි උපාංගවල දෝෂ පරීක්ෂා කර අවශ්‍ය අලුත්වැඩියා සිදු කිරීම.",
+        "descriptionEn": "Inspection and repair of faults in electrical wiring, switches, sockets, lighting, distribution boards and other electrical equipment."
+      },
+      {
+        "id": "institutional",
+        "titleSi": "ආයතනික නඩත්තු සේවා",
+        "titleEn": "Institutional Maintenance",
+        "descriptionSi": "ආයතන සහ ව්‍යාපාරික ස්ථාන සඳහා සැලසුම්ගත විදුලි නඩත්තු සේවා.",
+        "descriptionEn": "Planned electrical maintenance services for institutions and commercial premises."
+      }
+    ],
+    "other": [
+      {
+        "id": "periodic-inspection",
+        "titleSi": "වරින් වර පරීක්ෂා කිරීම",
+        "titleEn": "Periodic Inspection",
+        "descriptionSi": "විදුලි පද්ධතිවල තත්ත්වය පරීක්ෂා කර නඩත්තු අවශ්‍යතා හඳුනාගැනීම.",
+        "descriptionEn": "Routine inspections to assess electrical system condition and identify maintenance requirements."
+      },
+      {
+        "id": "lighting-maintenance",
+        "titleSi": "ආලෝකකරණ නඩත්තුව",
+        "titleEn": "Lighting Maintenance",
+        "descriptionSi": "පවතින ආලෝකකරණ පද්ධතිවල දෝෂ පරීක්ෂා කිරීම සහ නඩත්තු කිරීම.",
+        "descriptionEn": "Inspection, troubleshooting and maintenance of existing lighting systems."
+      },
+      {
+        "id": "panel-maintenance",
+        "titleSi": "පැනල් සහ සම්බන්ධතා නඩත්තුව",
+        "titleEn": "Panel & Connection Maintenance",
+        "descriptionSi": "විදුලි පැනල් සහ සම්බන්ධතා පරීක්ෂා කිරීම හා අවශ්‍ය නඩත්තු කටයුතු.",
+        "descriptionEn": "Inspection and maintenance of electrical panels and electrical connections."
+      }
+    ]
+  },
+  "about": {
+    "descriptionSi": "ඔබගේ නිවසේ හෝ ව්‍යාපාරික ස්ථානයේ විදුලි දෝෂයක්, අලුත්වැඩියාවක් හෝ නව ස්ථාපනයක් අවශ්‍ය වූ විට අප අමතන්න. ආරක්ෂාව, ගුණාත්මකභාවය සහ පාරිභෝගික තෘප්තිය අපගේ ප්‍රමුඛතාවයයි.",
+    "descriptionEn": "DENETH ELECTRICAL (PVT) LTD. is your trusted electrical partner, providing reliable and professional electrical solutions for residential and commercial properties. Our services include new electrical installations, house wiring, electrical modifications, CCTV systems, fault finding, repairs and maintenance. We are committed to quality workmanship, safety and customer satisfaction across Colombo and Galle."
+  },
+  "promise": {
+    "headingSi": "ඔබේ ආරක්ෂාව අපේ වගකීමයි!",
+    "headingEn": "Your Safety... Our Priority..."
+  },
+  "contact": {
+    "phone1": "0773 905 977",
+    "phone1Link": "+94773905977",
+    "phone2": "0719 31 61 73",
+    "phone2Link": "+94719316173",
+    "whatsapp": "94773905977",
+    "email": "denethelectrical@gmail.com",
+    "facebook": "https://www.facebook.com/share/18bVHcwc9S/",
+    "tiktok": "https://www.tiktok.com/@chanaka.rabel5?_r=1&_t=ZS-9BSmUTnhJwa",
+    "instagram": "https://www.instagram.com/deneth_electrical?gwpx=MWFkdDk1aHk5ZTN2aw==",
+    "whatsappQr": "gallery/whatsapp-business-qr.jpg"
+  },
+  "gallery": [
+    {
+      "id": "project-1",
+      "file": "1797997503364-k06oi-img-20210327-085829.jpg",
+      "titleSi": "මාතලේ ඇල්කඩුව නිවසේ විදුලි වැඩ",
+      "titleEn": "Matale Elkaduwa House Electrical Project",
+      "descriptionSi": "මාතලේ ඇල්කඩුව ප්‍රදේශයේ නිවසක විදුලි පද්ධති ස්ථාපනය, ආලෝකකරණ සහ විදුලි සවිකිරීම් කටයුතු සාර්ථකව නිම කරන ලදී.",
+      "descriptionEn": "Completed electrical installation, lighting and electrical fitting work at a residential property in Elkaduwa, Matale.",
+      "category": "Residential Electrical Work",
+      "photos": [
+        "1797997503364-k06oi-img-20210327-085829.jpg",
+        "1797998147285-pgy1t-img-20200608-185115.jpg",
+        "1797998189128-p3ria-img-20200527-154202.jpg",
+        "1797998262300-dy4cy-img-20200610-185016.jpg",
+        "1797998421767-e9az3-img-20200608-185104.jpg"
+      ],
+      "locationSi": "මාතලේ, ඇල්කඩුව",
+      "locationEn": "Elkaduwa, Matale",
+      "beforePhotos": [],
+      "afterPhotos": []
+    },
+    {
+      "id": "project-2",
+      "file": "20250326_201633.jpg",
+      "titleSi": "වැලිගම මහල් නිවාසයේ විදුලි වැඩ",
+      "titleEn": "Weligama Apartment Electrical Project",
+      "descriptionSi": "වැලිගම ප්‍රදේශයේ මහල් නිවාසයක විදුලි පද්ධති ස්ථාපනය, ආලෝකකරණ සහ විදුලි සවිකිරීම් කටයුතු.",
+      "descriptionEn": "Electrical installation, lighting and electrical fitting work at an apartment in Weligama.",
+      "category": "Residential Electrical Work",
+      "locationSi": "වැලිගම",
+      "locationEn": "Weligama",
+      "photos": [
+        "20250326_201633.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
+    },
+    {
+      "id": "project-3",
+      "file": "1797986310692-qwa0q-img-20240521-122520.jpg",
+      "titleSi": "බට සහ ස්විච් බොක්ස් සවිකිරීම හා බිත්ති කඩා වයර් ඇදීම",
+      "titleEn": "Electrical Conduit & Switch Box Installation with Wall Chasing and Wiring",
+      "descriptionSi": "විදුලි බට සහ ස්විච් බොක්ස් සවිකිරීම, බිත්ති කඩා වයර් ඇදීම සහ නිසි ප්‍රමිතියට අනුව ආරක්ෂිතව විදුලි ස්ථාපන කටයුතු සිදු කිරීම.",
+      "descriptionEn": "Installation of electrical conduits and switch boxes, wall chasing, and concealed electrical wiring. All work is carried out with proper alignment, neat finishing, and attention to electrical safety.",
+      "category": "Electrical Wiring & Installation",
+      "photos": [
+        "1797986310692-qwa0q-img-20240521-122520.jpg"
+      ],
+      "locationSi": "",
+      "locationEn": "",
+      "beforePhotos": [],
+      "afterPhotos": []
+    },
+    {
+      "id": "project-4",
+      "file": "20250707_125248.jpg",
+      "titleSi": "විදුලි කේබල් සවිකිරීම",
+      "titleEn": "Electrical Cable Installation",
+      "descriptionSi": "විදුලි කේබල් ඇදීම හා සවිකිරීම.",
+      "descriptionEn": "Electrical cable routing and installation.",
+      "category": "Electrical",
+      "locationSi": "",
+      "locationEn": "",
+      "photos": [
+        "20250707_125248.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
+    },
+    {
+      "id": "project-5",
+      "file": "wiring-installation.jpg",
+      "titleSi": "විදුලි උපකරණ Wiring",
+      "titleEn": "Electrical Equipment Wiring",
+      "descriptionSi": "විදුලි උපකරණවල terminal wiring හා සම්බන්ධතා.",
+      "descriptionEn": "Equipment terminal wiring and cable connections.",
+      "category": "Electrical",
+      "locationSi": "",
+      "locationEn": "",
+      "photos": [
+        "wiring-installation.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
+    },
+    {
+      "id": "project-6",
+      "file": "electrical-panel.jpg",
+      "titleSi": "විදුලි Control Panel",
+      "titleEn": "Electrical Control Panel",
+      "descriptionSi": "Control Panel wiring සහ component සැකසීම.",
+      "descriptionEn": "Control panel wiring and component layout.",
+      "category": "Electrical",
+      "locationSi": "",
+      "locationEn": "",
+      "photos": [
+        "electrical-panel.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
+    },
+    {
+      "id": "project-7",
+      "file": "1797977571022-20250603-211728.jpg",
+      "titleSi": "අලංකාර LED ආලෝකකරණය",
+      "titleEn": "Decorative Tree Lighting",
+      "descriptionSi": "රාත්‍රී කාලයට අලංකාර LED ආලෝකකරණ ස්ථාපනය.",
+      "descriptionEn": "Warm LED decorative lighting installation.",
+      "category": "Lighting",
+      "locationSi": "",
+      "locationEn": "",
+      "photos": [
+        "1797977571022-20250603-211728.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
+    },
+    {
+      "id": "project-8",
+      "file": "1797976677349-img-20260717-wa0030.jpg",
+      "titleSi": "උද්‍යාන හා පිටත ආලෝකකරණය",
+      "titleEn": "Garden & Outdoor Lighting",
+      "descriptionSi": "පිටත පරිසරය සඳහා අලංකාර ආලෝකකරණය.",
+      "descriptionEn": "Outdoor decorative lighting installation.",
+      "category": "Lighting",
+      "locationSi": "",
+      "locationEn": "",
+      "photos": [
+        "1797976677349-img-20260717-wa0030.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
+    },
+    {
+      "id": "project-35c04738-a191-4793-a631-abee24ea1f5d",
+      "file": "1797902755715-img-20260704-wa0016.jpg",
+      "titleSi": "උද්‍යාන විදුලි කේබල් සවිකිරීම",
+      "titleEn": "Garden Electrical Cable Installation",
+      "descriptionSi": "උද්‍යාන ආලෝකකරණය සහ අනෙකුත් විදුලි අවශ්‍යතා සඳහා භූගත හා පිටත විදුලි කේබල් ඇදීම සහ සවිකිරීම.",
+      "descriptionEn": "Electrical cable routing and installation for garden lighting and outdoor electrical requirements.",
+      "category": "Outdoor Electrical Work",
+      "locationSi": "",
+      "locationEn": "",
+      "photos": [
+        "1797902755715-img-20260704-wa0016.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
+    },
+    {
+      "id": "project-4fc4948e-2fd9-4cc9-9c24-73175a265419",
+      "file": "1797976108636-img-20230502-104059.jpg",
+      "titleSi": "ප්‍රධාන විදුලි පුවරුව බිත්තියට සවි කිරීම",
+      "titleEn": "Main Distribution Board Wall Mounting",
+      "descriptionSi": "ප්‍රධාන විදුලි බෙදාහැරීමේ පුවරුව නිසි ස්ථානයේ බිත්තියට ආරක්ෂිතව සවි කිරීම.",
+      "descriptionEn": "Secure wall mounting of the main electrical distribution board at the designated location.",
+      "category": "ElectricalElectrical Panel Installation",
+      "locationSi": "",
+      "locationEn": "",
+      "photos": [
+        "1797976108636-img-20230502-104059.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
+    },
+    {
+      "id": "project-7e8036e0-e4a6-4c89-8a36-c1a664fb7bc5",
+      "file": "1797982653824-5-1.jpg",
+      "titleSi": "සුඛෝපභෝගී විලා නිවසක LED ආලෝකකරණ සහ විදුලි ලාම්පු සවිකිරීම",
+      "titleEn": "Luxury Villa LED Lighting & Light Fittings Installation",
+      "descriptionSi": "සුඛෝපභෝගී විලා නිවසක් සඳහා නවීන LED ආලෝකකරණ පද්ධති සහ අලංකාර විදුලි ලාම්පු සවිකිරීම සාර්ථකව නිම කරන ලදී. නිවසේ අලංකාරය, සුවපහසුව සහ ආරක්ෂාව වැඩිදියුණු වන පරිදි ගුණාත්මක විදුලි සේවාවක් ලබා දෙන ලදී.",
+      "descriptionEn": "Completed LED lighting and modern light fitting installation at a luxury villa. Carefully installed decorative lighting to enhance the beauty, comfort, and elegance of the living spaces while ensuring quality workmanship and electrical safety.",
+      "category": "Lighting & LED Installation",
+      "locationSi": "",
+      "locationEn": "",
+      "photos": [
+        "1797982653824-5-1.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
+    }
+  ]
+}
