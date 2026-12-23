@@ -131,6 +131,49 @@ body.gallery-lightbox-open{overflow:hidden}
  .whatsapp-float{right:12px;bottom:12px;padding:12px 16px;font-size:.95rem}
 }
 @media(min-width:520px) and (max-width:760px){#services .grid,#gallery .grid,#home-work .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Premium visual refinement */
+:root{--gold:#f2c94c;--gold-deep:#c99b2e;--navy:#06152b;--navy2:#0b2e57;--blue:#0878df}
+header{background:linear-gradient(110deg,#f0c95b 0%,#ffe59a 48%,#d6a83c 100%);border-bottom:3px solid #07172f;box-shadow:0 8px 26px #0410232b}
+.brand-logo{border:2px solid #fff;box-shadow:0 5px 18px #07172f24}
+nav a{transition:background .2s ease,color .2s ease,transform .2s ease}
+nav a:hover{transform:translateY(-1px)}
+.hero{min-height:640px;background-image:linear-gradient(90deg,rgba(3,14,31,.96) 0%,rgba(3,14,31,.78) 47%,rgba(3,14,31,.2) 100%),url('assets/deneth-home-hero.png')}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:9px;width:fit-content;padding:8px 14px;border:1px solid #f2c94c77;border-radius:999px;background:#06152b8c;letter-spacing:.7px}
+.hero h1{max-width:820px}
+.hero p{max-width:700px}
+.btn{transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 26px #0003}
+.trust-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:20px 7%;background:#07172f;border-top:1px solid #f2c94c55;border-bottom:1px solid #f2c94c55}
+.trust-item{display:flex;align-items:center;justify-content:center;gap:13px;padding:8px 14px;color:#fff}
+.trust-item+.trust-item{border-left:1px solid #ffffff26}
+.trust-icon{display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;border:1px solid #f2c94c99;border-radius:50%;color:#f2c94c;font-size:1.25rem}
+.trust-item strong,.trust-item small{display:block}
+.trust-item strong{color:#f5d77e;font-size:.98rem;font-weight:900;line-height:1.4}
+.trust-item small{margin-top:3px;color:#dce6f3;font-size:.84rem;font-weight:600}
+section{scroll-margin-top:100px}
+.title{max-width:900px}
+.title h2{position:relative;display:inline-block;padding-bottom:13px}
+.title h2:after{content:"";position:absolute;left:50%;bottom:0;width:68px;height:3px;border-radius:5px;background:linear-gradient(90deg,#c99b2e,#ffe59a);transform:translateX(-50%)}
+#services{background:linear-gradient(180deg,#f8fafc 0%,#edf3f9 100%)}
+#services .service-card{border:1px solid #dce5ef;border-top:4px solid #c99b2e;border-radius:15px;box-shadow:0 8px 24px #07172f0c}
+#services .service-card:hover{border-color:#d6b65d;box-shadow:0 16px 34px #07172f18}
+#maintenance .service-card,#other-services .service-card{border-top-color:#0b477e}
+#about .about-card{border:1px solid #e1e8f0;box-shadow:0 14px 36px #07172f10}
+#gallery{background:#f7f9fc}
+#gallery .gallery-card{border:1px solid #dce5ef;box-shadow:0 12px 30px #07172f12;transition:transform .2s ease,box-shadow .2s ease}
+#gallery .gallery-card:hover{transform:translateY(-4px);box-shadow:0 18px 38px #07172f20}
+.promise{border-top:3px solid #d5ac45;border-bottom:3px solid #d5ac45}
+.contact{border-top:5px solid #d5ac45}
+.footer{border-top:1px solid #d5ac45}
+@media(max-width:760px){
+ .hero{min-height:570px;background-image:linear-gradient(90deg,rgba(3,14,31,.92),rgba(3,14,31,.7)),url('assets/deneth-home-hero.png')}
+ .trust-strip{grid-template-columns:1fr;gap:5px;padding:14px 6%}
+ .trust-item{justify-content:flex-start;max-width:340px;width:100%;margin:0 auto;padding:10px 6px}
+ .trust-item+.trust-item{border-left:0;border-top:1px solid #ffffff22}
+ .trust-icon{flex-basis:40px;width:40px;height:40px}
+}
+
 </style>
 </head>
 <body>
@@ -140,7 +183,7 @@ body.gallery-lightbox-open{overflow:hidden}
 <span class="brand-name">DENETH <b>ELECTRICAL</b><small>(PVT) LTD. · YOUR TRUSTED ELECTRICAL PARTNER</small></span>
 </a>
 <nav aria-label="Main navigation">
-<a href="#home-work">නව විදුලි වැඩ | New Work</a><a href="#maintenance">නඩත්තු සේවා | Maintenance</a><a href="#about">අප ගැන | About</a><a href="#gallery">ව්‍යාපෘති | Projects</a><a href="#contact">අමතන්න | Contact</a>
+<a href="#services">නව විදුලි වැඩ | New Work</a><a href="#maintenance">නඩත්තු සේවා | Maintenance</a><a href="#about">අප ගැන | About</a><a href="#gallery">ව්‍යාපෘති | Projects</a><a href="#contact">අමතන්න | Contact</a>
 </nav>
 </header>
 <main id="top">
@@ -151,6 +194,12 @@ body.gallery-lightbox-open{overflow:hidden}
 <a class="btn" href="tel:+94773905977">📞 දැන් අමතන්න</a>
 <a class="btn whatsapp-hero" href="https://wa.me/94773905977" target="_blank" rel="noopener">🟢 WhatsApp පණිවිඩයක්</a>
 <a class="btn" id="free-quotation-btn" href="https://wa.me/94773905977?text=%E0%B6%B1%E0%B7%9C%E0%B6%B8%E0%B7%92%E0%B6%BD%E0%B7%9A%20%E0%B6%B8%E0%B7%92%E0%B6%BD%20%E0%B6%9C%E0%B6%AB%E0%B6%B1%E0%B7%8A%20%E0%B7%80%E0%B7%92%E0%B6%B8%E0%B7%83%E0%B7%93%E0%B6%B8%E0%B6%A7%20%E0%B6%9A%E0%B7%90%E0%B6%B8%E0%B6%AD%E0%B7%92%E0%B6%BA%E0%B7%92." target="_blank" rel="noopener">නොමිලේ මිල ගණන් විමසන්න</a>
+</div>
+
+<div class="trust-strip" aria-label="DENETH Electrical service highlights">
+  <div class="trust-item"><span class="trust-icon">⌂</span><div><strong>Residential & Commercial</strong><small>නිවාස සහ ව්‍යාපාරික සේවා</small></div></div>
+  <div class="trust-item"><span class="trust-icon">⚡</span><div><strong>Safety-Focused Work</strong><small>ආරක්ෂාවට මුල්තැන</small></div></div>
+  <div class="trust-item"><span class="trust-icon">📍</span><div><strong>Colombo & Galle</strong><small>කොළඹ සහ ගාල්ල අවට</small></div></div>
 </div>
 
 <section id="services">
@@ -165,10 +214,6 @@ body.gallery-lightbox-open{overflow:hidden}
 </div>
 </section>
 
-
-<section class="band" id="home-work">
-<div class="title"><h2>නිවාස විදුලි වැඩ | Home Electrical Work</h2><p>නිවාස විදුලි පද්ධති, Wiring, Lighting සහ Electrical Panel සේවා.</p></div>
-</section>
 <section class="band" id="maintenance">
 <div class="title"><h2>විදුලි නඩත්තු සේවා | Electrical Maintenance Services</h2><p>ආරක්ෂිත සහ විශ්වාසනීය ක්‍රියාකාරිත්වය පවත්වා ගැනීමට නඩත්තු හා අලුත්වැඩියා සේවා.</p></div>
 <div class="grid">
