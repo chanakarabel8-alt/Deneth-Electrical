@@ -21,14 +21,17 @@ header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-
 nav{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px}
 nav a{color:var(--navy);text-decoration:none;padding:9px 11px;border-radius:8px;font-size:1rem;font-weight:900}
 nav a:hover{background:var(--navy);color:var(--gold)}
-.hero{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:center;min-height:560px;padding:clamp(72px,9vw,120px) 7%;color:#fff;background-image:linear-gradient(90deg,rgba(4,16,35,.96) 0%,rgba(4,16,35,.78) 42%,rgba(4,16,35,.20) 100%),url('assets/deneth-home-hero.png');background-position:center right;background-size:cover}
+.hero{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:center;min-height:600px;padding:clamp(76px,10vw,132px) 7%;color:#fff;background-color:#041023;background-image:linear-gradient(90deg,rgba(4,16,35,.94) 0%,rgba(4,16,35,.72) 44%,rgba(4,16,35,.16) 100%),url('assets/deneth-home-hero.png');background-position:center right;background-size:cover;background-repeat:no-repeat}
 .hero:after{content:"⚡";position:absolute;right:7%;bottom:-65px;font-size:clamp(180px,30vw,390px);line-height:1;color:#ffffff08;z-index:-1}
 .eyebrow{color:var(--gold);font-size:1.08rem;font-weight:900;letter-spacing:.5px;text-shadow:0 2px 8px #0008}
-.hero h1{max-width:720px;margin:16px 0 20px;font-size:clamp(2.5rem,6.3vw,4.8rem);font-weight:900;line-height:1.22;letter-spacing:-1px;text-shadow:0 3px 14px #0008}
+.hero h1{max-width:780px;margin:16px 0 22px;font-size:clamp(2.9rem,7.2vw,5.6rem);font-weight:900;line-height:1.18;letter-spacing:-1.2px;text-shadow:0 4px 18px #000b}
 .hero h1 span{color:var(--gold)}
 .hero p{max-width:680px;color:#f0f6ff;font-size:1.22rem;font-weight:600;line-height:1.9;text-shadow:0 2px 8px #0009}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:8px 8px 0 0;min-height:54px;padding:14px 24px;border-radius:9px;text-decoration:none;font-size:1.06rem;font-weight:900;background:var(--gold);color:var(--navy);box-shadow:0 8px 20px #0002}
 .btn.alt{background:transparent;border:1px solid #fff;color:#fff;box-shadow:none}
+.btn.whatsapp-hero{background:#20c766;border:2px solid #fff;color:#062b19;box-shadow:0 9px 26px #001b2d70;font-size:1.12rem;padding:15px 27px}
+.btn.whatsapp-hero:hover{background:#16b85a;box-shadow:0 12px 30px #001b2d88}
+.whatsapp-float{background:#20c766;color:#062b19;border:2px solid #fff;font-size:1rem;padding:14px 20px;box-shadow:0 10px 30px #00152d70}
 .btn:hover{transform:translateY(-2px)}
 section{padding:clamp(44px,6vw,76px) 7%}
 .band{background:#f4f6f8}
@@ -89,11 +92,11 @@ body.gallery-lightbox-open{overflow:hidden}
  header{position:relative;justify-content:center;text-align:center;padding:10px 4%}
  .brand{justify-content:center;width:100%}.brand-logo{width:112px;height:76px;padding:4px;border-radius:8px}
  nav{width:100%;gap:2px}nav a{font-size:.83rem;padding:6px 8px}
- .hero{text-align:center;min-height:520px;padding:64px 6% 72px;background-image:linear-gradient(90deg,rgba(4,16,35,.84),rgba(4,16,35,.54)),url('assets/deneth-home-hero.png');background-position:64% center}
- .hero h1{max-width:100%;font-size:clamp(2.25rem,9.5vw,3.5rem);line-height:1.3}.hero p{max-width:620px;font-size:1.08rem;font-weight:600;margin-left:auto;margin-right:auto}
+ .hero{text-align:center;min-height:550px;padding:68px 6% 76px;background-image:linear-gradient(90deg,rgba(4,16,35,.88),rgba(4,16,35,.62)),url('assets/deneth-home-hero.png');background-position:64% center;background-size:cover}
+ .hero h1{max-width:100%;font-size:clamp(2.55rem,10.2vw,3.9rem);line-height:1.25}.hero p{max-width:620px;font-size:1.08rem;font-weight:600;margin-left:auto;margin-right:auto}
  section{padding:46px 6%}.grid{grid-template-columns:1fr;gap:15px}
  .gallery-card img{height:210px}.gallery-card .gallery-slider img{height:210px}.social-links a{width:min(100%,270px)}
- .whatsapp-float{right:12px;bottom:12px;padding:11px 14px;font-size:.9rem}
+ .whatsapp-float{right:12px;bottom:12px;padding:12px 16px;font-size:.95rem}
 }
 @media(min-width:520px) and (max-width:760px){#services .grid,#gallery .grid,#home-work .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
@@ -114,13 +117,9 @@ body.gallery-lightbox-open{overflow:hidden}
 <h1>ඔබේ විදුලි අවශ්‍යතාවලට<br><span>විශ්වාසනීය විසඳුමක්!</span></h1>
 <p>නිවාස සහ ව්‍යාපාරික ස්ථාන සඳහා නව විදුලි ස්ථාපන, Wiring, CCTV, දෝෂ පරීක්ෂා කිරීම සහ නඩත්තු සේවා. Colombo & Galle Areas.</p>
 <a class="btn" href="tel:+94773905977">📞 දැන් අමතන්න</a>
-<a class="btn alt" href="https://wa.me/94773905977" target="_blank" rel="noopener">WhatsApp පණිවිඩයක්</a>
+<a class="btn whatsapp-hero" href="https://wa.me/94773905977" target="_blank" rel="noopener">🟢 WhatsApp පණිවිඩයක්</a>
 <a class="btn" id="free-quotation-btn" href="https://wa.me/94773905977?text=%E0%B6%B1%E0%B7%9C%E0%B6%B8%E0%B7%92%E0%B6%BD%E0%B7%9A%20%E0%B6%B8%E0%B7%92%E0%B6%BD%20%E0%B6%9C%E0%B6%AB%E0%B6%B1%E0%B7%8A%20%E0%B7%80%E0%B7%92%E0%B6%B8%E0%B7%83%E0%B7%93%E0%B6%B8%E0%B6%A7%20%E0%B6%9A%E0%B7%90%E0%B6%B8%E0%B6%AD%E0%B7%92%E0%B6%BA%E0%B7%92." target="_blank" rel="noopener">නොමිලේ මිල ගණන් විමසන්න</a>
 </div>
-
-<section class="band" id="home-work">
-<div class="title"><h2>නිවාස විදුලි වැඩ | Home Electrical Work</h2><p>නිවාස විදුලි පද්ධති, Wiring, Lighting සහ Electrical Panel සේවා.</p></div>
-</section>
 
 <section id="services">
 <div class="title"><h2>නව විදුලි වැඩ | New Electrical Work</h2><p>නව ස්ථාපන, නිවාස Wiring සහ ව්‍යාපාරික විදුලි වැඩ සඳහා වෘත්තීය සේවාව.</p></div>
@@ -134,6 +133,10 @@ body.gallery-lightbox-open{overflow:hidden}
 </div>
 </section>
 
+
+<section class="band" id="home-work">
+<div class="title"><h2>නිවාස විදුලි වැඩ | Home Electrical Work</h2><p>නිවාස විදුලි පද්ධති, Wiring, Lighting සහ Electrical Panel සේවා.</p></div>
+</section>
 <section class="band" id="maintenance">
 <div class="title"><h2>විදුලි නඩත්තු සේවා | Electrical Maintenance Services</h2><p>ආරක්ෂිත සහ විශ්වාසනීය ක්‍රියාකාරිත්වය පවත්වා ගැනීමට නඩත්තු හා අලුත්වැඩියා සේවා.</p></div>
 <div class="grid">
