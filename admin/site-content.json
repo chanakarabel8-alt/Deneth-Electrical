@@ -270,11 +270,11 @@
     {
       "id": "project-2",
       "file": "20250326_201633.jpg",
-      "titleSi": "පැනල් කේබල් සැකසීම",
-      "titleEn": "Panel Cable Arrangement",
-      "descriptionSi": "පිළිවෙළට සිදුකළ කේබල් සම්බන්ධතා හා සැකසීම.",
-      "descriptionEn": "Neat cable routing and panel connections.",
-      "category": "Electrical"
+      "titleSi": "වැලිගම මහල් නිවාසයේ විදුලි වැඩ",
+      "titleEn": "Weligama Apartment Electrical Project",
+      "descriptionSi": "වැලිගම ප්‍රදේශයේ මහල් නිවාසයක විදුලි පද්ධති ස්ථාපනය, ආලෝකකරණ සහ විදුලි සවිකිරීම් කටයුතු.",
+      "descriptionEn": "Electrical installation, lighting and electrical fitting work at an apartment in Weligama.",
+      "category": "Residential Electrical Work"
     },
     {
       "id": "project-3",
