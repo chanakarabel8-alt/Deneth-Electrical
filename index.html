@@ -61,6 +61,12 @@ section{padding:clamp(44px,6vw,76px) 7%}
 .gallery-card .gallery-dots{display:flex;justify-content:center;gap:6px;padding:0 12px 12px}
 .gallery-card .gallery-dot{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:#b8c6d8;cursor:pointer}
 .gallery-card .gallery-dot.active{background:#0878df}
+.gallery-card .gallery-slider img,.gallery-card>img{cursor:zoom-in}
+.gallery-lightbox{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:5vw;background:rgba(2,10,22,.94)}
+.gallery-lightbox img{display:block;max-width:92vw;max-height:88vh;width:auto;height:auto;object-fit:contain;border-radius:8px;box-shadow:0 16px 50px #0008}
+.gallery-lightbox-close{position:absolute;top:18px;right:22px;width:46px;height:46px;border:1px solid #ffffff88;border-radius:50%;background:#102b4d;color:#fff;font-size:30px;line-height:1;cursor:pointer}
+.gallery-lightbox-close:hover{background:#244d78}
+body.gallery-lightbox-open{overflow:hidden}
 .gallery-card div{padding:16px 18px 19px}
 .gallery-card .gallery-slider{padding:0}
 .gallery-card .gallery-dots{padding:0 12px 12px}
@@ -234,6 +240,19 @@ section{padding:clamp(44px,6vw,76px) 7%}
       grid.append(card);
     });
   }
+  function openGalleryPhoto(src,alt){
+    const overlay=make('div','gallery-lightbox');
+    overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');overlay.setAttribute('aria-label',alt||'Project photo');
+    const full=make('img');full.src=src;full.alt=alt||'DENETH Electrical project photo';
+    const close=make('button','gallery-lightbox-close','×');close.type='button';close.setAttribute('aria-label','Close photo');
+    const dismiss=()=>{overlay.remove();document.body.classList.remove('gallery-lightbox-open');document.removeEventListener('keydown',onKey);};
+    const onKey=e=>{if(e.key==='Escape')dismiss();};
+    close.addEventListener('click',dismiss);
+    overlay.addEventListener('click',e=>{if(e.target===overlay)dismiss();});
+    full.addEventListener('click',e=>e.stopPropagation());
+    overlay.append(full,close);document.body.append(overlay);document.body.classList.add('gallery-lightbox-open');
+    document.addEventListener('keydown',onKey);close.focus();
+  }
   function renderGallery(){
     const grid=$('#gallery .grid');if(!grid)return;
     grid.replaceChildren();
@@ -242,7 +261,7 @@ section{padding:clamp(44px,6vw,76px) 7%}
       const photos=Array.isArray(item.photos)&&item.photos.length?item.photos:(Array.isArray(item.files)&&item.files.length?item.files:[item.file]).filter(Boolean);
       const slider=make('div','gallery-slider');
       const img=make('img');
-      img.src='gallery/'+photos[0];img.alt=choose(item.titleSi,item.titleEn);img.loading='lazy';
+      img.src='gallery/'+photos[0];img.alt=choose(item.titleSi,item.titleEn);img.loading='lazy';img.addEventListener('click',()=>openGalleryPhoto(img.src,img.alt));
       slider.append(img);
       let current=0;
       if(photos.length>1){
