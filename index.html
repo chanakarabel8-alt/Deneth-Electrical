@@ -277,6 +277,26 @@ section{padding:clamp(44px,6vw,76px) 7%}
     const about=section('about');setTitle('#about .title h2',about.titleSi,about.titleEn);setPara('#about .about-card p:first-child',data.about.descriptionSi,data.about.descriptionEn);
     const aboutPs=$all('#about .about-card p');if(aboutPs[1])aboutPs[1].innerHTML='<strong>'+choose(data.site.serviceAreasSi,data.site.serviceAreasEn)+'</strong>';
     const promise=$('.promise h2');if(promise)promise.textContent=choose(data.promise.headingSi,data.promise.headingEn);const promiseSubtitle=$('.promise-subtitle');if(promiseSubtitle)promiseSubtitle.hidden=lang==='en';
+    const whyTitle=$('#why-choose .title h2');
+    const whyDesc=$('#why-choose .title p');
+    if(whyTitle)whyTitle.textContent=choose('අපව තෝරාගන්නේ ඇයි?','Why Choose DENETH?');
+    if(whyDesc)whyDesc.textContent=choose('ඔබගේ විදුලි අවශ්‍යතා සඳහා DENETH ELECTRICAL සමඟ එක්වීමට හේතු.','Reasons to choose DENETH ELECTRICAL for your electrical needs.');
+    const whyGrid=$('#why-choose .grid');
+    if(whyGrid){
+      const reasons=[
+        {icon:'✓',titleSi:'ගුණාත්මක වැඩ නිමාව',titleEn:'Quality Workmanship',descSi:'සැලකිලිමත්ව සහ පිළිවෙළට විදුලි ස්ථාපන හා සේවා කටයුතු සිදු කිරීම.',descEn:'Carrying out electrical installations and services carefully and neatly.'},
+        {icon:'⚡',titleSi:'විදුලි ආරක්ෂාවට මුල්තැන',titleEn:'Electrical Safety',descSi:'විදුලි වැඩ සිදු කිරීමේදී ආරක්ෂාව සහ නිසි ක්‍රමවේද පිළිබඳ අවධානය යොමු කිරීම.',descEn:'Giving priority to safety and proper procedures when carrying out electrical work.'},
+        {icon:'🤝',titleSi:'විශ්වාසනීය සේවාව',titleEn:'Reliable Service',descSi:'ඔබගේ අවශ්‍යතාවය තේරුම්ගෙන වගකීමෙන් සේවාව ලබාදීමට කැපවීම.',descEn:'Committed to understanding your needs and providing a responsible service.'},
+        {icon:'★',titleSi:'පාරිභෝගික තෘප්තිය',titleEn:'Customer Satisfaction',descSi:'ඔබගේ අවශ්‍යතා සහ අපේක්ෂාවන්ට ගැළපෙන සේවාවක් ලබාදීම අපගේ අරමුණයි.',descEn:'Our goal is to provide a service that meets your needs and expectations.'}
+      ];
+      whyGrid.replaceChildren();
+      reasons.forEach(item=>{
+        const card=make('div','card');
+        card.append(make('h3','',item.icon+' '+choose(item.titleSi,item.titleEn)));
+        card.append(make('p','',choose(item.descSi,item.descEn)));
+        whyGrid.append(card);
+      });
+    }
     const qr=section('whatsapp-qr');setTitle('#whatsapp-qr .title h2',qr.titleSi,qr.titleEn);setPara('#whatsapp-qr .title p',qr.descriptionSi,qr.descriptionEn);
     const contact=section('contact');setTitle('#contact h2',contact.titleSi,contact.titleEn);
     const phones=$all('#contact .phone');if(phones[0]){phones[0].textContent=data.contact.phone1;phones[0].href='tel:'+data.contact.phone1Link;}if(phones[1]){phones[1].textContent=data.contact.phone2;phones[1].href='tel:'+data.contact.phone2Link;}
