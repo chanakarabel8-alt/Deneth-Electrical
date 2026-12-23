@@ -161,26 +161,6 @@
         "image": "gallery/1797984596393-1xmeo-20250204-095100.jpg"
       },
       {
-        "id": "control-panels",
-        "titleSi": "Control Panel සවිකිරීම",
-        "titleEn": "Electrical Control Panels",
-        "descriptionSi": "විදුලි පාලන පැනල්, ආරක්ෂණ උපාංග සහ පාලන සම්බන්ධතා නිසි පරිදි සවිකිරීම.",
-        "descriptionEn": "Installation and wiring of electrical control panels, protective devices and control connections.",
-        "detailSi": "අවශ්‍යතාවයට ගැළපෙන පැනල් සකස් කිරීම, උපාංග සවිකිරීම, wiring සහ සම්බන්ධතා පරීක්ෂා කිරීම සිදු කරයි.",
-        "detailEn": "Work includes panel preparation, fitting suitable components, wiring and checking electrical connections.",
-        "image": "gallery/20250522_114711.jpg"
-      },
-      {
-        "id": "transformer",
-        "titleSi": "Transformer Installation",
-        "titleEn": "Transformer Installation",
-        "descriptionSi": "ව්‍යාපෘතියේ විදුලි අවශ්‍යතා අනුව Transformer ස්ථාපන සහ සම්බන්ධතා කටයුතු සඳහා වෘත්තීය සහාය.",
-        "descriptionEn": "Professional support for transformer installation and associated electrical connections based on project requirements.",
-        "detailSi": "Transformer ස්ථාපනය සඳහා ස්ථානය, ධාරිතාව, ආරක්ෂක අවශ්‍යතා සහ අදාළ සම්බන්ධතා සුදුසුකම්ලත් තාක්ෂණික කණ්ඩායමක් විසින් සැලසුම් කර පරීක්ෂා කළ යුතුය. සේවාව ව්‍යාපෘතියේ විෂය පථය අනුව තහවුරු කරනු ලැබේ.",
-        "detailEn": "Transformer location, capacity, protection requirements and associated connections must be planned and checked by appropriately qualified personnel. Scope is confirmed for each project.",
-        "image": "gallery/1797985119036-s2d5z-img-20241016-092227.jpg"
-      },
-      {
         "id": "lighting",
         "titleSi": "විදුලි ලාම්පු සහ Lighting Fittings සවිකිරීම",
         "titleEn": "Lighting Fittings Installation",
