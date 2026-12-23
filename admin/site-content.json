@@ -253,12 +253,15 @@
   "gallery": [
     {
       "id": "project-1",
-      "file": "IMG_20230111_153450.jpg",
+      "file": "1797984596393-1xmeo-20250204-095100.jpg",
       "titleSi": "විදුලි පැනල් වැඩ",
       "titleEn": "Electrical Panel Work",
       "descriptionSi": "විදුලි බෙදාහැරීමේ පුවරු සවිකිරීම හා පරීක්ෂාව.",
       "descriptionEn": "Electrical distribution board installation and inspection.",
-      "category": "Electrical"
+      "category": "Electrical",
+      "photos": [
+        "1797984596393-1xmeo-20250204-095100.jpg"
+      ]
     },
     {
       "id": "project-2",
