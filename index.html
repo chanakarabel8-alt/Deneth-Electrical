@@ -49,9 +49,9 @@ section{padding:clamp(44px,6vw,76px) 7%}
 .card p{margin:0;color:#465c75;font-size:1.04rem;line-height:1.85}
 .service-card{position:relative;overflow:hidden;border-top:4px solid var(--blue);background:linear-gradient(145deg,#fff,#f6faff)}
 .gallery-card{padding:0;overflow:hidden}
-.gallery-card img{display:block;width:100%;height:255px;object-fit:cover;background:#e8eef6}
+.gallery-card img{display:block;width:100%;height:340px;object-fit:contain;background:#e8eef6}
 .gallery-card .gallery-slider{position:relative;padding:0}
-.gallery-card .gallery-slider img{width:100%;height:255px;object-fit:cover}
+.gallery-card .gallery-slider img{width:100%;height:340px;object-fit:contain;background:#e8eef6}
 .gallery-slider button{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;padding:0;border:1px solid #ffffffaa;border-radius:50%;background:#07172fcc;color:#fff;font-size:22px;line-height:1;cursor:pointer}
 .gallery-slider button:hover{background:#07172f}
 .gallery-slider .gallery-prev{left:10px}
@@ -78,7 +78,7 @@ section{padding:clamp(44px,6vw,76px) 7%}
 .footer{text-align:center;background:#041023;color:#b6c4d7;padding:20px 14px;font-size:.9rem}
 .whatsapp-float{position:fixed;right:18px;bottom:18px;z-index:30;background:#20c766;color:#062b19;text-decoration:none;font-weight:900;padding:12px 17px;border-radius:999px;box-shadow:0 10px 28px #00152d55;border:2px solid #fff}
 .whatsapp-float:hover{transform:translateY(-2px)}
-@media(min-width:900px){#services .grid{grid-template-columns:repeat(3,minmax(0,1fr))}#gallery .grid,#home-work .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:900px){#services .grid{grid-template-columns:repeat(3,minmax(0,1fr))}#gallery .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}#home-work .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){
  header{position:relative;justify-content:center;text-align:center;padding:10px 4%}
  .brand{justify-content:center;width:100%}.brand-logo{width:112px;height:76px;padding:4px;border-radius:8px}
@@ -86,7 +86,7 @@ section{padding:clamp(44px,6vw,76px) 7%}
  .hero{text-align:center;min-height:520px;padding:64px 6% 72px;background-image:linear-gradient(90deg,rgba(4,16,35,.84),rgba(4,16,35,.54)),url('assets/deneth-home-hero.png');background-position:64% center}
  .hero h1{max-width:100%;font-size:clamp(2.25rem,9.5vw,3.5rem);line-height:1.3}.hero p{max-width:620px;font-size:1.08rem;font-weight:600;margin-left:auto;margin-right:auto}
  section{padding:46px 6%}.grid{grid-template-columns:1fr;gap:15px}
- .gallery-card img{height:230px}.social-links a{width:min(100%,270px)}
+ .gallery-card img{height:280px}.gallery-card .gallery-slider img{height:280px}.social-links a{width:min(100%,270px)}
  .whatsapp-float{right:12px;bottom:12px;padding:11px 14px;font-size:.9rem}
 }
 @media(min-width:520px) and (max-width:760px){#services .grid,#gallery .grid,#home-work .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
