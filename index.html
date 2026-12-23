@@ -12,15 +12,15 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:95px}
 body{margin:0;font-family:Arial,"Noto Sans Sinhala",sans-serif;color:var(--ink);background:#f7f9fc;line-height:1.75;overflow-x:hidden}
-header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 5%;background:rgba(7,23,47,.97);border-bottom:3px solid var(--gold);box-shadow:0 8px 28px #04102322}
-.brand{display:flex;align-items:center;gap:12px;min-width:0;color:#fff;text-decoration:none}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 5%;background:linear-gradient(110deg,#b8860b 0%,#f5d76e 48%,#c99a2e 100%);border-bottom:3px solid var(--navy);box-shadow:0 8px 28px #04102333}
+.brand{display:flex;align-items:center;gap:12px;min-width:0;color:var(--navy);text-decoration:none}
 .brand-logo{display:block;width:142px;height:94px;padding:5px;background:#fff;border:2px solid #ffd22f;border-radius:10px;object-fit:contain;flex:0 0 auto;box-shadow:0 4px 14px #0003}
 .brand-name{display:flex;flex-direction:column;line-height:1.2;font-size:1.05rem;font-weight:900;letter-spacing:1px}
-.brand-name b{color:var(--gold)}
-.brand-name small{font-size:.63rem;letter-spacing:1.4px;color:#c5d7ee;margin-top:5px}
+.brand-name b{color:var(--navy)}
+.brand-name small{font-size:.63rem;letter-spacing:1.4px;color:#24364d;margin-top:5px}
 nav{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px}
-nav a{color:#fff;text-decoration:none;padding:8px 10px;border-radius:8px;font-size:.9rem;font-weight:700}
-nav a:hover{background:#ffffff18;color:var(--gold)}
+nav a{color:var(--navy);text-decoration:none;padding:8px 10px;border-radius:8px;font-size:.9rem;font-weight:700}
+nav a:hover{background:var(--navy);color:var(--gold)}
 .hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(60px,9vw,112px) 7%;color:#fff;background:linear-gradient(90deg,rgba(4,16,35,.97),rgba(4,16,35,.78)),url('assets/deneth-home-hero.png') center right/cover}
 .hero:after{content:"⚡";position:absolute;right:7%;bottom:-65px;font-size:clamp(180px,30vw,390px);line-height:1;color:#ffffff08;z-index:-1}
 .eyebrow{color:var(--gold);font-weight:800;letter-spacing:.4px}
@@ -210,7 +210,7 @@ section{padding:clamp(44px,6vw,76px) 7%}
   const nav=$('header nav');
   const switcher=make('button','language-switch','English');
   switcher.type='button';switcher.setAttribute('aria-label','Switch website language');
-  switcher.style.cssText='margin-left:8px;padding:7px 12px;border:1px solid #ffd22f;border-radius:8px;background:#ffd22f;color:#07172f;font-weight:800;cursor:pointer';
+  switcher.style.cssText='margin-left:8px;padding:7px 12px;border:1px solid #07172f;border-radius:8px;background:#07172f;color:#ffd22f;font-weight:800;cursor:pointer';
   if(nav)nav.after(switcher);
   const choose=(si,en)=>lang==='si'?(si||en||''):(en||si||'');
   const section=(id)=>data.sections.find(x=>x.id===id)||{};
