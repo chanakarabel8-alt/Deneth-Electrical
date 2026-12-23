@@ -51,6 +51,17 @@ section{padding:clamp(44px,6vw,76px) 7%}
 .card h3{margin:0 0 10px;color:#07396b;font-size:1.18rem;font-weight:900;line-height:1.55}
 .card p{margin:0;color:#465c75;font-size:1.04rem;line-height:1.85}
 .service-card{position:relative;overflow:hidden;border-top:4px solid var(--blue);background:linear-gradient(145deg,#fff,#f6faff)}
+.service-card{padding:0;display:flex;flex-direction:column;min-height:100%;transition:transform .2s ease,box-shadow .2s ease}
+.service-card:hover{transform:translateY(-5px);box-shadow:0 16px 34px #0b2b4d20}
+.service-card .service-photo{display:block;width:100%;height:190px;object-fit:cover;background:#e8eef6}
+.service-card .service-copy{display:flex;flex:1;flex-direction:column;padding:18px 20px 20px}
+.service-card .service-copy h3{margin:0 0 9px}
+.service-card .service-copy p{margin:0 0 12px}
+.service-card .service-detail{display:none;padding-top:10px;border-top:1px solid #dce8f5}
+.service-card.expanded .service-detail{display:block}
+.service-card .read-more{align-self:flex-start;margin-top:auto;padding:9px 16px;border:0;border-radius:7px;background:#0878df;color:#fff;font-weight:800;font-size:.95rem;cursor:pointer}
+.service-card .read-more:hover{background:#075eae}
+@media(max-width:760px){.service-card .service-photo{height:205px}}
 .gallery-card{padding:0;overflow:hidden}
 .gallery-card img{display:block;width:100%;height:250px;object-fit:contain;background:#e8eef6}
 .gallery-card .gallery-slider{position:relative;padding:0}
@@ -238,10 +249,26 @@ body.gallery-lightbox-open{overflow:hidden}
     const grid=$(selector);if(!grid)return;
     grid.replaceChildren();
     items.forEach((item,i)=>{
-      const card=make('div','card service-card');
-      card.append(make('h3','',(icons[i]||'⚡')+' '+choose(item.titleSi,item.titleEn)));
-      card.append(make('p','',choose(item.descriptionSi,item.descriptionEn)));
-      grid.append(card);
+      const card=make('article','card service-card');
+      if(item.image){
+        const photo=make('img','service-photo');
+        photo.src=item.image;photo.alt=choose(item.titleSi,item.titleEn);photo.loading='lazy';
+        card.append(photo);
+      }
+      const copy=make('div','service-copy');
+      copy.append(make('h3','',(icons[i]||'⚡')+' '+choose(item.titleSi,item.titleEn)));
+      copy.append(make('p','',choose(item.descriptionSi,item.descriptionEn)));
+      const detail=make('p','service-detail',choose(item.detailSi,item.detailEn));
+      detail.hidden=true;
+      const more=make('button','read-more',choose('තව කියවන්න','Read More'));
+      more.type='button';more.setAttribute('aria-expanded','false');
+      more.addEventListener('click',()=>{
+        const expanded=card.classList.toggle('expanded');
+        detail.hidden=!expanded;
+        more.textContent=expanded?choose('අඩුවෙන් පෙන්වන්න','Read Less'):choose('තව කියවන්න','Read More');
+        more.setAttribute('aria-expanded',String(expanded));
+      });
+      copy.append(detail,more);card.append(copy);grid.append(card);
     });
   }
   function openGalleryPhoto(src,alt){
