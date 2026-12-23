@@ -115,6 +115,7 @@ body.gallery-lightbox-open{overflow:hidden}
 <p>නිවාස සහ ව්‍යාපාරික ස්ථාන සඳහා නව විදුලි ස්ථාපන, Wiring, CCTV, දෝෂ පරීක්ෂා කිරීම සහ නඩත්තු සේවා. Colombo & Galle Areas.</p>
 <a class="btn" href="tel:+94773905977">📞 දැන් අමතන්න</a>
 <a class="btn alt" href="https://wa.me/94773905977" target="_blank" rel="noopener">WhatsApp පණිවිඩයක්</a>
+<a class="btn" id="free-quotation-btn" href="https://wa.me/94773905977?text=%E0%B6%B1%E0%B7%9C%E0%B6%B8%E0%B7%92%E0%B6%BD%E0%B7%9A%20%E0%B6%B8%E0%B7%92%E0%B6%BD%20%E0%B6%9C%E0%B6%AB%E0%B6%B1%E0%B7%8A%20%E0%B7%80%E0%B7%92%E0%B6%B8%E0%B7%83%E0%B7%93%E0%B6%B8%E0%B6%A7%20%E0%B6%9A%E0%B7%90%E0%B6%B8%E0%B6%AD%E0%B7%92%E0%B6%BA%E0%B7%92." target="_blank" rel="noopener">නොමිලේ මිල ගණන් විමසන්න</a>
 </div>
 
 <section class="band" id="home-work">
@@ -293,6 +294,7 @@ body.gallery-lightbox-open{overflow:hidden}
     const heroBtns=$('.hero').querySelectorAll('a.btn');
     if(heroBtns[0])heroBtns[0].textContent=choose(data.hero.primaryButtonSi,data.hero.primaryButtonEn);
     if(heroBtns[1])heroBtns[1].textContent=choose(data.hero.secondaryButtonSi,data.hero.secondaryButtonEn);
+    if(heroBtns[2]){heroBtns[2].textContent=choose('නොමිලේ මිල ගණන් විමසන්න','Request a Free Quotation');heroBtns[2].href='https://wa.me/'+data.contact.whatsapp+'?text='+encodeURIComponent(choose('නොමිලේ මිල ගණන් විමසීමට කැමතියි. කරුණාකර වැඩි විස්තර ලබා දෙන්න.','I would like to request a free quotation. Please contact me with more details.'));}
     const home=section('home-work');setTitle('#home-work .title h2',home.titleSi,'Electrical Work');setPara('#home-work .title p',home.descriptionSi,home.descriptionEn);
     const services=section('services');setTitle('#services .title h2',services.titleSi,services.titleEn);setPara('#services .title p',services.descriptionSi,'Professional new electrical installations for homes, businesses and institutions, including wiring, lighting, electrical modifications and panel installations.');
     const maint=section('maintenance');setTitle('#maintenance .title h2',maint.titleSi,maint.titleEn);setPara('#maintenance .title p',maint.descriptionSi,maint.descriptionEn);
