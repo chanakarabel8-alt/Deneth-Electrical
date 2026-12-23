@@ -148,7 +148,7 @@
         "descriptionEn": "Planned and safe electrical wiring installations for newly built houses and buildings.",
         "detailSi": "විදුලි ලක්ෂ්‍ය සැලසුම් කිරීම, conduit සහ switch box සවිකිරීම, concealed wiring සහ පරිපථ සම්බන්ධතා ඇතුළත් වේ. වැඩ ආරම්භයට පෙර අවශ්‍යතාවය අනුව උපදෙස් ලබා දෙන්නෙමු.",
         "detailEn": "Includes planning electrical points, installing conduits and switch boxes, concealed wiring and circuit connections. We discuss the requirements before work begins.",
-        "image": "gallery/1797986310692-qwa0q-img-20240521-122520.jpg"
+        "image": "gallery/wiring-installation.jpg"
       },
       {
         "id": "cctv",
@@ -168,7 +168,7 @@
         "descriptionEn": "Installation of LED lights, decorative light fittings and other lighting fixtures for homes and commercial premises.",
         "detailSi": "අභ්‍යන්තර හා බාහිර ආලෝකකරණ, LED ලාම්පු, decorative lighting සහ අවශ්‍ය wiring සවිකිරීම් සිදු කරයි.",
         "detailEn": "Includes indoor and outdoor lighting, LED fittings, decorative lighting and the required electrical wiring.",
-        "image": "gallery/1797977571022-20250603-211728.jpg"
+        "image": "gallery/led-lighting.jpg"
       },
       {
         "id": "commercial",
@@ -187,7 +187,8 @@
         "descriptionSi": "ඉදිකිරීම් සහ අනෙකුත් ව්‍යාපෘති කටයුතු සඳහා අවශ්‍ය තාවකාලික විදුලි සැපයුම ලබාගැනීමට, අදාළ ආරක්ෂක අවශ්‍යතා අනුව තාවකාලික DB පුවරුවක් සවිකිරීම.",
         "descriptionEn": "Installation of a temporary distribution board to support temporary electricity supply for construction and other project work, subject to applicable safety requirements.",
         "detailSi": "තාවකාලික DB පුවරුව, ආරක්ෂණ උපාංග සහ සම්බන්ධතා ව්‍යාපෘතියේ අවශ්‍යතාවය හා අදාළ විදුලි ආරක්ෂක ප්‍රමිතීන් අනුව සකස් කර පරීක්ෂා කරනු ලැබේ.",
-        "detailEn": "The temporary DB, protective devices and connections are selected and checked according to project requirements and applicable electrical safety standards."
+        "detailEn": "The temporary DB, protective devices and connections are selected and checked according to project requirements and applicable electrical safety standards.",
+        "image": "gallery/electrical-panel.jpg"
       }
     ],
     "maintenance": [
