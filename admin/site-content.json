@@ -142,45 +142,63 @@
     "newWork": [
       {
         "id": "house-wiring",
-        "titleSi": "නිවාස නව Wiring",
-        "titleEn": "New House Wiring",
-        "descriptionSi": "නව නිවාස සහ ගොඩනැගිලි සඳහා සැලසුම්ගත විදුලි රැහැන් පද්ධති ස්ථාපනය.",
-        "descriptionEn": "Planned electrical wiring installations for new homes and buildings, designed for safety and reliability."
-      },
-      {
-        "id": "modifications",
-        "titleSi": "විදුලි වෙනස්කම් සහ එකතු කිරීම්",
-        "titleEn": "Modifications & Additions",
-        "descriptionSi": "පවතින විදුලි පද්ධතිවලට අවශ්‍ය නව ලක්ෂ්‍ය, පරිපථ සහ වෙනස්කම් සිදු කිරීම.",
-        "descriptionEn": "Adding new electrical points and circuits, and making required changes to existing electrical systems."
-      },
-      {
-        "id": "lighting",
-        "titleSi": "ආලෝකකරණ ස්ථාපනය",
-        "titleEn": "Lighting & LED Installation",
-        "descriptionSi": "නිවාස, ව්‍යාපාරික සහ එළිමහන් ආලෝකකරණ ස්ථාපන.",
-        "descriptionEn": "Lighting and LED installations for homes, commercial properties and outdoor areas."
+        "titleSi": "විදුලි Wiring ස්ථාපනය",
+        "titleEn": "Electrical Wiring Installation",
+        "descriptionSi": "නව නිවාස, ගොඩනැගිලි සහ ව්‍යාපාරික ස්ථාන සඳහා ආරක්ෂිත හා පිළිවෙළට විදුලි රැහැන් පද්ධති ස්ථාපනය.",
+        "descriptionEn": "Safe, well-planned electrical wiring installations for new homes, buildings and commercial premises.",
+        "detailSi": "විදුලි ලක්ෂ්‍ය සැලසුම් කිරීම, conduit සහ switch box සවිකිරීම, concealed wiring සහ පරිපථ සම්බන්ධතා ඇතුළත් වේ. වැඩ ආරම්භයට පෙර අවශ්‍යතාවය අනුව උපදෙස් ලබා දෙන්නෙමු.",
+        "detailEn": "Includes planning electrical points, installing conduits and switch boxes, concealed wiring and circuit connections. We discuss the requirements before work begins.",
+        "image": "gallery/1797986310692-qwa0q-img-20240521-122520.jpg"
       },
       {
         "id": "cctv",
-        "titleSi": "CCTV ස්ථාපනය",
-        "titleEn": "CCTV Installation",
-        "descriptionSi": "නිවාස සහ ව්‍යාපාරික ස්ථාන සඳහා CCTV කැමරා සහ අදාළ පද්ධති ස්ථාපනය.",
-        "descriptionEn": "CCTV camera and related security system installations for homes and business premises."
+        "titleSi": "CCTV කැමරා ස්ථාපනය",
+        "titleEn": "CCTV Camera Installation",
+        "descriptionSi": "නිවාස, කාර්යාල සහ ව්‍යාපාරික ස්ථාන සඳහා CCTV කැමරා පද්ධති ස්ථාපනය හා සම්බන්ධතා.",
+        "descriptionEn": "CCTV camera system installation and connections for homes, offices and commercial premises.",
+        "detailSi": "ස්ථානයට ගැළපෙන කැමරා ස්ථාන තෝරාගැනීම, කේබල් මාර්ග සැලසුම් කිරීම, කැමරා සහ පටිගත කිරීමේ පද්ධති සම්බන්ධ කිරීම ඇතුළත් වේ.",
+        "detailEn": "Includes selecting suitable camera positions, planning cable routes, installing cameras and connecting the recording system.",
+        "image": "gallery/1797984596393-1xmeo-20250204-095100.jpg"
+      },
+      {
+        "id": "control-panels",
+        "titleSi": "Control Panel සවිකිරීම",
+        "titleEn": "Electrical Control Panels",
+        "descriptionSi": "විදුලි පාලන පැනල්, ආරක්ෂණ උපාංග සහ පාලන සම්බන්ධතා නිසි පරිදි සවිකිරීම.",
+        "descriptionEn": "Installation and wiring of electrical control panels, protective devices and control connections.",
+        "detailSi": "අවශ්‍යතාවයට ගැළපෙන පැනල් සකස් කිරීම, උපාංග සවිකිරීම, wiring සහ සම්බන්ධතා පරීක්ෂා කිරීම සිදු කරයි.",
+        "detailEn": "Work includes panel preparation, fitting suitable components, wiring and checking electrical connections.",
+        "image": "gallery/20250522_114711.jpg"
+      },
+      {
+        "id": "transformer",
+        "titleSi": "Transformer Installation",
+        "titleEn": "Transformer Installation",
+        "descriptionSi": "ව්‍යාපෘතියේ විදුලි අවශ්‍යතා අනුව Transformer ස්ථාපන සහ සම්බන්ධතා කටයුතු සඳහා වෘත්තීය සහාය.",
+        "descriptionEn": "Professional support for transformer installation and associated electrical connections based on project requirements.",
+        "detailSi": "Transformer ස්ථාපනය සඳහා ස්ථානය, ධාරිතාව, ආරක්ෂක අවශ්‍යතා සහ අදාළ සම්බන්ධතා සුදුසුකම්ලත් තාක්ෂණික කණ්ඩායමක් විසින් සැලසුම් කර පරීක්ෂා කළ යුතුය. සේවාව ව්‍යාපෘතියේ විෂය පථය අනුව තහවුරු කරනු ලැබේ.",
+        "detailEn": "Transformer location, capacity, protection requirements and associated connections must be planned and checked by appropriately qualified personnel. Scope is confirmed for each project.",
+        "image": "gallery/1797985119036-s2d5z-img-20241016-092227.jpg"
+      },
+      {
+        "id": "lighting",
+        "titleSi": "Lighting & LED Installation",
+        "titleEn": "Lighting & LED Installation",
+        "descriptionSi": "නිවාස, ව්‍යාපාරික ස්ථාන, උද්‍යාන සහ පිටත පරිසර සඳහා නවීන LED ආලෝකකරණ ස්ථාපනය.",
+        "descriptionEn": "Modern LED lighting installations for homes, commercial premises, gardens and outdoor areas.",
+        "detailSi": "අභ්‍යන්තර හා බාහිර ආලෝකකරණ, LED ලාම්පු, decorative lighting සහ අවශ්‍ය wiring සවිකිරීම් සිදු කරයි.",
+        "detailEn": "Includes indoor and outdoor lighting, LED fittings, decorative lighting and the required electrical wiring.",
+        "image": "gallery/1797977571022-20250603-211728.jpg"
       },
       {
         "id": "commercial",
-        "titleSi": "ව්‍යාපාරික සහ ආයතනික විදුලි වැඩ",
+        "titleSi": "ව්‍යාපාරික විදුලි ස්ථාපන",
         "titleEn": "Commercial Electrical Work",
-        "descriptionSi": "ව්‍යාපාරික සහ ආයතනික ස්ථාන සඳහා නව විදුලි ස්ථාපන හා සම්බන්ධ වැඩ.",
-        "descriptionEn": "New electrical installations and related electrical work for commercial properties and institutions."
-      },
-      {
-        "id": "panel-installation",
-        "titleSi": "විදුලි පැනල් ස්ථාපනය",
-        "titleEn": "Electrical Panel Installation",
-        "descriptionSi": "විදුලි පැනල්, ආරක්ෂණ උපාංග සහ අවශ්‍ය සම්බන්ධතා ස්ථාපනය.",
-        "descriptionEn": "Installation of electrical panels, protective devices and required electrical connections."
+        "descriptionSi": "කාර්යාල, වෙළඳසැල් සහ අනෙකුත් ව්‍යාපාරික ගොඩනැගිලි සඳහා විදුලි ස්ථාපන හා වැඩිදියුණු කිරීම්.",
+        "descriptionEn": "Electrical installations and upgrades for offices, shops and other commercial buildings.",
+        "detailSi": "නව පරිපථ, ආලෝකකරණ, බල සම්බන්ධතා සහ පැනල් ආශ්‍රිත වැඩ ව්‍යාපෘතියේ අවශ්‍යතාවයට අනුව සිදු කරයි.",
+        "detailEn": "New circuits, lighting, power connections and panel-related work are carried out according to project requirements.",
+        "image": "gallery/20250326_201633.jpg"
       }
     ],
     "maintenance": [
