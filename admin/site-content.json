@@ -142,10 +142,10 @@
     "newWork": [
       {
         "id": "house-wiring",
-        "titleSi": "විදුලි Wiring ස්ථාපනය",
-        "titleEn": "Electrical Wiring Installation",
-        "descriptionSi": "නව නිවාස, ගොඩනැගිලි සහ ව්‍යාපාරික ස්ථාන සඳහා ආරක්ෂිත හා පිළිවෙළට විදුලි රැහැන් පද්ධති ස්ථාපනය.",
-        "descriptionEn": "Safe, well-planned electrical wiring installations for new homes, buildings and commercial premises.",
+        "titleSi": "නව නිවාස විදුලි Wiring කිරීම",
+        "titleEn": "New House Electrical Wiring",
+        "descriptionSi": "නව නිවාස සහ ගොඩනැගිලි සඳහා සැලසුම් සහගතව, ආරක්ෂිතව විදුලි රැහැන් පද්ධති සවිකිරීම.",
+        "descriptionEn": "Planned and safe electrical wiring installations for newly built houses and buildings.",
         "detailSi": "විදුලි ලක්ෂ්‍ය සැලසුම් කිරීම, conduit සහ switch box සවිකිරීම, concealed wiring සහ පරිපථ සම්බන්ධතා ඇතුළත් වේ. වැඩ ආරම්භයට පෙර අවශ්‍යතාවය අනුව උපදෙස් ලබා දෙන්නෙමු.",
         "detailEn": "Includes planning electrical points, installing conduits and switch boxes, concealed wiring and circuit connections. We discuss the requirements before work begins.",
         "image": "gallery/1797986310692-qwa0q-img-20240521-122520.jpg"
@@ -182,10 +182,10 @@
       },
       {
         "id": "lighting",
-        "titleSi": "Lighting & LED Installation",
-        "titleEn": "Lighting & LED Installation",
-        "descriptionSi": "නිවාස, ව්‍යාපාරික ස්ථාන, උද්‍යාන සහ පිටත පරිසර සඳහා නවීන LED ආලෝකකරණ ස්ථාපනය.",
-        "descriptionEn": "Modern LED lighting installations for homes, commercial premises, gardens and outdoor areas.",
+        "titleSi": "විදුලි ලාම්පු සහ Lighting Fittings සවිකිරීම",
+        "titleEn": "Lighting Fittings Installation",
+        "descriptionSi": "නිවාස සහ ව්‍යාපාරික ස්ථාන සඳහා LED ලාම්පු, අලංකාර ලාම්පු සහ අනෙකුත් Lighting Fittings සවිකිරීම.",
+        "descriptionEn": "Installation of LED lights, decorative light fittings and other lighting fixtures for homes and commercial premises.",
         "detailSi": "අභ්‍යන්තර හා බාහිර ආලෝකකරණ, LED ලාම්පු, decorative lighting සහ අවශ්‍ය wiring සවිකිරීම් සිදු කරයි.",
         "detailEn": "Includes indoor and outdoor lighting, LED fittings, decorative lighting and the required electrical wiring.",
         "image": "gallery/1797977571022-20250603-211728.jpg"
@@ -199,6 +199,15 @@
         "detailSi": "නව පරිපථ, ආලෝකකරණ, බල සම්බන්ධතා සහ පැනල් ආශ්‍රිත වැඩ ව්‍යාපෘතියේ අවශ්‍යතාවයට අනුව සිදු කරයි.",
         "detailEn": "New circuits, lighting, power connections and panel-related work are carried out according to project requirements.",
         "image": "gallery/20250326_201633.jpg"
+      },
+      {
+        "id": "temporary-db",
+        "titleSi": "විදුලි සැපයුම ලබාගැනීම සඳහා තාවකාලික DB සවිකිරීම",
+        "titleEn": "Temporary Distribution Board (DB) Installation",
+        "descriptionSi": "ඉදිකිරීම් සහ අනෙකුත් ව්‍යාපෘති කටයුතු සඳහා අවශ්‍ය තාවකාලික විදුලි සැපයුම ලබාගැනීමට, අදාළ ආරක්ෂක අවශ්‍යතා අනුව තාවකාලික DB පුවරුවක් සවිකිරීම.",
+        "descriptionEn": "Installation of a temporary distribution board to support temporary electricity supply for construction and other project work, subject to applicable safety requirements.",
+        "detailSi": "තාවකාලික DB පුවරුව, ආරක්ෂණ උපාංග සහ සම්බන්ධතා ව්‍යාපෘතියේ අවශ්‍යතාවය හා අදාළ විදුලි ආරක්ෂක ප්‍රමිතීන් අනුව සකස් කර පරීක්ෂා කරනු ලැබේ.",
+        "detailEn": "The temporary DB, protective devices and connections are selected and checked according to project requirements and applicable electrical safety standards."
       }
     ],
     "maintenance": [
@@ -211,10 +220,10 @@
       },
       {
         "id": "repairs",
-        "titleSi": "විදුලි අලුත්වැඩියාව",
+        "titleSi": "විදුලි අලුත්වැඩියා සේවා",
         "titleEn": "Electrical Repairs",
-        "descriptionSi": "විදුලි පද්ධති හා උපාංගවල ඇති දෝෂ සඳහා අලුත්වැඩියා සේවා.",
-        "descriptionEn": "Repair services for faults in electrical systems, wiring and equipment."
+        "descriptionSi": "විදුලි රැහැන්, ස්විච්, සොකට්, ලාම්පු, DB සහ අනෙකුත් විදුලි උපාංගවල දෝෂ පරීක්ෂා කර අවශ්‍ය අලුත්වැඩියා සිදු කිරීම.",
+        "descriptionEn": "Inspection and repair of faults in electrical wiring, switches, sockets, lighting, distribution boards and other electrical equipment."
       },
       {
         "id": "institutional",
