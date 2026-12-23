@@ -273,7 +273,11 @@
         "1797998189128-p3ria-img-20200527-154202.jpg",
         "1797998262300-dy4cy-img-20200610-185016.jpg",
         "1797998421767-e9az3-img-20200608-185104.jpg"
-      ]
+      ],
+      "locationSi": "මාතලේ, ඇල්කඩුව",
+      "locationEn": "Elkaduwa, Matale",
+      "beforePhotos": [],
+      "afterPhotos": []
     },
     {
       "id": "project-2",
@@ -282,7 +286,14 @@
       "titleEn": "Weligama Apartment Electrical Project",
       "descriptionSi": "වැලිගම ප්‍රදේශයේ මහල් නිවාසයක විදුලි පද්ධති ස්ථාපනය, ආලෝකකරණ සහ විදුලි සවිකිරීම් කටයුතු.",
       "descriptionEn": "Electrical installation, lighting and electrical fitting work at an apartment in Weligama.",
-      "category": "Residential Electrical Work"
+      "category": "Residential Electrical Work",
+      "locationSi": "වැලිගම",
+      "locationEn": "Weligama",
+      "photos": [
+        "20250326_201633.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
     },
     {
       "id": "project-3",
@@ -294,7 +305,11 @@
       "category": "Electrical Wiring & Installation",
       "photos": [
         "1797986310692-qwa0q-img-20240521-122520.jpg"
-      ]
+      ],
+      "locationSi": "",
+      "locationEn": "",
+      "beforePhotos": [],
+      "afterPhotos": []
     },
     {
       "id": "project-4",
@@ -303,7 +318,14 @@
       "titleEn": "Electrical Cable Installation",
       "descriptionSi": "විදුලි කේබල් ඇදීම හා සවිකිරීම.",
       "descriptionEn": "Electrical cable routing and installation.",
-      "category": "Electrical"
+      "category": "Electrical",
+      "locationSi": "",
+      "locationEn": "",
+      "photos": [
+        "20250707_125248.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
     },
     {
       "id": "project-5",
@@ -312,7 +334,14 @@
       "titleEn": "Electrical Equipment Wiring",
       "descriptionSi": "විදුලි උපකරණවල terminal wiring හා සම්බන්ධතා.",
       "descriptionEn": "Equipment terminal wiring and cable connections.",
-      "category": "Electrical"
+      "category": "Electrical",
+      "locationSi": "",
+      "locationEn": "",
+      "photos": [
+        "wiring-installation.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
     },
     {
       "id": "project-6",
@@ -321,7 +350,14 @@
       "titleEn": "Electrical Control Panel",
       "descriptionSi": "Control Panel wiring සහ component සැකසීම.",
       "descriptionEn": "Control panel wiring and component layout.",
-      "category": "Electrical"
+      "category": "Electrical",
+      "locationSi": "",
+      "locationEn": "",
+      "photos": [
+        "electrical-panel.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
     },
     {
       "id": "project-7",
@@ -330,7 +366,14 @@
       "titleEn": "Decorative Tree Lighting",
       "descriptionSi": "රාත්‍රී කාලයට අලංකාර LED ආලෝකකරණ ස්ථාපනය.",
       "descriptionEn": "Warm LED decorative lighting installation.",
-      "category": "Lighting"
+      "category": "Lighting",
+      "locationSi": "",
+      "locationEn": "",
+      "photos": [
+        "1797977571022-20250603-211728.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
     },
     {
       "id": "project-8",
@@ -339,7 +382,14 @@
       "titleEn": "Garden & Outdoor Lighting",
       "descriptionSi": "පිටත පරිසරය සඳහා අලංකාර ආලෝකකරණය.",
       "descriptionEn": "Outdoor decorative lighting installation.",
-      "category": "Lighting"
+      "category": "Lighting",
+      "locationSi": "",
+      "locationEn": "",
+      "photos": [
+        "1797976677349-img-20260717-wa0030.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
     },
     {
       "id": "project-35c04738-a191-4793-a631-abee24ea1f5d",
@@ -348,7 +398,14 @@
       "titleEn": "Garden Electrical Cable Installation",
       "descriptionSi": "උද්‍යාන ආලෝකකරණය සහ අනෙකුත් විදුලි අවශ්‍යතා සඳහා භූගත හා පිටත විදුලි කේබල් ඇදීම සහ සවිකිරීම.",
       "descriptionEn": "Electrical cable routing and installation for garden lighting and outdoor electrical requirements.",
-      "category": "Outdoor Electrical Work"
+      "category": "Outdoor Electrical Work",
+      "locationSi": "",
+      "locationEn": "",
+      "photos": [
+        "1797902755715-img-20260704-wa0016.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
     },
     {
       "id": "project-4fc4948e-2fd9-4cc9-9c24-73175a265419",
@@ -357,7 +414,14 @@
       "titleEn": "Main Distribution Board Wall Mounting",
       "descriptionSi": "ප්‍රධාන විදුලි බෙදාහැරීමේ පුවරුව නිසි ස්ථානයේ බිත්තියට ආරක්ෂිතව සවි කිරීම.",
       "descriptionEn": "Secure wall mounting of the main electrical distribution board at the designated location.",
-      "category": "ElectricalElectrical Panel Installation"
+      "category": "ElectricalElectrical Panel Installation",
+      "locationSi": "",
+      "locationEn": "",
+      "photos": [
+        "1797976108636-img-20230502-104059.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
     },
     {
       "id": "project-7e8036e0-e4a6-4c89-8a36-c1a664fb7bc5",
@@ -366,7 +430,14 @@
       "titleEn": "Luxury Villa LED Lighting & Light Fittings Installation",
       "descriptionSi": "සුඛෝපභෝගී විලා නිවසක් සඳහා නවීන LED ආලෝකකරණ පද්ධති සහ අලංකාර විදුලි ලාම්පු සවිකිරීම සාර්ථකව නිම කරන ලදී. නිවසේ අලංකාරය, සුවපහසුව සහ ආරක්ෂාව වැඩිදියුණු වන පරිදි ගුණාත්මක විදුලි සේවාවක් ලබා දෙන ලදී.",
       "descriptionEn": "Completed LED lighting and modern light fitting installation at a luxury villa. Carefully installed decorative lighting to enhance the beauty, comfort, and elegance of the living spaces while ensuring quality workmanship and electrical safety.",
-      "category": "Lighting & LED Installation"
+      "category": "Lighting & LED Installation",
+      "locationSi": "",
+      "locationEn": "",
+      "photos": [
+        "1797982653824-5-1.jpg"
+      ],
+      "beforePhotos": [],
+      "afterPhotos": []
     }
   ]
 }
