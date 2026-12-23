@@ -72,6 +72,12 @@ section{padding:clamp(44px,6vw,76px) 7%}
 .gallery-slider .gallery-next{right:10px}
 .gallery-slider .gallery-count{position:absolute;right:10px;bottom:10px;padding:3px 9px;border-radius:20px;background:#07172fcc;color:#fff;font-size:12px;font-weight:700}
 .gallery-card .gallery-copy{padding:16px 18px 19px}
+.project-location{margin:0 0 8px;color:#0878df;font-weight:800}
+.project-comparison{padding:0 18px 16px}
+.project-comparison h4{margin:8px 0;color:#0b2e57;font-size:1rem}
+.project-comparison-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.project-comparison-photos img{width:100%;height:120px;object-fit:cover;border-radius:8px;cursor:zoom-in;background:#e8eef6}
+
 .gallery-card .gallery-dots{display:flex;justify-content:center;gap:6px;padding:0 12px 12px}
 .gallery-card .gallery-dot{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:#b8c6d8;cursor:pointer}
 .gallery-card .gallery-dot.active{background:#0878df}
@@ -289,26 +295,43 @@ body.gallery-lightbox-open{overflow:hidden}
     grid.replaceChildren();
     data.gallery.forEach(item=>{
       const card=make('div','card gallery-card');
-      const photos=Array.isArray(item.photos)&&item.photos.length?item.photos:(Array.isArray(item.files)&&item.files.length?item.files:[item.file]).filter(Boolean);
+      const photos=(Array.isArray(item.photos)&&item.photos.length?item.photos:(Array.isArray(item.files)&&item.files.length?item.files:[item.file]).filter(Boolean)).slice(0,10);
+      if(!photos.length)return;
       const slider=make('div','gallery-slider');
       const img=make('img');
       img.src='gallery/'+photos[0];img.alt=choose(item.titleSi,item.titleEn);img.loading='lazy';img.addEventListener('click',()=>openGalleryPhoto(img.src,img.alt));
       slider.append(img);
       let current=0;
+      let dots=null;
       if(photos.length>1){
         const prev=make('button','gallery-prev','‹'),next=make('button','gallery-next','›'),count=make('span','gallery-count','1 / '+photos.length);
         prev.type=next.type='button';prev.setAttribute('aria-label','Previous project photo');next.setAttribute('aria-label','Next project photo');
-        const show=index=>{current=(index+photos.length)%photos.length;img.src='gallery/'+photos[current];count.textContent=(current+1)+' / '+photos.length;dots.querySelectorAll('button').forEach((dot,i)=>dot.classList.toggle('active',i===current));};
+        const show=index=>{current=(index+photos.length)%photos.length;img.src='gallery/'+photos[current];count.textContent=(current+1)+' / '+photos.length;if(dots)dots.querySelectorAll('button').forEach((dot,i)=>dot.classList.toggle('active',i===current));};
         prev.addEventListener('click',()=>show(current-1));next.addEventListener('click',()=>show(current+1));
         slider.append(prev,next,count);
-        const dots=make('div','gallery-dots');
+        dots=make('div','gallery-dots');
         photos.forEach((photo,i)=>{const dot=make('button','gallery-dot'+(i===0?' active':''));dot.type='button';dot.setAttribute('aria-label','Show project photo '+(i+1));dot.addEventListener('click',()=>show(i));dots.append(dot);});
-        const body=make('div','gallery-copy');body.append(make('h3','',choose(item.titleSi,item.titleEn)),make('p','',choose(item.descriptionSi,item.descriptionEn)));
-        card.append(slider,body,dots);
-      }else{
-        const body=make('div','gallery-copy');body.append(make('h3','',choose(item.titleSi,item.titleEn)),make('p','',choose(item.descriptionSi,item.descriptionEn)));
-        card.append(slider,body);
       }
+      const body=make('div','gallery-copy');
+      body.append(make('h3','',choose(item.titleSi,item.titleEn)));
+      const location=choose(item.locationSi,item.locationEn);
+      if(location)body.append(make('p','project-location',(document.documentElement.lang==='en'?'Location: ':'ස්ථානය: ')+location));
+      body.append(make('p','',choose(item.descriptionSi,item.descriptionEn)));
+      card.append(slider,body);
+      if(dots)card.append(dots);
+      const addComparison=(label,files)=>{
+        if(!Array.isArray(files)||!files.length)return;
+        const section=make('div','project-comparison');
+        section.append(make('h4','',label));
+        const strip=make('div','project-comparison-photos');
+        files.slice(0,5).forEach((file,i)=>{
+          const photo=make('img');photo.src='gallery/'+file;photo.alt=label+' '+(i+1);photo.loading='lazy';
+          photo.addEventListener('click',()=>openGalleryPhoto(photo.src,photo.alt));strip.append(photo);
+        });
+        section.append(strip);card.append(section);
+      };
+      addComparison(document.documentElement.lang==='en'?'Before':'පෙර',item.beforePhotos);
+      addComparison(document.documentElement.lang==='en'?'After':'පසු',item.afterPhotos);
       grid.append(card);
     });
   }
