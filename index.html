@@ -98,6 +98,18 @@ body.gallery-lightbox-open{overflow:hidden}
 .contact h2{color:#fff}
 .phone{display:block;margin:7px auto;color:var(--gold);font-size:1.45rem;font-weight:900;text-decoration:none}
 .contact-email{color:var(--gold);font-weight:800;text-decoration:none}
+.contact-details{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;max-width:1050px;margin:28px auto;text-align:left}
+.contact-detail{padding:20px;border:1px solid #ffffff35;border-radius:14px;background:#ffffff0d}
+.contact-detail h3{margin:0 0 8px;color:var(--gold);font-size:1.12rem}
+.contact-detail p{margin:4px 0;color:#f1f5fb}
+.contact-detail a{color:#fff;font-weight:800;text-decoration:none}
+.contact-detail a:hover{color:var(--gold)}
+.contact-map{grid-column:1/-1;overflow:hidden;padding:0}
+.contact-map iframe{display:block;width:100%;height:300px;border:0}
+.contact-map-copy{padding:18px 20px}
+.contact-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:22px auto}
+.contact-actions .btn{margin:0}
+@media(max-width:760px){.contact-details{grid-template-columns:1fr}.contact-map iframe{height:250px}}
 .social-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:20px auto 4px}
 .social-links a{display:inline-flex;align-items:center;justify-content:center;margin:4px;padding:10px 15px;border:1px solid #3c91df;border-radius:10px;color:#fff;text-decoration:none;font-weight:700;background:#ffffff10}
 .social-links a:hover{background:var(--blue)}
@@ -221,8 +233,37 @@ body.gallery-lightbox-open{overflow:hidden}
 <a class="phone" href="tel:+94773905977">0773 905 977</a><br>
 <a class="phone" href="tel:+94719316173">0719 31 61 73</a>
 <p><a class="contact-email" href="mailto:denethelectrical@gmail.com">✉ denethelectrical@gmail.com</a></p>
-<a class="btn" href="tel:+94773905977">📞 දැන් අමතන්න</a>
-<a class="btn alt" href="https://wa.me/94773905977" target="_blank" rel="noopener">WhatsApp Chat</a>
+<div class="contact-details">
+  <div class="contact-detail">
+    <h3>📍 අපගේ ස්ථානය | Our Location</h3>
+    <p>59, Ek Watta Road, Mirihana, Nugegoda 10250, Sri Lanka</p>
+    <p><a href="https://maps.app.goo.gl/VUwV33mHR7xj1j7e7" target="_blank" rel="noopener">Google Maps මඟින් බලන්න | View on Google Maps ↗</a></p>
+  </div>
+  <div class="contact-detail">
+    <h3>🕒 වැඩ කරන වේලාවන් | Working Hours</h3>
+    <p>සඳුදා – සෙනසුරාදා | Monday – Saturday</p>
+    <p><strong>8.00 AM – 6.00 PM</strong></p>
+    <p>ඉරිදා | Sunday: වසා ඇත | Closed</p>
+  </div>
+  <div class="contact-detail">
+    <h3>✉ Email Contact</h3>
+    <p><a href="mailto:denethelectrical@gmail.com">denethelectrical@gmail.com</a></p>
+    <p>විමසීම් සහ මිල ගණන් සඳහා අපට Email කරන්න.</p>
+  </div>
+  <div class="contact-detail">
+    <h3>🟢 Direct WhatsApp Enquiry</h3>
+    <p>විදුලි සේවා පිළිබඳ විමසීමට WhatsApp හරහා සෘජුවම අප හා සම්බන්ධ වන්න.</p>
+    <a class="btn alt contact-whatsapp" href="https://wa.me/94773905977" target="_blank" rel="noopener">WhatsApp Enquiry</a>
+  </div>
+  <div class="contact-detail contact-map">
+    <iframe title="DENETH ELECTRICAL location map" src="https://maps.google.com/maps?q=59%20Ek%20Watta%20Road%2C%20Mirihana%2C%20Nugegoda%2010250%2C%20Sri%20Lanka&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <div class="contact-map-copy"><strong>59, Ek Watta Road, Mirihana, Nugegoda 10250</strong></div>
+  </div>
+</div>
+<div class="contact-actions">
+  <a class="btn" href="tel:+94773905977">📞 දැන් අමතන්න</a>
+  <a class="btn contact-quote" href="https://wa.me/94773905977?text=I%20would%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener">Request a Quotation | මිල ගණන් විමසන්න</a>
+</div>
 <div class="social-links" aria-label="Social media links">
 <a href="https://www.facebook.com/share/18bVHcwc9S/" target="_blank" rel="noopener">Facebook Page</a>
 <a href="https://www.tiktok.com/@chanaka.rabel5?_r=1&_t=ZS-9BSmUTnhJwa" target="_blank" rel="noopener">TikTok</a>
@@ -385,8 +426,10 @@ body.gallery-lightbox-open{overflow:hidden}
     const email=$('#contact .contact-email');if(email){email.textContent='✉ '+data.contact.email;email.href='mailto:'+data.contact.email;}
     const social=$all('#contact .social-links a');[data.contact.facebook,data.contact.tiktok,data.contact.instagram].forEach((url,i)=>{if(social[i])social[i].href=url;});
     const wa='https://wa.me/'+data.contact.whatsapp;
-    $all('.whatsapp-float, #whatsapp-qr .btn, #contact .btn.alt').forEach(a=>a.href=wa);
-    $all('#contact .btn:not(.alt)').forEach(a=>{a.href='tel:'+data.contact.phone1Link;a.textContent=choose(data.hero.primaryButtonSi,data.hero.primaryButtonEn);});
+    $all('.whatsapp-float, #whatsapp-qr .btn, #contact .contact-whatsapp').forEach(a=>a.href=wa);
+    $all('#contact .contact-actions .btn:not(.contact-quote)').forEach(a=>{a.href='tel:'+data.contact.phone1Link;});
+    const quote=$('#contact .contact-quote');
+    if(quote){quote.href=wa+'?text='+encodeURIComponent(choose('මට විදුලි වැඩක් සඳහා මිල ගණන් ලබාගැනීමට අවශ්‍යයි. කරුණාකර මා සමඟ සම්බන්ධ වන්න.','I would like to request a quotation for electrical work. Please contact me.'));}
     const qrImg=$('#whatsapp-qr img');if(qrImg)qrImg.src=data.contact.whatsappQr;
   }
   function $all(s){return Array.from(document.querySelectorAll(s));}
