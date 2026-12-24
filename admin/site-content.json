@@ -108,10 +108,10 @@
     {
       "id": "gallery",
       "enabled": true,
-      "titleSi": "අපගේ නිම කළ ව්‍යාපෘති",
-      "titleEn": "Our Completed Projects",
-      "descriptionSi": "DENETH ELECTRICAL විසින් සිදුකළ විදුලි වැඩවල ඡායාරූප.",
-      "descriptionEn": "Explore our completed electrical projects and see the quality of our workmanship, professional standards and commitment to customer satisfaction."
+      "titleSi": "අපගේ නිම කළ විදුලි වැඩවලින් කිහිපයක්",
+      "titleEn": "Some of Our Completed Electrical Projects",
+      "descriptionSi": "අප විසින් සාර්ථකව නිම කරන ලද තෝරාගත් විදුලි වැඩ කිහිපයක ඡායාරූප.",
+      "descriptionEn": "A selection of electrical projects completed by DENETH ELECTRICAL, showcasing examples of our work."
     },
     {
       "id": "about",
