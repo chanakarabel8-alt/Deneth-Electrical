@@ -362,11 +362,11 @@
     {
       "id": "project-6",
       "file": "electrical-panel.jpg",
-      "titleSi": "විදුලි Control Panel",
-      "titleEn": "Electrical Control Panel",
-      "descriptionSi": "Control Panel wiring සහ component සැකසීම.",
-      "descriptionEn": "Control panel wiring and component layout.",
-      "category": "Electrical",
+      "titleSi": "මහනුවර මඩවල නිවසේ Smart Switch සඳහා විදුලි රැහැන් සවිකිරීම",
+      "titleEn": "Smart Switch Wiring Installation – Madawala, Kandy",
+      "descriptionSi": "මහනුවර මඩවල ප්‍රදේශයේ නිවසක Smart Switch පද්ධතිය සවිකිරීම සඳහා අවශ්‍ය විදුලි රැහැන් ඇදීම සහ සම්බන්ධතා සැකසීමේ කටයුතු සිදු කරන ලදී.",
+      "descriptionEn": "Electrical wiring and connection work carried out for the installation of smart switches in a house at Madawala, Kandy.",
+      "category": "Smart Switch Wiring",
       "locationSi": "",
       "locationEn": "",
       "photos": [
