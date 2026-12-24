@@ -216,6 +216,42 @@ section{scroll-margin-top:100px}
 }
 
 
+/* Mobile usability, Sinhala wrapping and overflow protection */
+html{max-width:100%;overflow-x:clip}
+body{width:100%;max-width:100%;overflow-x:clip}
+*,*::before,*::after{box-sizing:border-box}
+main,header,section,.hero,.grid,.card,.service-card,.gallery-card{min-width:0;max-width:100%}
+h1,h2,h3,p,a,button,small,strong{overflow-wrap:anywhere;word-break:normal}
+img,iframe,video{max-width:100%}
+button,a.btn,.service-whatsapp,.service-card .read-more,.gallery-slider button,.gallery-dot,.gallery-lightbox-close{touch-action:manipulation}
+@media(max-width:760px){
+ header{width:100%;max-width:100%;padding-left:12px;padding-right:12px}
+ .brand{min-width:0;max-width:100%}
+ .brand-name{min-width:0;overflow-wrap:anywhere}
+ nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;max-width:100%;gap:8px;min-width:0}
+ nav a{min-width:0;min-height:48px;padding:10px 7px;font-size:.88rem;line-height:1.55;white-space:normal;overflow-wrap:anywhere}
+ nav a:last-child{grid-column:1/-1}
+ .language-switch{display:block!important;width:100%;max-width:620px;min-height:48px;margin:8px auto 0!important;padding:11px 16px!important;font-size:1rem!important;line-height:1.4}
+ section{padding-left:16px;padding-right:16px}
+ .grid{grid-template-columns:minmax(0,1fr)!important}
+ .hero{width:100%;max-width:100%;padding-left:16px;padding-right:16px}
+ .hero h1{font-size:clamp(2rem,8.5vw,3.2rem);line-height:1.5;overflow-wrap:normal}
+ .hero p,.title p,.card p{overflow-wrap:anywhere}
+ .hero-actions{width:100%;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero-actions .btn,.service-whatsapp,.service-card .read-more,.contact-actions .btn{min-height:48px;white-space:normal;overflow-wrap:anywhere}
+ .whatsapp-float{min-height:48px;display:flex;align-items:center;justify-content:center}
+ .contact-details{grid-template-columns:minmax(0,1fr)}
+ .contact-detail{min-width:0;overflow-wrap:anywhere}
+}
+@media(max-width:360px){
+ .brand-logo{width:94px;height:68px}
+ .brand-name{font-size:.96rem}
+ .brand-name small{font-size:.54rem;letter-spacing:.3px}
+ nav a{font-size:.8rem;padding:9px 5px}
+ .hero-actions{grid-template-columns:minmax(0,1fr)}
+ .hero-actions .hero-quote{grid-column:auto}
+}
+
 /* Project gallery: consistent real-photo frames and reliable viewing */
 #gallery .grid{align-items:stretch}
 .gallery-card{height:100%;display:flex;flex-direction:column}
