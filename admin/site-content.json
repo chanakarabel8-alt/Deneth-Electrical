@@ -281,30 +281,38 @@
     },
     {
       "id": "project-2",
-      "file": "20250326_201633.jpg",
-      "titleSi": "වැලිගම මහල් නිවාසයේ විදුලි වැඩ",
-      "titleEn": "Weligama Apartment Electrical Project",
-      "descriptionSi": "වැලිගම ප්‍රදේශයේ මහල් නිවාසයක විදුලි පද්ධති ස්ථාපනය, ආලෝකකරණ සහ විදුලි සවිකිරීම් කටයුතු.",
-      "descriptionEn": "Electrical installation, lighting and electrical fitting work at an apartment in Weligama.",
-      "category": "Residential Electrical Work",
+      "file": "1798066812764-haxfu-20250326-123031.jpg",
+      "titleSi": "වැලිගම මහල් නිවාසයේ විදුලි කේබල් ඇදීම සහ විදුලි පැනල් සවිකිරීම",
+      "titleEn": "Cable Laying & Electrical Panel Installation – Weligama Apartment",
+      "descriptionSi": "වැලිගම මහල් නිවාස ව්‍යාපෘතියේ විදුලි කේබල් ඇදීම සහ විදුලි පැනල් සවිකිරීමේ කටයුතු වෘත්තීයමය ප්‍රමිතියෙන් සහ ආරක්ෂිතව සිදු කරන ලදී.",
+      "descriptionEn": "Professional electrical cable laying and electrical panel installation work completed at the Weligama Apartment project, following proper workmanship and safety standards.",
+      "category": "Apartment Electrical Work",
       "locationSi": "වැලිගම",
       "locationEn": "Weligama",
       "photos": [
-        "20250326_201633.jpg"
+        "1798066812764-haxfu-20250326-123031.jpg",
+        "1798064061864-jh2cq-20250522-114703.jpg",
+        "1798064213523-09djk-20250601-120017.jpg",
+        "1798064302927-nkgm7-20250218-181432.jpg",
+        "1798064448230-wq7y2-20250707-125226.jpg"
       ],
       "beforePhotos": [],
       "afterPhotos": []
     },
     {
       "id": "project-3",
-      "file": "1797986310692-qwa0q-img-20240521-122520.jpg",
-      "titleSi": "බට සහ ස්විච් බොක්ස් සවිකිරීම හා බිත්ති කඩා වයර් ඇදීම",
-      "titleEn": "Electrical Conduit & Switch Box Installation with Wall Chasing and Wiring",
-      "descriptionSi": "විදුලි බට සහ ස්විච් බොක්ස් සවිකිරීම, බිත්ති කඩා වයර් ඇදීම සහ නිසි ප්‍රමිතියට අනුව ආරක්ෂිතව විදුලි ස්ථාපන කටයුතු සිදු කිරීම.",
-      "descriptionEn": "Installation of electrical conduits and switch boxes, wall chasing, and concealed electrical wiring. All work is carried out with proper alignment, neat finishing, and attention to electrical safety.",
-      "category": "Electrical Wiring & Installation",
+      "file": "1798065889281-7iesy-img-20240714-132616-1.jpg",
+      "titleSi": "නුගේගොඩ රාජ මාවතේ නිවාස 3ක සම්පූර්ණ විදුලි රැහැන් පද්ධති සවිකිරීම",
+      "titleEn": "Complete Electrical Wiring for Three Houses – Nugegoda Raja Mawatha",
+      "descriptionSi": "නුගේගොඩ රාජ මාවතේ පිහිටි වෙන වෙනම නිවාස තුනක් සඳහා සම්පූර්ණ විදුලි රැහැන් පද්ධති සවිකිරීමේ කටයුතු සිදු කරන ලදී.",
+      "descriptionEn": "Complete electrical wiring installations carried out for three separate single-storey houses at Nugegoda Raja Mawatha, with a focus on quality workmanship and electrical safety.",
+      "category": "Residential Electrical Wiring",
       "photos": [
-        "1797986310692-qwa0q-img-20240521-122520.jpg"
+        "1798065889281-7iesy-img-20240714-132616-1.jpg",
+        "1798065970562-2zpa6-20250827-114010-1.jpg",
+        "1798066195901-apfn8-img-20240731-105755-1.jpg",
+        "1798066311548-hod88-img-20240731-105800-1.jpg",
+        "1798066499639-2ful3-img-20240731-110011-1.jpg"
       ],
       "locationSi": "",
       "locationEn": "",
@@ -313,80 +321,99 @@
     },
     {
       "id": "project-4",
-      "file": "20250707_125248.jpg",
-      "titleSi": "විදුලි කේබල් සවිකිරීම",
-      "titleEn": "Electrical Cable Installation",
-      "descriptionSi": "විදුලි කේබල් ඇදීම හා සවිකිරීම.",
-      "descriptionEn": "Electrical cable routing and installation.",
-      "category": "Electrical",
+      "file": "1798067716015-tlxdk-img-20210329-164544-1.jpg",
+      "titleSi": "ගම්පහ පැරණි නිවසක විදුලි රැහැන් පද්ධතිය අලුත්වැඩියා කිරීම සහ නවීකරණය",
+      "titleEn": "Electrical Wiring Renovation and Upgrading of an Old House in Gampaha",
+      "descriptionSi": "ගම්පහ ප්‍රදේශයේ පැරණි නිවසක විදුලි රැහැන් පද්ධතිය පිළිවෙළකට සහ ආරක්ෂිතව නැවත සකස් කිරීම, නව විදුලි පහන් සඳහා රැහැන් ඇදීම, විදුලි පහන් සවිකිරීම සහ ප්‍රධාන විදුලි පුවරුව (Main Board) සකස් කිරීමේ කටයුතු සිදු කරන ලදී.",
+      "descriptionEn": "Renovation and safe upgrading of the electrical wiring system in an old house in Gampaha. The work included reorganising the existing wiring, installing new wiring for lights, fitting light fixtures, and setting up the main electrical distribution board.",
+      "category": "Electrical Wiring Renovation",
       "locationSi": "",
       "locationEn": "",
       "photos": [
-        "20250707_125248.jpg"
+        "1798067716015-tlxdk-img-20210329-164544-1.jpg",
+        "1798067596378-515nt-img-20210329-175837-1.jpg",
+        "1798067950651-hwtwa-img-20210411-201525-1.jpg",
+        "1798068197175-cqkxw-img-20210411-200503-1.jpg",
+        "1798068653413-hcu8q-img-20210411-201416-1.jpg"
       ],
       "beforePhotos": [],
       "afterPhotos": []
     },
     {
       "id": "project-5",
-      "file": "wiring-installation.jpg",
-      "titleSi": "විදුලි උපකරණ Wiring",
-      "titleEn": "Electrical Equipment Wiring",
-      "descriptionSi": "විදුලි උපකරණවල terminal wiring හා සම්බන්ධතා.",
-      "descriptionEn": "Equipment terminal wiring and cable connections.",
-      "category": "Electrical",
+      "file": "1798069338755-or9od-img-20240521-122843.jpg",
+      "titleSi": "මහනුවර කටුගස්තොට පැරණි නිවසක විදුලි රැහැන් පද්ධතිය අලුතින් සවිකිරීම",
+      "titleEn": "Complete Electrical Rewiring of an Old House in Katugastota, Kandy",
+      "descriptionSi": "මහනුවර කටුගස්තොට ප්‍රදේශයේ පිහිටි පැරණි නිවසක පවතින විදුලි රැහැන් පද්ධතිය ඉවත් කර, නව විදුලි රැහැන් පද්ධතියක් පිළිවෙළකට සහ ආරක්ෂිතව සවිකිරීමේ කටයුතු සිදු කරන ලදී.",
+      "descriptionEn": "Complete replacement of the existing electrical wiring system with a new, properly organised and safe electrical installation at an old house in Katugastota, Kandy.",
+      "category": "Complete House Rewiring",
       "locationSi": "",
       "locationEn": "",
       "photos": [
-        "wiring-installation.jpg"
+        "1798069338755-or9od-img-20240521-122843.jpg",
+        "1798069642860-0ya1g-img-20240521-122520.jpg",
+        "1798069854500-ejyab-20260226-085334.jpg",
+        "1798070233714-mi6dh-20250306-170458.jpg",
+        "1798070333991-jj1jr-20250309-190027.jpg"
       ],
       "beforePhotos": [],
       "afterPhotos": []
     },
     {
       "id": "project-6",
-      "file": "electrical-panel.jpg",
-      "titleSi": "විදුලි Control Panel",
-      "titleEn": "Electrical Control Panel",
-      "descriptionSi": "Control Panel wiring සහ component සැකසීම.",
-      "descriptionEn": "Control panel wiring and component layout.",
-      "category": "Electrical",
+      "file": "1798070894182-t6r48-img-20241016-092227.jpg",
+      "titleSi": "මහනුවර මඩවල නිවසේ Smart Switch සඳහා විදුලි රැහැන් සවිකිරීම",
+      "titleEn": "Smart Switch Wiring Installation – Madawala, Kandy",
+      "descriptionSi": "මහනුවර මඩවල ප්‍රදේශයේ නිවසක Smart Switch පද්ධතිය සවිකිරීම සඳහා අවශ්‍ය විදුලි රැහැන් ඇදීම සහ සම්බන්ධතා සැකසීමේ කටයුතු සිදු කරන ලදී.",
+      "descriptionEn": "Electrical wiring and connection work carried out for the installation of smart switches in a house at Madawala, Kandy.",
+      "category": "Smart Switch Wiring",
       "locationSi": "",
       "locationEn": "",
       "photos": [
-        "electrical-panel.jpg"
+        "1798070894182-t6r48-img-20241016-092227.jpg",
+        "1798071134789-ubdia-20250702-144158.jpg",
+        "1798071236147-weppv-20250603-211728.jpg",
+        "1798071312958-2o94p-20250603-163349.jpg",
+        "1798071430535-xha5e-20250703-111950.jpg"
       ],
       "beforePhotos": [],
       "afterPhotos": []
     },
     {
       "id": "project-7",
-      "file": "1797977571022-20250603-211728.jpg",
-      "titleSi": "අලංකාර LED ආලෝකකරණය",
-      "titleEn": "Decorative Tree Lighting",
-      "descriptionSi": "රාත්‍රී කාලයට අලංකාර LED ආලෝකකරණ ස්ථාපනය.",
-      "descriptionEn": "Warm LED decorative lighting installation.",
-      "category": "Lighting",
+      "file": "1798072991335-uv3xc-img-20230111-153443-under-4mb.webp",
+      "titleSi": "වැලිගම මෝදර Villa නිවසේ Solar Panel නැවත සවිකිරීම සහ 70mm² 4 Core Cable ඇදීමේ කටයුතු",
+      "titleEn": "Solar Panel Reinstallation & 70mm² 4-Core Cable Installation – Modara, Weligama",
+      "descriptionSi": "වැලිගම මෝදර ප්‍රදේශයේ Villa නිවසක පැවති Solar Panel පද්ධතිය ගලවා ඉවත් කර නැවත සවිකිරීමේ කටයුතු සිදු කරන ලදී. Solar Panel පද්ධතියේ විදුලිය ප්‍රධාන විදුලි පද්ධතියට සම්බන්ධ කිරීම සඳහා කානු කපා 70mm² 4 Core Cable ඇදීමෙන් අනතුරුව නැවත පස් දමා වසා දැමීමේ කටයුතු ද සිදු කරන ලදී",
+      "descriptionEn": "Solar panel removal and reinstallation work carried out at a villa in Modara, Weligama. Trenches were excavated to lay a 70mm² 4-core cable for connecting the solar power system to the main electrical distribution system, followed by backfilling the trenches..",
+      "category": "Solar Panel Installation & Electrical Work",
       "locationSi": "",
       "locationEn": "",
       "photos": [
-        "1797977571022-20250603-211728.jpg"
+        "1798072991335-uv3xc-img-20230111-153443-under-4mb.webp",
+        "1798073025429-wyo69-img-20221020-144352-under-4mb.jpg",
+        "1798073096799-2o79e-img-20210816-120320-under-4mb.jpg",
+        "1798073154432-rvryg-img-20210816-120404-under-4mb.jpg",
+        "1798073217900-rbb9j-img-20210810-151856-under-4mb.jpg"
       ],
       "beforePhotos": [],
       "afterPhotos": []
     },
     {
       "id": "project-8",
-      "file": "1797976677349-img-20260717-wa0030.jpg",
-      "titleSi": "උද්‍යාන හා පිටත ආලෝකකරණය",
-      "titleEn": "Garden & Outdoor Lighting",
-      "descriptionSi": "පිටත පරිසරය සඳහා අලංකාර ආලෝකකරණය.",
-      "descriptionEn": "Outdoor decorative lighting installation.",
-      "category": "Lighting",
+      "file": "1798074135159-h4mts-20250913-163050.jpg",
+      "titleSi": "කිරිදිවැල ප්‍රොපැක් කර්මාන්තශාලාවේ විදුලි රැහැන් පද්ධතිය සවිකිරීම",
+      "titleEn": "Factory Electrical Wiring Installation – Propak, Kiridiwela",
+      "descriptionSi": "කිරිදිවැල ප්‍රොපැක් ආයතනයේ කර්මාන්තශාලාව සඳහා අවශ්‍ය විදුලි රැහැන් පද්ධතිය සවිකිරීමේ කටයුතු වෘත්තීයමය ප්‍රමිතියෙන් සහ ආරක්ෂිතව සිදු කරන ලදී",
+      "descriptionEn": "Electrical wiring installation work carried out at the Propak factory in Kiridiwela, following professional workmanship and proper electrical safety standards.",
+      "category": "Industrial Electrical Wiring",
       "locationSi": "",
       "locationEn": "",
       "photos": [
-        "1797976677349-img-20260717-wa0030.jpg"
+        "1798074135159-h4mts-20250913-163050.jpg",
+        "1798074950005-xn19f-20251206-130651-under-4mb.jpg",
+        "1798075005466-ipfol-20251016-122447-under-4mb.jpg",
+        "1798075717460-kosyz-20251016-122456-under-4mb.jpg"
       ],
       "beforePhotos": [],
       "afterPhotos": []
@@ -402,7 +429,11 @@
       "locationSi": "",
       "locationEn": "",
       "photos": [
-        "1797902755715-img-20260704-wa0016.jpg"
+        "1797902755715-img-20260704-wa0016.jpg",
+        "1798076291408-2aric-img-20260704-wa0018-1.jpg",
+        "1798076422406-cfv7p-img-20260704-wa0019-1.jpg",
+        "1798076654364-rhsno-img-20260704-wa0017-1.jpg",
+        "1798076702356-nr1e8-img-20260704-wa0032-1.jpg"
       ],
       "beforePhotos": [],
       "afterPhotos": []
@@ -418,7 +449,10 @@
       "locationSi": "",
       "locationEn": "",
       "photos": [
-        "1797976108636-img-20230502-104059.jpg"
+        "1797976108636-img-20230502-104059.jpg",
+        "1798076212922-kozaz-img-20241018-141333.jpg",
+        "1798076841152-a8ess-img-20241018-154709.jpg",
+        "1798077213975-hewws-img-20260426-wa0017-1.jpg"
       ],
       "beforePhotos": [],
       "afterPhotos": []
@@ -434,7 +468,11 @@
       "locationSi": "",
       "locationEn": "",
       "photos": [
-        "1797982653824-5-1.jpg"
+        "1797982653824-5-1.jpg",
+        "1798076904130-2lml3-img-20260717-wa0033-1.jpg",
+        "1798077160323-8kt0x-14.jpg",
+        "1798077246259-k7kve-2.jpg",
+        "1798077381128-x7wx6-9.jpg"
       ],
       "beforePhotos": [],
       "afterPhotos": []
