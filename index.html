@@ -216,6 +216,29 @@ section{scroll-margin-top:100px}
 }
 
 
+/* Clean bilingual contact section layout */
+#contact .contact-details{align-items:stretch;gap:18px}
+#contact .contact-detail{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:22px;background:#ffffff12;border:1px solid #ffffff35;border-radius:14px;min-width:0}
+#contact .contact-detail h3{width:100%;margin:0 0 6px;line-height:1.55;color:#f2c94c}
+#contact .contact-detail p{width:100%;margin:4px 0;line-height:1.9;overflow-wrap:anywhere}
+#contact .contact-detail a{display:inline-block;max-width:100%;line-height:1.7;overflow-wrap:anywhere}
+#contact .contact-detail .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 18px;text-align:center}
+#contact .contact-map{display:block;grid-column:1/-1;padding:0;overflow:hidden}
+#contact .contact-map iframe{width:100%;height:320px;display:block;border:0}
+#contact .contact-map-copy{padding:18px 22px;line-height:1.8}
+#contact .contact-actions{align-items:stretch}
+#contact .contact-actions .btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+#contact .social-links{gap:12px}
+#contact .social-links a{min-height:44px;align-items:center;justify-content:center}
+@media(max-width:760px){
+ #contact .contact-details{grid-template-columns:minmax(0,1fr);gap:12px}
+ #contact .contact-detail{padding:18px}
+ #contact .contact-map iframe{height:250px}
+ #contact .contact-actions{display:grid;grid-template-columns:minmax(0,1fr);width:100%}
+ #contact .contact-actions .btn{width:100%;white-space:normal}
+ #contact .social-links a{min-height:46px}
+}
+
 /* Mobile usability, Sinhala wrapping and overflow protection */
 html{max-width:100%;overflow-x:clip}
 body{width:100%;max-width:100%;overflow-x:clip}
@@ -630,12 +653,55 @@ nav a:hover,nav a:focus-visible{background:#07172f;color:#f2c94c}
     const contact=section('contact');setTitle('#contact h2',contact.titleSi,contact.titleEn);
     const phones=$all('#contact .phone');if(phones[0]){phones[0].textContent=data.contact.phone1;phones[0].href='tel:'+data.contact.phone1Link;}if(phones[1]){phones[1].textContent=data.contact.phone2;phones[1].href='tel:'+data.contact.phone2Link;}
     const email=$('#contact .contact-email');if(email){email.textContent='✉ '+data.contact.email;email.href='mailto:'+data.contact.email;}
-    const social=$all('#contact .social-links a');[data.contact.facebook,data.contact.tiktok,data.contact.instagram].forEach((url,i)=>{if(social[i])social[i].href=url;});
+    const details=$('#contact .contact-details');
+    if(details){
+      details.replaceChildren();
+      const addCard=(icon,title,body)=>{
+        const card=make('div','contact-detail');
+        card.append(make('h3','',icon+' '+title));
+        if(body)card.append(body);
+        details.append(card);
+        return card;
+      };
+      const address='59, Ek Watta Road, Mirihana, Nugegoda 10250, Sri Lanka';
+      const locBody=make('div','');
+      locBody.append(make('p','',address));
+      const mapLink=make('a','',choose('Google Maps මඟින් බලන්න ↗','View on Google Maps ↗'));
+      mapLink.href='https://maps.app.goo.gl/VUwV33mHR7xj1j7e7';mapLink.target='_blank';mapLink.rel='noopener';
+      const mapPara=make('p','');mapPara.append(mapLink);locBody.append(mapPara);
+      addCard('📍',choose('අපගේ ස්ථානය','Our Location'),locBody);
+      const hours=make('div','');
+      hours.append(make('p','',choose('සඳුදා – සෙනසුරාදා','Monday – Saturday')));
+      hours.append(make('p','', '8.00 AM – 6.00 PM'));
+      hours.append(make('p','',choose('ඉරිදා: වසා ඇත','Sunday: Closed')));
+      addCard('🕒',choose('වැඩ කරන වේලාවන්','Working Hours'),hours);
+      const emailBody=make('div','');
+      const emailLink=make('a','',data.contact.email);emailLink.href='mailto:'+data.contact.email;
+      const emailP=make('p','');emailP.append(emailLink);emailBody.append(emailP);
+      emailBody.append(make('p','',choose('විමසීම් සහ මිල ගණන් සඳහා අපට Email කරන්න.','Email us for enquiries and quotations.')));
+      addCard('✉',choose('විද්‍යුත් තැපෑල','Email Contact'),emailBody);
+      const waBody=make('div','');
+      waBody.append(make('p','',choose('විදුලි සේවා පිළිබඳ විමසීමට WhatsApp හරහා සෘජුවම අප හා සම්බන්ධ වන්න.','Contact us directly on WhatsApp for electrical service enquiries.')));
+      const waBtn=make('a','btn alt contact-whatsapp','WhatsApp Enquiry');
+      waBtn.href='https://wa.me/'+data.contact.whatsapp;waBtn.target='_blank';waBtn.rel='noopener';waBody.append(waBtn);
+      addCard('🟢',choose('WhatsApp හරහා විමසන්න','Direct WhatsApp Enquiry'),waBody);
+      const mapCard=make('div','contact-detail contact-map');
+      const frame=make('iframe');frame.title='DENETH ELECTRICAL location map';
+      frame.src='https://maps.google.com/maps?q=59%20Ek%20Watta%20Road%2C%20Mirihana%2C%20Nugegoda%2010250%2C%20Sri%20Lanka&output=embed';
+      frame.loading='lazy';frame.referrerPolicy='no-referrer-when-downgrade';
+      const mapCopy=make('div','contact-map-copy');mapCopy.append(make('strong','',address));
+      mapCard.append(frame,mapCopy);details.append(mapCard);
+    }
+    const social=$all('#contact .social-links a');
+    [data.contact.facebook,data.contact.tiktok,data.contact.instagram].forEach((url,i)=>{if(social[i])social[i].href=url;});
     const wa='https://wa.me/'+data.contact.whatsapp;
     $all('.whatsapp-float, #whatsapp-qr .btn, #contact .contact-whatsapp').forEach(a=>a.href=wa);
-    $all('#contact .contact-actions .btn:not(.contact-quote)').forEach(a=>{a.href='tel:'+data.contact.phone1Link;});
+    $all('#contact .contact-actions .btn:not(.contact-quote)').forEach(a=>{a.href='tel:'+data.contact.phone1Link;if(a.classList.contains('btn'))a.textContent=choose('📞 දැන් අමතන්න','📞 Call Now');});
     const quote=$('#contact .contact-quote');
-    if(quote){quote.href=wa+'?text='+encodeURIComponent(choose('මට විදුලි වැඩක් සඳහා මිල ගණන් ලබාගැනීමට අවශ්‍යයි. කරුණාකර මා සමඟ සම්බන්ධ වන්න.','I would like to request a quotation for electrical work. Please contact me.'));}
+    if(quote){quote.textContent=choose('මිල ගණන් විමසන්න | Request a Quotation','Request a Quotation');quote.href=wa+'?text='+encodeURIComponent(choose('මට විදුලි වැඩක් සඳහා මිල ගණන් ලබාගැනීමට අවශ්‍යයි. කරුණාකර මා සමඟ සම්බන්ධ වන්න.','I would like to request a quotation for electrical work. Please contact me.'));}
+    const socialLabels=['Facebook Page','TikTok','Instagram'];
+    social.forEach((a,i)=>{a.textContent=socialLabels[i];});
+    const area=$('#contact .social-links + p');if(area)area.textContent=choose('කොළඹ සහ ගාල්ල අවට','Colombo & Galle Areas');
     const qrImg=$('#whatsapp-qr img');if(qrImg)qrImg.src=data.contact.whatsappQr;
   }
   function $all(s){return Array.from(document.querySelectorAll(s));}
