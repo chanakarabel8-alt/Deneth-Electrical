@@ -367,6 +367,15 @@ nav a:hover,nav a:focus-visible{background:#07172f;color:#f2c94c}
 @media(max-width:760px){#contact .contact-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:22px auto 18px}#contact .contact-actions .btn{width:100%;min-height:52px}#contact .social-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#contact .social-links a{min-width:0;padding:10px 6px;font-size:.9rem}}
 @media(max-width:360px){#contact .social-links{grid-template-columns:minmax(0,1fr)}}
 
+
+/* Center the business address and map link in the location card */
+#contact .contact-location{text-align:center}
+#contact .contact-location h3,#contact .contact-location p{text-align:center}
+#contact .contact-location p{overflow-wrap:anywhere;word-break:normal;line-height:1.8}
+#contact .contact-location p a{display:inline-block;text-align:center}
+#contact .contact-map-copy{text-align:center;line-height:1.8;overflow-wrap:anywhere}
+@media(max-width:760px){#contact .contact-location{padding:18px 14px}#contact .contact-location p{font-size:.96rem}}
+
 </style>
 </head>
 <body>
@@ -479,7 +488,7 @@ nav a:hover,nav a:focus-visible{background:#07172f;color:#f2c94c}
   <a class="contact-email" href="mailto:denethelectrical@gmail.com">✉ denethelectrical@gmail.com</a>
 </div>
 <div class="contact-details">
-  <div class="contact-detail">
+  <div class="contact-detail contact-location">
     <h3>📍 අපගේ ස්ථානය | Our Location</h3>
     <p>59, Ek Watta Road, Mirihana, Nugegoda 10250, Sri Lanka</p>
     <p><a href="https://maps.app.goo.gl/VUwV33mHR7xj1j7e7" target="_blank" rel="noopener">Google Maps මඟින් බලන්න | View on Google Maps ↗</a></p>
