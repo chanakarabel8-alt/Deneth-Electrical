@@ -216,6 +216,13 @@ section{scroll-margin-top:100px}
 }
 
 
+/* Neat primary contact details: two phone lines and email below */
+#contact .contact-primary{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;width:100%;max-width:520px;margin:18px auto 26px;padding:20px 18px;background:#ffffff0d;border:1px solid #ffffff2b;border-radius:16px}
+#contact .contact-primary .phone{display:block;width:100%;margin:0;padding:5px 8px;color:#f2c94c;font-size:clamp(1.35rem,3vw,1.75rem);font-weight:800;line-height:1.55;letter-spacing:.025em;text-align:center}
+#contact .contact-primary .contact-email{display:inline-block;width:100%;margin-top:5px;padding-top:12px;border-top:1px solid #ffffff35;color:#fff;font-size:clamp(.92rem,2.2vw,1.05rem);font-weight:700;line-height:1.6;text-align:center}
+#contact .contact-primary a:hover{color:#f2c94c}
+@media(max-width:760px){#contact .contact-primary{gap:6px;margin:14px auto 22px;padding:17px 12px}#contact .contact-primary .phone{font-size:1.45rem}#contact .contact-primary .contact-email{font-size:.94rem}}
+
 /* Center the Sinhala safety promise with its English line directly below */
 .promise{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:48px 18px}
 .promise h2{width:100%;max-width:1000px;margin:0;color:#f2c94c;font-weight:800;line-height:1.55;text-align:center}
@@ -454,9 +461,11 @@ nav a:hover,nav a:focus-visible{background:#07172f;color:#f2c94c}
 
 <section class="contact" id="contact">
 <h2>අදම අප අමතන්න | Contact Us</h2>
-<a class="phone" href="tel:+94773905977">0773 905 977</a><br>
-<a class="phone" href="tel:+94719316173">0719 31 61 73</a>
-<p><a class="contact-email" href="mailto:denethelectrical@gmail.com">✉ denethelectrical@gmail.com</a></p>
+<div class="contact-primary">
+  <a class="phone" href="tel:+94773905977">0773 905 977</a>
+  <a class="phone" href="tel:+94719316173">0719 31 61 73</a>
+  <a class="contact-email" href="mailto:denethelectrical@gmail.com">✉ denethelectrical@gmail.com</a>
+</div>
 <div class="contact-details">
   <div class="contact-detail">
     <h3>📍 අපගේ ස්ථානය | Our Location</h3>
