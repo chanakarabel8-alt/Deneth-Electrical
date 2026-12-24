@@ -148,7 +148,7 @@
         "descriptionEn": "Planned and safe electrical wiring installations for newly built houses and buildings.",
         "detailSi": "විදුලි ලක්ෂ්‍ය සැලසුම් කිරීම, conduit සහ switch box සවිකිරීම, concealed wiring සහ පරිපථ සම්බන්ධතා ඇතුළත් වේ. වැඩ ආරම්භයට පෙර අවශ්‍යතාවය අනුව උපදෙස් ලබා දෙන්නෙමු.",
         "detailEn": "Includes planning electrical points, installing conduits and switch boxes, concealed wiring and circuit connections. We discuss the requirements before work begins.",
-        "image": "gallery/1798065889281-7iesy-img-20240714-132616-1.jpg"
+        "image": "https://images.pexels.com/photos/38171148/pexels-photo-38171148.jpeg?cs=srgb&dl=pexels-elite-power-group-661996115-38171148.jpg&fm=jpg"
       },
       {
         "id": "cctv",
@@ -157,7 +157,8 @@
         "descriptionSi": "නිවාස, කාර්යාල සහ ව්‍යාපාරික ස්ථාන සඳහා CCTV කැමරා පද්ධති ස්ථාපනය හා සම්බන්ධතා.",
         "descriptionEn": "CCTV camera system installation and connections for homes, offices and commercial premises.",
         "detailSi": "ස්ථානයට ගැළපෙන කැමරා ස්ථාන තෝරාගැනීම, කේබල් මාර්ග සැලසුම් කිරීම, කැමරා සහ පටිගත කිරීමේ පද්ධති සම්බන්ධ කිරීම ඇතුළත් වේ.",
-        "detailEn": "Includes selecting suitable camera positions, planning cable routes, installing cameras and connecting the recording system."
+        "detailEn": "Includes selecting suitable camera positions, planning cable routes, installing cameras and connecting the recording system.",
+        "image": "https://images.pexels.com/photos/36074718/pexels-photo-36074718.jpeg?cs=srgb&dl=pexels-will-chen-246349093-36074718.jpg&fm=jpg"
       },
       {
         "id": "lighting",
@@ -167,7 +168,7 @@
         "descriptionEn": "Installation of LED lights, decorative light fittings and other lighting fixtures for homes and commercial premises.",
         "detailSi": "අභ්‍යන්තර හා බාහිර ආලෝකකරණ, LED ලාම්පු, decorative lighting සහ අවශ්‍ය wiring සවිකිරීම් සිදු කරයි.",
         "detailEn": "Includes indoor and outdoor lighting, LED fittings, decorative lighting and the required electrical wiring.",
-        "image": "gallery/1797982653824-5-1.jpg"
+        "image": "https://images.pexels.com/photos/4792521/pexels-photo-4792521.jpeg?cs=srgb&dl=pexels-anete-lusina-4792521.jpg&fm=jpg"
       },
       {
         "id": "commercial",
@@ -177,7 +178,7 @@
         "descriptionEn": "Electrical installations and upgrades for offices, shops and other commercial buildings.",
         "detailSi": "නව පරිපථ, ආලෝකකරණ, බල සම්බන්ධතා සහ පැනල් ආශ්‍රිත වැඩ ව්‍යාපෘතියේ අවශ්‍යතාවයට අනුව සිදු කරයි.",
         "detailEn": "New circuits, lighting, power connections and panel-related work are carried out according to project requirements.",
-        "image": "gallery/1798074135159-h4mts-20250913-163050.jpg"
+        "image": "https://images.pexels.com/photos/28950842/pexels-photo-28950842.jpeg?cs=srgb&dl=pexels-ranjeet-860714737-28950842.jpg&fm=jpg"
       },
       {
         "id": "temporary-db",
@@ -186,7 +187,8 @@
         "descriptionSi": "ඉදිකිරීම් සහ අනෙකුත් ව්‍යාපෘති කටයුතු සඳහා අවශ්‍ය තාවකාලික විදුලි සැපයුම ලබාගැනීමට, අදාළ ආරක්ෂක අවශ්‍යතා අනුව තාවකාලික DB පුවරුවක් සවිකිරීම.",
         "descriptionEn": "Installation of a temporary distribution board to support temporary electricity supply for construction and other project work, subject to applicable safety requirements.",
         "detailSi": "තාවකාලික DB පුවරුව, ආරක්ෂණ උපාංග සහ සම්බන්ධතා ව්‍යාපෘතියේ අවශ්‍යතාවය හා අදාළ විදුලි ආරක්ෂක ප්‍රමිතීන් අනුව සකස් කර පරීක්ෂා කරනු ලැබේ.",
-        "detailEn": "The temporary DB, protective devices and connections are selected and checked according to project requirements and applicable electrical safety standards."
+        "detailEn": "The temporary DB, protective devices and connections are selected and checked according to project requirements and applicable electrical safety standards.",
+        "image": "https://images.pexels.com/photos/28950842/pexels-photo-28950842.jpeg?cs=srgb&dl=pexels-ranjeet-860714737-28950842.jpg&fm=jpg"
       }
     ],
     "maintenance": [
@@ -196,7 +198,7 @@
         "titleEn": "Fault Finding",
         "descriptionSi": "නිවාස සහ ව්‍යාපාරික ස්ථානවල විදුලි දෝෂ හඳුනාගෙන පරීක්ෂා කිරීම.",
         "descriptionEn": "Inspection and identification of electrical faults in residential and commercial properties.",
-        "image": "gallery/1798069338755-or9od-img-20240521-122843.jpg"
+        "image": "https://images.pexels.com/photos/34054464/pexels-photo-34054464.jpeg?cs=srgb&dl=pexels-bulat843-1243575272-34054464.jpg&fm=jpg"
       },
       {
         "id": "repairs",
@@ -204,7 +206,7 @@
         "titleEn": "Electrical Repairs",
         "descriptionSi": "විදුලි රැහැන්, ස්විච්, සොකට්, ලාම්පු, DB සහ අනෙකුත් විදුලි උපාංගවල දෝෂ පරීක්ෂා කර අවශ්‍ය අලුත්වැඩියා සිදු කිරීම.",
         "descriptionEn": "Inspection and repair of faults in electrical wiring, switches, sockets, lighting, distribution boards and other electrical equipment.",
-        "image": "gallery/1798067716015-tlxdk-img-20210329-164544-1.jpg"
+        "image": "https://images.pexels.com/photos/5691589/pexels-photo-5691589.jpeg?cs=srgb&dl=pexels-kseniachernaya-5691589.jpg&fm=jpg"
       },
       {
         "id": "institutional",
@@ -212,7 +214,7 @@
         "titleEn": "Institutional Maintenance",
         "descriptionSi": "ආයතන සහ ව්‍යාපාරික ස්ථාන සඳහා සැලසුම්ගත විදුලි නඩත්තු සේවා.",
         "descriptionEn": "Planned electrical maintenance services for institutions and commercial premises.",
-        "image": "gallery/1798074135159-h4mts-20250913-163050.jpg"
+        "image": "https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?cs=srgb&dl=pexels-pixabay-257736.jpg&fm=jpg"
       }
     ],
     "other": [
@@ -222,7 +224,7 @@
         "titleEn": "Periodic Inspection",
         "descriptionSi": "විදුලි පද්ධතිවල තත්ත්වය පරීක්ෂා කර නඩත්තු අවශ්‍යතා හඳුනාගැනීම.",
         "descriptionEn": "Routine inspections to assess electrical system condition and identify maintenance requirements.",
-        "image": "gallery/1797976108636-img-20230502-104059.jpg"
+        "image": "https://images.pexels.com/photos/34054464/pexels-photo-34054464.jpeg?cs=srgb&dl=pexels-bulat843-1243575272-34054464.jpg&fm=jpg"
       },
       {
         "id": "lighting-maintenance",
@@ -230,7 +232,7 @@
         "titleEn": "Lighting Maintenance",
         "descriptionSi": "පවතින ආලෝකකරණ පද්ධතිවල දෝෂ පරීක්ෂා කිරීම සහ නඩත්තු කිරීම.",
         "descriptionEn": "Inspection, troubleshooting and maintenance of existing lighting systems.",
-        "image": "gallery/1797982653824-5-1.jpg"
+        "image": "https://images.pexels.com/photos/4792521/pexels-photo-4792521.jpeg?cs=srgb&dl=pexels-anete-lusina-4792521.jpg&fm=jpg"
       },
       {
         "id": "panel-maintenance",
@@ -238,7 +240,7 @@
         "titleEn": "Panel & Connection Maintenance",
         "descriptionSi": "විදුලි පැනල් සහ සම්බන්ධතා පරීක්ෂා කිරීම හා අවශ්‍ය නඩත්තු කටයුතු.",
         "descriptionEn": "Inspection and maintenance of electrical panels and electrical connections.",
-        "image": "gallery/1797976108636-img-20230502-104059.jpg"
+        "image": "https://images.pexels.com/photos/28950842/pexels-photo-28950842.jpeg?cs=srgb&dl=pexels-ranjeet-860714737-28950842.jpg&fm=jpg"
       }
     ]
   },
