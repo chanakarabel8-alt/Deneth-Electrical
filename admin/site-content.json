@@ -195,14 +195,16 @@
         "titleSi": "විදුලි දෝෂ පරීක්ෂාව",
         "titleEn": "Fault Finding",
         "descriptionSi": "නිවාස සහ ව්‍යාපාරික ස්ථානවල විදුලි දෝෂ හඳුනාගෙන පරීක්ෂා කිරීම.",
-        "descriptionEn": "Inspection and identification of electrical faults in residential and commercial properties."
+        "descriptionEn": "Inspection and identification of electrical faults in residential and commercial properties.",
+        "image": "gallery/1798069338755-or9od-img-20240521-122843.jpg"
       },
       {
         "id": "repairs",
         "titleSi": "විදුලි අලුත්වැඩියා සේවා",
         "titleEn": "Electrical Repairs",
         "descriptionSi": "විදුලි රැහැන්, ස්විච්, සොකට්, ලාම්පු, DB සහ අනෙකුත් විදුලි උපාංගවල දෝෂ පරීක්ෂා කර අවශ්‍ය අලුත්වැඩියා සිදු කිරීම.",
-        "descriptionEn": "Inspection and repair of faults in electrical wiring, switches, sockets, lighting, distribution boards and other electrical equipment."
+        "descriptionEn": "Inspection and repair of faults in electrical wiring, switches, sockets, lighting, distribution boards and other electrical equipment.",
+        "image": "gallery/1798067716015-tlxdk-img-20210329-164544-1.jpg"
       },
       {
         "id": "institutional",
@@ -219,7 +221,8 @@
         "titleSi": "වරින් වර පරීක්ෂා කිරීම",
         "titleEn": "Periodic Inspection",
         "descriptionSi": "විදුලි පද්ධතිවල තත්ත්වය පරීක්ෂා කර නඩත්තු අවශ්‍යතා හඳුනාගැනීම.",
-        "descriptionEn": "Routine inspections to assess electrical system condition and identify maintenance requirements."
+        "descriptionEn": "Routine inspections to assess electrical system condition and identify maintenance requirements.",
+        "image": "gallery/1797976108636-img-20230502-104059.jpg"
       },
       {
         "id": "lighting-maintenance",
