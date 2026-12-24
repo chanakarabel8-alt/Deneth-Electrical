@@ -8,10 +8,15 @@
 <meta property="og:description" content="Professional electrical installation, wiring, CCTV and maintenance services around Colombo and Galle.">
 <title>DENETH ELECTRICAL (PVT) LTD | Your Trusted Electrical Partner</title>
 <style>
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Sinhala:wght@400;500;600;700;800;900&display=swap");
 :root{--navy:#07172f;--navy2:#0b2e57;--gold:#ffd22f;--blue:#0878df;--ink:#14263d;--muted:#60748d;--pale:#edf4fc}
 *{box-sizing:border-box}
+/* Clear Sinhala and English typography */
+p{font-weight:400!important;line-height:1.9}
+h1,h2,h3,h4,h5,h6{font-weight:800}
+
 html{scroll-behavior:smooth;scroll-padding-top:95px}
-body{margin:0;font-family:Arial,"Noto Sans Sinhala",sans-serif;color:var(--ink);background:#f7f9fc;line-height:1.75;overflow-x:hidden}
+body{margin:0;font-family:"Inter","Noto Sans Sinhala",Arial,sans-serif;color:var(--ink);background:#f7f9fc;line-height:1.9;overflow-x:hidden;font-synthesis:none;text-rendering:optimizeLegibility}
 header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 5%;background:linear-gradient(110deg,#b8860b 0%,#f5d76e 48%,#c99a2e 100%);border-bottom:3px solid var(--navy);box-shadow:0 8px 28px #04102333}
 .brand{display:flex;align-items:center;gap:12px;min-width:0;color:var(--navy);text-decoration:none}
 .brand-logo{display:block;width:142px;height:94px;padding:5px;background:#fff;border:2px solid #ffd22f;border-radius:10px;object-fit:contain;flex:0 0 auto;box-shadow:0 4px 14px #0003}
@@ -72,9 +77,9 @@ section{padding:clamp(44px,6vw,76px) 7%}
 .service-card .read-more:hover{background:#075eae}
 @media(max-width:760px){.service-card .service-photo,.service-card .service-photo-placeholder{height:180px;min-height:180px;max-height:180px;flex-basis:180px}.service-card .service-copy{padding:16px}.service-card .service-copy h3{min-height:3.1em}.service-card .service-copy>p:not(.service-detail){min-height:5.4em}}
 .gallery-card{padding:0;overflow:hidden}
-.gallery-card img{display:block;width:100%;height:250px;object-fit:contain;background:#e8eef6}
+.gallery-card img{display:block;width:100%;height:250px;object-fit:cover;object-position:center;background:#e8eef6}
 .gallery-card .gallery-slider{position:relative;padding:0}
-.gallery-card .gallery-slider img{width:100%;height:250px;object-fit:contain;background:#e8eef6}
+.gallery-card .gallery-slider img{width:100%;height:250px;object-fit:cover;object-position:center;background:#e8eef6}
 .gallery-slider button{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;padding:0;border:1px solid #ffffffaa;border-radius:50%;background:#07172fcc;color:#fff;font-size:22px;line-height:1;cursor:pointer}
 .gallery-slider button:hover{background:#07172f}
 .gallery-slider .gallery-prev{left:10px}
@@ -210,6 +215,167 @@ section{scroll-margin-top:100px}
  .trust-icon{flex-basis:40px;width:40px;height:40px}
 }
 
+
+/* Neat primary contact details: two phone lines and email below */
+#contact .contact-primary{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;width:100%;max-width:520px;margin:18px auto 26px;padding:20px 18px;background:#ffffff0d;border:1px solid #ffffff2b;border-radius:16px}
+#contact .contact-primary .phone{display:block;width:100%;margin:0;padding:5px 8px;color:#f2c94c;font-size:clamp(1.35rem,3vw,1.75rem);font-weight:800;line-height:1.55;letter-spacing:.025em;text-align:center}
+#contact .contact-primary .contact-email{display:inline-block;width:100%;margin-top:5px;padding-top:12px;border-top:1px solid #ffffff35;color:#fff;font-size:clamp(.92rem,2.2vw,1.05rem);font-weight:700;line-height:1.6;text-align:center}
+#contact .contact-primary a:hover{color:#f2c94c}
+@media(max-width:760px){#contact .contact-primary{gap:6px;margin:14px auto 22px;padding:17px 12px}#contact .contact-primary .phone{font-size:1.45rem}#contact .contact-primary .contact-email{font-size:.94rem}}
+
+/* Center the Sinhala safety promise with its English line directly below */
+.promise{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:48px 18px}
+.promise h2{width:100%;max-width:1000px;margin:0;color:#f2c94c;font-weight:800;line-height:1.55;text-align:center}
+.promise .promise-subtitle{display:block!important;width:100%;max-width:1000px;margin:0;color:#fff;font-family:"Inter","Noto Sans Sinhala",Arial,sans-serif;font-size:clamp(1rem,2vw,1.2rem);font-weight:600;line-height:1.6;text-align:center;letter-spacing:.02em}
+@media(max-width:760px){.promise{padding:34px 16px;gap:6px}.promise h2{font-size:clamp(1.35rem,6vw,1.9rem);line-height:1.6}.promise .promise-subtitle{font-size:1rem;line-height:1.65}}
+
+/* Clean bilingual contact section layout */
+#contact .contact-details{align-items:stretch;gap:18px}
+#contact .contact-detail{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:22px;background:#ffffff12;border:1px solid #ffffff35;border-radius:14px;min-width:0}
+#contact .contact-detail h3{width:100%;margin:0 0 6px;line-height:1.55;color:#f2c94c}
+#contact .contact-detail p{width:100%;margin:4px 0;line-height:1.9;overflow-wrap:anywhere}
+#contact .contact-detail a{display:inline-block;max-width:100%;line-height:1.7;overflow-wrap:anywhere}
+#contact .contact-detail .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 18px;text-align:center}
+#contact .contact-map{display:block;grid-column:1/-1;padding:0;overflow:hidden}
+#contact .contact-map iframe{width:100%;height:320px;display:block;border:0}
+#contact .contact-map-copy{padding:18px 22px;line-height:1.8}
+#contact .contact-actions{align-items:stretch}
+#contact .contact-actions .btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+#contact .social-links{gap:12px}
+#contact .social-links a{min-height:44px;align-items:center;justify-content:center}
+@media(max-width:760px){
+ #contact .contact-details{grid-template-columns:minmax(0,1fr);gap:12px}
+ #contact .contact-detail{padding:18px}
+ #contact .contact-map iframe{height:250px}
+ #contact .contact-actions{display:grid;grid-template-columns:minmax(0,1fr);width:100%}
+ #contact .contact-actions .btn{width:100%;white-space:normal}
+ #contact .social-links a{min-height:46px}
+}
+
+/* Mobile usability, Sinhala wrapping and overflow protection */
+html{max-width:100%;overflow-x:clip}
+body{width:100%;max-width:100%;overflow-x:clip}
+*,*::before,*::after{box-sizing:border-box}
+main,header,section,.hero,.grid,.card,.service-card,.gallery-card{min-width:0;max-width:100%}
+h1,h2,h3,p,a,button,small,strong{overflow-wrap:anywhere;word-break:normal}
+img,iframe,video{max-width:100%}
+button,a.btn,.service-whatsapp,.service-card .read-more,.gallery-slider button,.gallery-dot,.gallery-lightbox-close{touch-action:manipulation}
+@media(max-width:760px){
+ header{width:100%;max-width:100%;padding-left:12px;padding-right:12px}
+ .brand{min-width:0;max-width:100%}
+ .brand-name{min-width:0;overflow-wrap:anywhere}
+ nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;max-width:100%;gap:8px;min-width:0}
+ nav a{min-width:0;min-height:48px;padding:10px 7px;font-size:.88rem;line-height:1.55;white-space:normal;overflow-wrap:anywhere}
+ nav a:last-child{grid-column:1/-1}
+ .language-switch{display:block!important;width:100%;max-width:620px;min-height:48px;margin:8px auto 0!important;padding:11px 16px!important;font-size:1rem!important;line-height:1.4}
+ section{padding-left:16px;padding-right:16px}
+ .grid{grid-template-columns:minmax(0,1fr)!important}
+ .hero{width:100%;max-width:100%;padding-left:16px;padding-right:16px}
+ .hero h1{font-size:clamp(2rem,8.5vw,3.2rem);line-height:1.5;overflow-wrap:normal}
+ .hero p,.title p,.card p{overflow-wrap:anywhere}
+ .hero-actions{width:100%;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero-actions .btn,.service-whatsapp,.service-card .read-more,.contact-actions .btn{min-height:48px;white-space:normal;overflow-wrap:anywhere}
+ .whatsapp-float{min-height:48px;display:flex;align-items:center;justify-content:center}
+ .contact-details{grid-template-columns:minmax(0,1fr)}
+ .contact-detail{min-width:0;overflow-wrap:anywhere}
+}
+@media(max-width:360px){
+ .brand-logo{width:94px;height:68px}
+ .brand-name{font-size:.96rem}
+ .brand-name small{font-size:.54rem;letter-spacing:.3px}
+ nav a{font-size:.8rem;padding:9px 5px}
+ .hero-actions{grid-template-columns:minmax(0,1fr)}
+ .hero-actions .hero-quote{grid-column:auto}
+}
+
+/* Project gallery: consistent real-photo frames and reliable viewing */
+#gallery .grid{align-items:stretch}
+.gallery-card{height:100%;display:flex;flex-direction:column}
+.gallery-card .gallery-slider{width:100%;aspect-ratio:4/3;overflow:hidden;background:#e8eef6}
+.gallery-card .gallery-slider img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;object-position:center;cursor:zoom-in;transition:transform .25s ease}
+.gallery-card .gallery-slider img:hover{transform:scale(1.025)}
+.gallery-card .gallery-copy{flex:1}
+.gallery-card .gallery-copy h3{line-height:1.6}
+.gallery-card .gallery-copy p{line-height:1.9}
+.gallery-card .gallery-dots{margin-top:auto}
+.project-comparison-photos img{aspect-ratio:4/3;height:auto;object-fit:cover}
+.gallery-lightbox img{cursor:zoom-out}
+@media(max-width:760px){.gallery-card .gallery-slider{aspect-ratio:4/3}.gallery-card .gallery-slider img{height:100%}}
+
+/* Consistent service cards, image proportions and enquiry actions */
+#services .grid,#maintenance .grid,#other-services .grid{align-items:stretch}
+.service-card{height:100%;min-height:100%;display:flex;flex-direction:column}
+.service-card .service-photo,.service-card .service-photo-placeholder{width:100%;height:210px;min-height:210px;max-height:210px;flex:0 0 210px;object-fit:cover;object-position:center}
+.service-card .service-copy{display:flex;flex:1;flex-direction:column;min-width:0}
+.service-card .service-copy h3{min-height:3.2em}
+.service-card .service-copy>p:not(.service-detail){min-height:5.7em;max-width:100%;line-height:1.9}
+.service-actions{display:flex;flex-direction:column;gap:9px;margin-top:auto;align-items:stretch}
+.service-actions .read-more{align-self:flex-start;margin-top:0}
+.service-whatsapp{display:inline-flex;align-items:center;justify-content:center;min-height:43px;padding:10px 14px;border-radius:8px;background:#f2c94c;border:1px solid #c99b2e;color:#07172f;text-decoration:none;font-weight:800;text-align:center;line-height:1.4}
+.service-whatsapp:hover{background:#e4b832}
+@media(max-width:760px){.service-card .service-photo,.service-card .service-photo-placeholder{height:200px;min-height:200px;max-height:200px;flex-basis:200px}.service-card .service-copy h3{min-height:0}.service-card .service-copy>p:not(.service-detail){min-height:0}}
+
+/* Font sizing, bilingual spacing and readable paragraph rhythm */
+body{line-height:1.95;letter-spacing:0}
+p{max-width:720px;line-height:1.95;margin-top:0;margin-bottom:1em}
+.hero h1{max-width:850px;font-size:clamp(3rem,7.5vw,5.8rem);line-height:1.28;letter-spacing:0;margin-top:20px;margin-bottom:24px}
+.hero p{max-width:660px;font-size:clamp(1.05rem,1.6vw,1.2rem);line-height:2}
+.title h2{font-size:clamp(2rem,4vw,2.75rem);line-height:1.5;margin-bottom:14px;letter-spacing:0}
+.title p{max-width:680px;margin:12px auto 0;font-size:1.02rem;line-height:2}
+.card h3,.service-card .service-copy h3,.gallery-copy h3{line-height:1.6;letter-spacing:0}
+.card p,.service-card .service-copy>p:not(.service-detail),.gallery-copy p{line-height:1.95}
+.service-card .service-copy>p:not(.service-detail){max-width:100%}
+@media(max-width:760px){
+ .hero h1{font-size:clamp(2.45rem,9vw,3.7rem);line-height:1.35;margin:16px 0 20px}
+ .hero p{font-size:1.02rem;line-height:2;max-width:100%}
+ .title h2{font-size:clamp(1.75rem,6.2vw,2.25rem);line-height:1.55}
+ .title p{font-size:.98rem;line-height:2;max-width:100%}
+ p{line-height:2}
+}
+
+
+/* Brand colour discipline: Navy, Gold and White */
+header{background:#fff!important;border-bottom:3px solid #07172f!important;box-shadow:0 6px 22px #0410231c}
+.brand-name,.brand-name b{color:#07172f}
+nav a{color:#07172f}
+nav a:hover,nav a:focus-visible{background:#07172f;color:#f2c94c}
+.title h2{color:#092d57}
+.title h2:after{background:#f2c94c}
+.card,.about-card,.gallery-card{background:#fff;color:#14263d}
+.card h3,.gallery-card h3,.contact-detail h3{color:#0b2e57}
+.card p,.gallery-card p{color:#40536b}
+.service-card .read-more,.btn{background:#f2c94c;color:#07172f;border:1px solid #c99b2e}
+.service-card .read-more:hover,.btn:hover{background:#e4b832;color:#07172f}
+.hero .eyebrow,.hero h1 span,.promise h2{color:#f2c94c}
+.trust-strip{border-top:1px solid #ffffff24;border-bottom:1px solid #ffffff24}
+.trust-item strong{color:#f2c94c}
+.promise{border-top:2px solid #07172f;border-bottom:2px solid #07172f}
+.contact{border-top:3px solid #07172f}
+#services{background:#f7f9fc}
+#gallery{background:#f7f9fc}
+@media(max-width:760px){nav a{background:#fff;color:#07172f;border:1px solid #d6dfeb}nav a:hover,nav a:focus-visible{background:#07172f;color:#f2c94c}}
+
+
+/* Clear contact call-to-action, social links and service-area layout */
+#contact .contact-actions{display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:14px;width:100%;max-width:760px;margin:28px auto 22px}
+#contact .contact-actions .btn{flex:1 1 260px;min-width:0;min-height:54px;padding:13px 20px;border-radius:10px;font-weight:800;line-height:1.55;white-space:normal;overflow-wrap:anywhere}
+#contact .contact-actions .contact-quote{background:#f2c94c;color:#07172f;border:1px solid #c99b2e}
+#contact .social-links{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;margin:22px auto 18px;width:100%}
+#contact .social-links a{display:inline-flex;min-width:125px;min-height:46px;align-items:center;justify-content:center;padding:10px 18px;border:1px solid #ffffff55;border-radius:9px;color:#fff;text-decoration:none;font-weight:700;line-height:1.5}
+#contact .social-links a:hover,#contact .social-links a:focus-visible{background:#f2c94c;color:#07172f}
+#contact .contact-service-area{width:100%;max-width:760px;margin:18px auto 0;padding:14px 16px;border-top:1px solid #ffffff35;color:#f2c94c;text-align:center;font-weight:800;font-size:clamp(1rem,2.3vw,1.15rem);line-height:1.8}
+@media(max-width:760px){#contact .contact-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:22px auto 18px}#contact .contact-actions .btn{width:100%;min-height:52px}#contact .social-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#contact .social-links a{min-width:0;padding:10px 6px;font-size:.9rem}}
+@media(max-width:360px){#contact .social-links{grid-template-columns:minmax(0,1fr)}}
+
+
+/* Center the business address and map link in the location card */
+#contact .contact-location{text-align:center}
+#contact .contact-location h3,#contact .contact-location p{text-align:center}
+#contact .contact-location p{overflow-wrap:anywhere;word-break:normal;line-height:1.8}
+#contact .contact-location p a{display:inline-block;text-align:center}
+#contact .contact-map-copy{text-align:center;line-height:1.8;overflow-wrap:anywhere}
+@media(max-width:760px){#contact .contact-location{padding:18px 14px}#contact .contact-location p{font-size:.96rem}}
+
 </style>
 </head>
 <body>
@@ -316,14 +482,22 @@ section{scroll-margin-top:100px}
 
 <section class="contact" id="contact">
 <h2>අදම අප අමතන්න | Contact Us</h2>
-<a class="phone" href="tel:+94773905977">0773 905 977</a><br>
-<a class="phone" href="tel:+94719316173">0719 31 61 73</a>
-<p><a class="contact-email" href="mailto:denethelectrical@gmail.com">✉ denethelectrical@gmail.com</a></p>
+<div class="contact-primary">
+  <a class="phone" href="tel:+94773905977">0773 905 977</a>
+  <a class="phone" href="tel:+94719316173">0719 31 61 73</a>
+  <a class="contact-email" href="mailto:denethelectrical@gmail.com">✉ denethelectrical@gmail.com</a>
+</div>
 <div class="contact-details">
-  <div class="contact-detail">
+  <div class="contact-detail contact-location">
     <h3>📍 අපගේ ස්ථානය | Our Location</h3>
     <p>59, Ek Watta Road, Mirihana, Nugegoda 10250, Sri Lanka</p>
     <p><a href="https://maps.app.goo.gl/VUwV33mHR7xj1j7e7" target="_blank" rel="noopener">Google Maps මඟින් බලන්න | View on Google Maps ↗</a></p>
+  </div>
+  <div class="contact-detail contact-location">
+    <h3>📍 ගාල්ල ස්ථානය | Galle Location</h3>
+    <p><strong>Chanaka Electrical</strong></p>
+    <p>වෙලෙන්දාව, ඉමදූව | Welendawa, Imaduwa</p>
+    <p><a href="https://maps.app.goo.gl/zdaTiJGtpmoZ7tAZA?g_st=aw" target="_blank" rel="noopener">Google Maps මඟින් බලන්න | View on Google Maps ↗</a></p>
   </div>
   <div class="contact-detail">
     <h3>🕒 වැඩ කරන වේලාවන් | Working Hours</h3>
@@ -355,7 +529,7 @@ section{scroll-margin-top:100px}
 <a href="https://www.tiktok.com/@chanaka.rabel5?_r=1&_t=ZS-9BSmUTnhJwa" target="_blank" rel="noopener">TikTok</a>
 <a href="https://www.instagram.com/deneth_electrical?gwpx=MWFkdDk1aHk5ZTN2aw==" target="_blank" rel="noopener">Instagram</a>
 </div>
-<p>කොළඹ සහ ගාල්ල අවට · Colombo & Galle Areas</p>
+<p class="contact-service-area">කොළඹ සහ ගාල්ල අවට · Colombo &amp; Galle Areas</p>
 </section>
 </main>
 <a class="whatsapp-float" href="https://wa.me/94773905977" target="_blank" rel="noopener" aria-label="Chat with DENETH Electrical on WhatsApp">WhatsApp Chat</a>
@@ -405,7 +579,14 @@ section{scroll-margin-top:100px}
         more.textContent=expanded?choose('අඩුවෙන් පෙන්වන්න','Read Less'):choose('තව කියවන්න','Read More');
         more.setAttribute('aria-expanded',String(expanded));
       });
-      copy.append(detail,more);card.append(copy);grid.append(card);
+      const actions=make('div','service-actions');
+      actions.append(more);
+      const enquiry=make('a','service-whatsapp',choose('WhatsApp හරහා විමසන්න','Enquire on WhatsApp'));
+      const enquiryText=choose('මට "'+item.titleSi+'" සේවාව පිළිබඳ වැඩි විස්තර සහ මිල ගණන් දැනගැනීමට අවශ්‍යයි.','I would like to enquire about "'+item.titleEn+'" and request more details and a quotation.');
+      enquiry.href='https://wa.me/'+data.contact.whatsapp+'?text='+encodeURIComponent(enquiryText);
+      enquiry.target='_blank';enquiry.rel='noopener';
+      actions.append(enquiry);
+      copy.append(detail,actions);card.append(copy);grid.append(card);
     });
   }
   function openGalleryPhoto(src,alt){
@@ -489,7 +670,7 @@ section{scroll-margin-top:100px}
     const gal=section('gallery');setTitle('#gallery .title h2',gal.titleSi,gal.titleEn);setPara('#gallery .title p',gal.descriptionSi,gal.descriptionEn);renderGallery();
     const about=section('about');setTitle('#about .title h2',about.titleSi,about.titleEn);setPara('#about .about-card p:first-child',data.about.descriptionSi,data.about.descriptionEn);
     const aboutPs=$all('#about .about-card p');if(aboutPs[1])aboutPs[1].innerHTML='<strong>'+choose(data.site.serviceAreasSi,data.site.serviceAreasEn)+'</strong>';
-    const promise=$('.promise h2');if(promise)promise.textContent=choose(data.promise.headingSi,data.promise.headingEn);const promiseSubtitle=$('.promise-subtitle');if(promiseSubtitle)promiseSubtitle.hidden=lang==='en';
+    const promise=$('.promise h2');if(promise)promise.textContent=data.promise.headingSi||'ඔබේ ආරක්ෂාව අපේ වගකීමයි!';const promiseSubtitle=$('.promise-subtitle');if(promiseSubtitle){promiseSubtitle.textContent=data.promise.headingEn||'Your Safety... Our Priority...';promiseSubtitle.hidden=false;}
     const whyTitle=$('#why-choose .title h2');
     const whyDesc=$('#why-choose .title p');
     if(whyTitle)whyTitle.textContent=choose('අපව තෝරාගන්නේ ඇයි?','Why Choose DENETH?');
@@ -514,12 +695,55 @@ section{scroll-margin-top:100px}
     const contact=section('contact');setTitle('#contact h2',contact.titleSi,contact.titleEn);
     const phones=$all('#contact .phone');if(phones[0]){phones[0].textContent=data.contact.phone1;phones[0].href='tel:'+data.contact.phone1Link;}if(phones[1]){phones[1].textContent=data.contact.phone2;phones[1].href='tel:'+data.contact.phone2Link;}
     const email=$('#contact .contact-email');if(email){email.textContent='✉ '+data.contact.email;email.href='mailto:'+data.contact.email;}
-    const social=$all('#contact .social-links a');[data.contact.facebook,data.contact.tiktok,data.contact.instagram].forEach((url,i)=>{if(social[i])social[i].href=url;});
+    const details=$('#contact .contact-details');
+    if(details){
+      details.replaceChildren();
+      const addCard=(icon,title,body)=>{
+        const card=make('div','contact-detail');
+        card.append(make('h3','',icon+' '+title));
+        if(body)card.append(body);
+        details.append(card);
+        return card;
+      };
+      const address='59, Ek Watta Road, Mirihana, Nugegoda 10250, Sri Lanka';
+      const locBody=make('div','');
+      locBody.append(make('p','',address));
+      const mapLink=make('a','',choose('Google Maps මඟින් බලන්න ↗','View on Google Maps ↗'));
+      mapLink.href='https://maps.app.goo.gl/VUwV33mHR7xj1j7e7';mapLink.target='_blank';mapLink.rel='noopener';
+      const mapPara=make('p','');mapPara.append(mapLink);locBody.append(mapPara);
+      addCard('📍',choose('අපගේ ස්ථානය','Our Location'),locBody);
+      const hours=make('div','');
+      hours.append(make('p','',choose('සඳුදා – සෙනසුරාදා','Monday – Saturday')));
+      hours.append(make('p','', '8.00 AM – 6.00 PM'));
+      hours.append(make('p','',choose('ඉරිදා: වසා ඇත','Sunday: Closed')));
+      addCard('🕒',choose('වැඩ කරන වේලාවන්','Working Hours'),hours);
+      const emailBody=make('div','');
+      const emailLink=make('a','',data.contact.email);emailLink.href='mailto:'+data.contact.email;
+      const emailP=make('p','');emailP.append(emailLink);emailBody.append(emailP);
+      emailBody.append(make('p','',choose('විමසීම් සහ මිල ගණන් සඳහා අපට Email කරන්න.','Email us for enquiries and quotations.')));
+      addCard('✉',choose('විද්‍යුත් තැපෑල','Email Contact'),emailBody);
+      const waBody=make('div','');
+      waBody.append(make('p','',choose('විදුලි සේවා පිළිබඳ විමසීමට WhatsApp හරහා සෘජුවම අප හා සම්බන්ධ වන්න.','Contact us directly on WhatsApp for electrical service enquiries.')));
+      const waBtn=make('a','btn alt contact-whatsapp','WhatsApp Enquiry');
+      waBtn.href='https://wa.me/'+data.contact.whatsapp;waBtn.target='_blank';waBtn.rel='noopener';waBody.append(waBtn);
+      addCard('🟢',choose('WhatsApp හරහා විමසන්න','Direct WhatsApp Enquiry'),waBody);
+      const mapCard=make('div','contact-detail contact-map');
+      const frame=make('iframe');frame.title='DENETH ELECTRICAL location map';
+      frame.src='https://maps.google.com/maps?q=59%20Ek%20Watta%20Road%2C%20Mirihana%2C%20Nugegoda%2010250%2C%20Sri%20Lanka&output=embed';
+      frame.loading='lazy';frame.referrerPolicy='no-referrer-when-downgrade';
+      const mapCopy=make('div','contact-map-copy');mapCopy.append(make('strong','',address));
+      mapCard.append(frame,mapCopy);details.append(mapCard);
+    }
+    const social=$all('#contact .social-links a');
+    [data.contact.facebook,data.contact.tiktok,data.contact.instagram].forEach((url,i)=>{if(social[i])social[i].href=url;});
     const wa='https://wa.me/'+data.contact.whatsapp;
     $all('.whatsapp-float, #whatsapp-qr .btn, #contact .contact-whatsapp').forEach(a=>a.href=wa);
-    $all('#contact .contact-actions .btn:not(.contact-quote)').forEach(a=>{a.href='tel:'+data.contact.phone1Link;});
+    $all('#contact .contact-actions .btn:not(.contact-quote)').forEach(a=>{a.href='tel:'+data.contact.phone1Link;if(a.classList.contains('btn'))a.textContent=choose('📞 දැන් අමතන්න','📞 Call Now');});
     const quote=$('#contact .contact-quote');
-    if(quote){quote.href=wa+'?text='+encodeURIComponent(choose('මට විදුලි වැඩක් සඳහා මිල ගණන් ලබාගැනීමට අවශ්‍යයි. කරුණාකර මා සමඟ සම්බන්ධ වන්න.','I would like to request a quotation for electrical work. Please contact me.'));}
+    if(quote){quote.textContent=choose('මිල ගණන් විමසන්න | Request a Quotation','Request a Quotation');quote.href=wa+'?text='+encodeURIComponent(choose('මට විදුලි වැඩක් සඳහා මිල ගණන් ලබාගැනීමට අවශ්‍යයි. කරුණාකර මා සමඟ සම්බන්ධ වන්න.','I would like to request a quotation for electrical work. Please contact me.'));}
+    const socialLabels=['Facebook Page','TikTok','Instagram'];
+    social.forEach((a,i)=>{a.textContent=socialLabels[i];});
+    const area=$('#contact .social-links + p');if(area)area.textContent=choose('කොළඹ සහ ගාල්ල අවට','Colombo & Galle Areas');
     const qrImg=$('#whatsapp-qr img');if(qrImg)qrImg.src=data.contact.whatsappQr;
   }
   function $all(s){return Array.from(document.querySelectorAll(s));}
