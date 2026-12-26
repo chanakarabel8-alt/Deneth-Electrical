@@ -19,7 +19,7 @@ html{scroll-behavior:smooth;scroll-padding-top:95px}
 body{margin:0;font-family:"Inter","Noto Sans Sinhala",Arial,sans-serif;color:var(--ink);background:#f7f9fc;line-height:1.9;overflow-x:hidden;font-synthesis:none;text-rendering:optimizeLegibility}
 header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 5%;background:linear-gradient(110deg,#b8860b 0%,#f5d76e 48%,#c99a2e 100%);border-bottom:3px solid var(--navy);box-shadow:0 8px 28px #04102333}
 .brand{display:flex;align-items:center;gap:12px;min-width:0;color:var(--navy);text-decoration:none}
-.brand-logo{display:block;width:94px;height:94px;padding:6px;background:#fff;border:3px solid #fff;border-radius:50%;object-fit:contain;flex:0 0 auto;box-shadow:0 5px 18px #07172f35}
+.brand-logo{display:block;width:142px;height:94px;padding:0;background:transparent;border:0;border-radius:0;object-fit:contain;flex:0 0 auto;box-shadow:none}
 .brand-name{display:flex;flex-direction:column;line-height:1.2;font-size:1.22rem;font-weight:900;letter-spacing:1.2px}
 .brand-name b{color:var(--navy)}
 .brand-name small{font-size:.72rem;letter-spacing:1.5px;color:#17263a;font-weight:800;margin-top:5px}
@@ -136,7 +136,7 @@ body.gallery-lightbox-open{overflow:hidden}
 @media(min-width:900px){#services .grid{grid-template-columns:repeat(3,minmax(0,1fr))}#gallery .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}#home-work .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){
  header{position:relative;justify-content:center;text-align:center;padding:10px 4%}
- .brand{justify-content:center;width:100%}.brand-logo{width:84px;height:84px;padding:5px;border-radius:50%}
+ .brand{justify-content:center;width:100%}.brand-logo{width:112px;height:76px;padding:0;background:transparent;border:0;border-radius:0;box-shadow:none}
  nav{width:100%;gap:2px}nav a{font-size:.83rem;padding:6px 8px}
  .hero{text-align:center;min-height:550px;padding:68px 6% 76px;background-image:linear-gradient(90deg,rgba(4,16,35,.88),rgba(4,16,35,.62)),url('assets/deneth-home-hero.png');background-position:64% center;background-size:cover}
  .hero h1{max-width:100%;font-size:clamp(2.55rem,10.2vw,3.9rem);line-height:1.25}.hero p{max-width:620px;font-size:1.08rem;font-weight:600;margin-left:auto;margin-right:auto}
@@ -167,7 +167,7 @@ body.gallery-lightbox-open{overflow:hidden}
 /* Premium visual refinement */
 :root{--gold:#f2c94c;--gold-deep:#c99b2e;--navy:#06152b;--navy2:#0b2e57;--blue:#0878df}
 header{background:linear-gradient(110deg,#f0c95b 0%,#ffe59a 48%,#d6a83c 100%);border-bottom:3px solid #07172f;box-shadow:0 8px 26px #0410232b}
-.brand-logo{border:2px solid #fff;box-shadow:0 5px 18px #07172f24}
+.brand-logo{background:transparent;border:0;border-radius:0;padding:0;box-shadow:none}
 nav a{transition:background .2s ease,color .2s ease,transform .2s ease}
 nav a:hover{transform:translateY(-1px)}
 .hero{min-height:640px;background-image:linear-gradient(90deg,rgba(3,14,31,.96) 0%,rgba(3,14,31,.78) 47%,rgba(3,14,31,.2) 100%),url('assets/deneth-home-hero.png')}
@@ -201,7 +201,7 @@ section{scroll-margin-top:100px}
 @media(max-width:760px){
  header{position:sticky;top:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:10px 4% 12px}
  .brand{display:flex;justify-content:center;align-items:center;width:100%;gap:12px}
- .brand-logo{width:84px;height:84px;padding:5px;border-radius:50%}
+ .brand-logo{width:124px;height:84px;padding:0;background:transparent;border:0;border-radius:0;box-shadow:none}
  .brand-name{font-size:1.12rem;letter-spacing:1px;text-align:left}
  .brand-name small{font-size:.62rem;letter-spacing:.8px;line-height:1.35}
  nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;width:100%;max-width:620px}
@@ -280,7 +280,7 @@ button,a.btn,.service-whatsapp,.service-card .read-more,.gallery-slider button,.
  .contact-detail{min-width:0;overflow-wrap:anywhere}
 }
 @media(max-width:360px){
- .brand-logo{width:72px;height:72px;padding:4px;border-radius:50%}
+ .brand-logo{width:94px;height:68px;padding:0;background:transparent;border:0;border-radius:0;box-shadow:none}
  .brand-name{font-size:.96rem}
  .brand-name small{font-size:.54rem;letter-spacing:.3px}
  nav a{font-size:.8rem;padding:9px 5px}
