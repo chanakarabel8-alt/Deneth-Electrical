@@ -648,6 +648,12 @@ nav a:hover,nav a:focus-visible{background:#07172f;color:#f2c94c}
     });
   }
   function apply(){
+    const heroSection=$('.hero');
+    const heroImage=data.branding&&data.branding.heroImage;
+    if(heroSection&&heroImage){
+      const heroPath=String(heroImage).replace(/^\\/+/, '').replace(/'/g,'%27');
+      heroSection.style.backgroundImage="linear-gradient(90deg,rgba(3,14,31,.94) 0%,rgba(3,14,31,.72) 47%,rgba(3,14,31,.18) 100%),url('"+heroPath+"')";
+    }
     document.documentElement.lang=lang;
     document.title=data.site.seo.title;
     const desc=$('meta[name="description"]');if(desc)desc.content=data.site.seo.description;
