@@ -607,7 +607,7 @@ nav a:hover,nav a:focus-visible{background:#07172f;color:#f2c94c}
     grid.replaceChildren();
     data.gallery.forEach(item=>{
       const card=make('div','card gallery-card');
-      const photos=(Array.isArray(item.photos)&&item.photos.length?item.photos:(Array.isArray(item.files)&&item.files.length?item.files:[item.file]).filter(Boolean)).slice(0,10);
+      const photos=(Array.isArray(item.photos)&&item.photos.length?item.photos:(Array.isArray(item.files)&&item.files.length?item.files:[item.file]).filter(Boolean)).slice(0,15);
       if(!photos.length)return;
       const slider=make('div','gallery-slider');
       const img=make('img');
