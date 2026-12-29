@@ -377,25 +377,27 @@ nav a:hover,nav a:focus-visible{background:#07172f;color:#f2c94c}
 @media(max-width:760px){#contact .contact-location{padding:18px 14px}#contact .contact-location p{font-size:.96rem}}
 
 
-/* Service photos: show the complete image without cropping embedded text */
+/* Service photos: fill the full photo frame with no blank bands */
 .service-card img.service-photo{
   display:block;
   width:100%;
-  height:auto!important;
-  min-height:0!important;
-  max-height:none!important;
-  aspect-ratio:3/2;
-  object-fit:contain!important;
+  height:220px!important;
+  min-height:220px!important;
+  max-height:220px!important;
+  aspect-ratio:auto;
+  object-fit:cover!important;
   object-position:center;
-  flex:0 0 auto!important;
+  flex:0 0 220px!important;
   background:#f1f4f8;
 }
 @media(max-width:760px){
   .service-card img.service-photo{
     width:100%;
-    height:auto!important;
-    aspect-ratio:3/2;
-    object-fit:contain!important;
+    height:190px!important;
+    min-height:190px!important;
+    max-height:190px!important;
+    object-fit:cover!important;
+    flex:0 0 190px!important;
   }
 }
 
