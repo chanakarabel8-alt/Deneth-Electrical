@@ -401,6 +401,43 @@ nav a:hover,nav a:focus-visible{background:#07172f;color:#f2c94c}
   }
 }
 
+
+/* Other Services: fill image frame and keep every Sinhala/English line readable */
+#other-services .grid{align-items:stretch;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px}
+#other-services .service-card{height:100%;min-width:0;overflow:hidden;border-radius:15px;display:flex;flex-direction:column}
+#other-services .service-card img.service-photo,
+#other-services .service-card .service-photo-placeholder{
+  display:block;width:100%;height:240px;min-height:240px;max-height:240px;
+  flex:0 0 240px;object-fit:cover;object-position:center;background:#e8eef6;
+}
+#other-services .service-card .service-copy{min-width:0;padding:20px 20px 22px}
+#other-services .service-card .service-copy h3{
+  display:block;min-height:0;margin:0 0 12px;overflow:visible;
+  -webkit-line-clamp:unset;-webkit-box-orient:initial;
+  font-family:"Noto Sans Sinhala","Inter",Arial,sans-serif;
+  font-size:1.12rem;line-height:1.85;letter-spacing:0;overflow-wrap:anywhere;
+}
+#other-services .service-card .service-copy>p:not(.service-detail){
+  display:block;min-height:0;margin:0 0 16px;overflow:visible;
+  -webkit-line-clamp:unset;-webkit-box-orient:initial;
+  font-family:"Noto Sans Sinhala","Inter",Arial,sans-serif;
+  font-size:1rem;line-height:2;letter-spacing:0;overflow-wrap:anywhere;
+}
+#other-services .service-card .service-detail{
+  font-family:"Noto Sans Sinhala","Inter",Arial,sans-serif;
+  line-height:2;overflow-wrap:anywhere;
+}
+@media(max-width:760px){
+  #other-services .grid{grid-template-columns:minmax(0,1fr);gap:17px}
+  #other-services .service-card img.service-photo,
+  #other-services .service-card .service-photo-placeholder{
+    height:220px;min-height:220px;max-height:220px;flex-basis:220px;
+  }
+  #other-services .service-card .service-copy{padding:17px}
+  #other-services .service-card .service-copy h3{font-size:1.06rem;line-height:1.9}
+  #other-services .service-card .service-copy>p:not(.service-detail){font-size:.98rem;line-height:2}
+}
+
 </style>
 </head>
 <body>
