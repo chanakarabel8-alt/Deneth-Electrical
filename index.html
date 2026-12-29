@@ -438,6 +438,51 @@ nav a:hover,nav a:focus-visible{background:#07172f;color:#f2c94c}
   #other-services .service-card .service-copy>p:not(.service-detail){font-size:.98rem;line-height:2}
 }
 
+/* Final fix: show the complete Other Services artwork so its lettering is never cropped */
+#other-services .service-card img.service-photo{
+  display:block;
+  width:100%;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  aspect-ratio:auto;
+  flex:0 0 auto!important;
+  object-fit:contain!important;
+  object-position:center;
+  background:transparent;
+}
+#other-services .service-card .service-copy h3{
+  font-family:"Noto Sans Sinhala","Inter",Arial,sans-serif;
+  font-size:1.16rem;
+  font-weight:800;
+  line-height:1.95;
+  min-height:0;
+  display:block;
+  overflow:visible;
+  overflow-wrap:anywhere;
+  -webkit-line-clamp:unset;
+}
+#other-services .service-card .service-copy>p:not(.service-detail){
+  font-family:"Noto Sans Sinhala","Inter",Arial,sans-serif;
+  font-size:1.02rem;
+  line-height:2;
+  min-height:0;
+  display:block;
+  overflow:visible;
+  overflow-wrap:anywhere;
+  -webkit-line-clamp:unset;
+}
+@media(max-width:760px){
+  #other-services .service-card img.service-photo{
+    height:auto!important;
+    min-height:0!important;
+    max-height:none!important;
+    flex-basis:auto!important;
+  }
+  #other-services .service-card .service-copy h3{font-size:1.12rem;line-height:2}
+  #other-services .service-card .service-copy>p:not(.service-detail){font-size:1rem;line-height:2}
+}
+
 </style>
 </head>
 <body>
