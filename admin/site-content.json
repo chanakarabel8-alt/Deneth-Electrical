@@ -4,15 +4,15 @@
     "companyName": "DENETH ELECTRICAL (PVT) LTD.",
     "tagline": "Your Trusted Electrical Partner",
     "registrationNo": "PV 00351465",
-    "serviceAreasSi": "කොළඹ සහ ගාල්ල අවට",
-    "serviceAreasEn": "Colombo & Galle Areas, Sri Lanka",
+    "serviceAreasSi": "නව විදුලි වැඩ: දිවයින පුරා | නඩත්තු සේවා: කොළඹ සහ ගාල්ල අවට",
+    "serviceAreasEn": "New Electrical Work: Islandwide | Maintenance & Repairs: Colombo & Galle Areas",
     "language": [
       "si",
       "en"
     ],
     "seo": {
       "title": "DENETH ELECTRICAL (PVT) LTD | Your Trusted Electrical Partner",
-      "description": "Professional new electrical installations, wiring, CCTV, repairs and maintenance services around Colombo and Galle, Sri Lanka."
+      "description": "Professional new electrical installations and wiring services islandwide, with electrical repairs and maintenance across Colombo and Galle, Sri Lanka."
     }
   },
   "branding": {
@@ -64,11 +64,11 @@
   "hero": {
     "eyebrow": "DENETH ELECTRICAL (PVT) LTD. · Your Trusted Electrical Partner",
     "headingSi": "ඔබේ විදුලි අවශ්‍යතාවලට විශ්වාසනීය විසඳුමක්!",
-    "descriptionSi": "නිවාස සහ ව්‍යාපාරික ස්ථාන සඳහා නව විදුලි ස්ථාපන, Wiring, CCTV, දෝෂ පරීක්ෂා කිරීම සහ නඩත්තු සේවා. Colombo & Galle Areas.",
+    "descriptionSi": "නව නිවාස සහ ගොඩනැගිලි සඳහා විදුලි ස්ථාපන, Wiring, CCTV සහ අනෙකුත් නව විදුලි වැඩ දිවයින පුරා. විදුලි දෝෂ පරීක්ෂා කිරීම, අලුත්වැඩියා සහ නඩත්තු සේවා කොළඹ සහ ගාල්ල අවට.",
     "primaryButtonSi": "දැන් අමතන්න",
     "secondaryButtonSi": "WhatsApp පණිවිඩයක්",
     "headingEn": "Reliable Solutions for All Your Electrical Needs!",
-    "descriptionEn": "Professional electrical services for homes and businesses, including new electrical installations, house wiring, electrical modifications, CCTV installations, fault inspections, repairs and maintenance services across Colombo and Galle.",
+    "descriptionEn": "New electrical installations, house wiring, CCTV and other new electrical work available islandwide. Electrical fault finding, repairs and maintenance services available across Colombo and Galle.",
     "primaryButtonEn": "Call Now",
     "secondaryButtonEn": "Send a WhatsApp Message"
   },
@@ -78,32 +78,32 @@
       "enabled": true,
       "titleSi": "නිවාස විදුලි වැඩ",
       "titleEn": "Electrical Work",
-      "descriptionSi": "නිවාස විදුලි පද්ධති, Wiring, Lighting සහ Electrical Panel සේවා.",
-      "descriptionEn": "Professional electrical work for new homes and buildings, including house wiring, lighting installations, electrical panels and electrical modifications."
+      "descriptionSi": "නව නිවාස සහ ගොඩනැගිලි සඳහා විදුලි Wiring, Lighting සහ Electrical Panel ඇතුළු නව විදුලි වැඩ දිවයින පුරා.",
+      "descriptionEn": "New electrical work for houses and buildings, including wiring, lighting and electrical panel installations, available islandwide."
     },
     {
       "id": "services",
       "enabled": true,
-      "titleSi": "නව විදුලි වැඩ",
-      "titleEn": "New Electrical Work",
-      "descriptionSi": "නව ස්ථාපන, නිවාස Wiring සහ ව්‍යාපාරික විදුලි වැඩ සඳහා වෘත්තීය සේවාව.",
-      "descriptionEn": "Professional new electrical installations for homes, businesses and institutions, including wiring, lighting, electrical modifications and panel installations."
+      "titleSi": "දිවයින පුරා නව විදුලි වැඩ",
+      "titleEn": "New Electrical Work – Islandwide",
+      "descriptionSi": "ශ්‍රී ලංකාව පුරා නව නිවාස, ගොඩනැගිලි සහ ව්‍යාපාරික ස්ථාන සඳහා නව විදුලි ස්ථාපන සේවා.",
+      "descriptionEn": "Professional new electrical installations for homes, buildings and businesses throughout Sri Lanka."
     },
     {
       "id": "maintenance",
       "enabled": true,
-      "titleSi": "විදුලි නඩත්තු සේවා",
-      "titleEn": "Electrical Maintenance Services",
-      "descriptionSi": "ආරක්ෂිත සහ විශ්වාසනීය ක්‍රියාකාරිත්වය පවත්වා ගැනීමට නඩත්තු හා අලුත්වැඩියා සේවා.",
-      "descriptionEn": "Professional electrical services and maintenance solutions designed to ensure safety, reliability and efficient operation of your electrical systems."
+      "titleSi": "කොළඹ සහ ගාල්ල අවට විදුලි නඩත්තු සේවා",
+      "titleEn": "Electrical Maintenance & Repairs – Colombo & Galle",
+      "descriptionSi": "කොළඹ සහ ගාල්ල අවට ප්‍රදේශවල විදුලි දෝෂ පරීක්ෂා කිරීම, අලුත්වැඩියා සහ නඩත්තු සේවා.",
+      "descriptionEn": "Electrical fault finding, repairs and maintenance services across Colombo and Galle areas."
     },
     {
       "id": "other-services",
       "enabled": true,
       "titleSi": "අපගේ අනෙකුත් සේවා",
       "titleEn": "Our Other Services",
-      "descriptionSi": "අවශ්‍යතාවය අනුව ලබාගත හැකි අමතර නඩත්තු සේවා.",
-      "descriptionEn": "Additional maintenance services to support the safety, performance and long-term reliability of your electrical systems."
+      "descriptionSi": "කොළඹ සහ ගාල්ල අවට ලබාගත හැකි අමතර විදුලි පරීක්ෂණ සහ නඩත්තු සේවා.",
+      "descriptionEn": "Additional electrical inspection and maintenance services available across Colombo and Galle areas."
     },
     {
       "id": "gallery",
@@ -253,8 +253,8 @@
     ]
   },
   "about": {
-    "descriptionSi": "ඔබගේ නිවසේ හෝ ව්‍යාපාරික ස්ථානයේ විදුලි දෝෂයක්, අලුත්වැඩියාවක් හෝ නව ස්ථාපනයක් අවශ්‍ය වූ විට අප අමතන්න. ආරක්ෂාව, ගුණාත්මකභාවය සහ පාරිභෝගික තෘප්තිය අපගේ ප්‍රමුඛතාවයයි.",
-    "descriptionEn": "DENETH ELECTRICAL (PVT) LTD. is your trusted electrical partner, providing reliable and professional electrical solutions for residential and commercial properties. Our services include new electrical installations, house wiring, electrical modifications, CCTV systems, fault finding, repairs and maintenance. We are committed to quality workmanship, safety and customer satisfaction across Colombo and Galle."
+    "descriptionSi": "DENETH ELECTRICAL (PVT) LTD. ආයතනය ලෙස අපි ආරක්ෂාව, උසස් තත්ත්වයේ වැඩ නිමාව සහ පාරිභෝගික තෘප්තිය ප්‍රමුඛ කරගනිමින් සේවා සපයන්නෙමු. නව විදුලි ස්ථාපන සහ ව්‍යාපෘති සඳහා දිවයින පුරාත්, විදුලි අලුත්වැඩියා සහ නඩත්තු සේවා සඳහා කොළඹ සහ ගාල්ල අවටත් අපගේ සේවාවන් ලබා දෙන්නෙමු.",
+    "descriptionEn": "DENETH ELECTRICAL (PVT) LTD. provides dependable electrical solutions with a strong commitment to safety, quality workmanship and customer satisfaction. New electrical installations and projects are available islandwide, while electrical repairs and maintenance services are available across Colombo and Galle."
   },
   "promise": {
     "headingSi": "ඔබේ ආරක්ෂාව අපේ වගකීමයි!",
