@@ -64,11 +64,11 @@
   "hero": {
     "eyebrow": "DENETH ELECTRICAL (PVT) LTD. · Your Trusted Electrical Partner",
     "headingSi": "ඔබේ විදුලි අවශ්‍යතාවලට විශ්වාසනීය විසඳුමක්!",
-    "descriptionSi": "නව නිවාස සහ ගොඩනැගිලි සඳහා විදුලි ස්ථාපන, Wiring, CCTV සහ අනෙකුත් නව විදුලි වැඩ දිවයින පුරා. විදුලි දෝෂ පරීක්ෂා කිරීම, අලුත්වැඩියා සහ නඩත්තු සේවා කොළඹ සහ ගාල්ල අවට.",
+    "descriptionSi": "නව නිවාස සහ ගොඩනැගිලි සඳහා විදුලි ස්ථාපන, Wiring, CCTV සහ අනෙකුත් නව විදුලි වැඩ දිවයින පුරා සිදු කරනු ලැබේ.",
     "primaryButtonSi": "දැන් අමතන්න",
     "secondaryButtonSi": "WhatsApp පණිවිඩයක්",
     "headingEn": "Reliable Solutions for All Your Electrical Needs!",
-    "descriptionEn": "New electrical installations, house wiring, CCTV and other new electrical work available islandwide. Electrical fault finding, repairs and maintenance services available across Colombo and Galle.",
+    "descriptionEn": "New electrical installations, house wiring, CCTV and other new electrical work available islandwide.",
     "primaryButtonEn": "Call Now",
     "secondaryButtonEn": "Send a WhatsApp Message"
   },
@@ -118,8 +118,8 @@
       "enabled": true,
       "titleSi": "DENETH ELECTRICAL ගැන",
       "titleEn": "About Us",
-      "descriptionSi": "DENETH ELECTRICAL (PVT) LTD. ආයතනය ලෙස අපි ආරක්ෂාව, උසස් තත්ත්වයේ වැඩ නිමාව සහ පාරිභෝගික තෘප්තිය ප්‍රමුඛ කරගනිමින් විශ්වාසනීය විදුලි සේවා සපයන්නෙමු. කොළඹ සහ ගාල්ල අවට නිවාස හා ව්‍යාපාරික පාරිභෝගිකයන් සඳහා අපගේ සේවාවන් ලබා දෙන්නෙමු.",
-      "descriptionEn": "At DENETH ELECTRICAL (PVT) LTD., we provide dependable electrical solutions with a strong commitment to safety, quality workmanship and customer satisfaction. We proudly serve residential and commercial customers across Colombo and Galle."
+      "descriptionSi": "DENETH ELECTRICAL (PVT) LTD. ආයතනය ලෙස අපි ආරක්ෂාව, උසස් තත්ත්වයේ වැඩ නිමාව සහ පාරිභෝගික තෘප්තිය ප්‍රමුඛ කරගනිමින් විශ්වාසනීය විදුලි සේවා සපයන්නෙමු. නව විදුලි ස්ථාපන සහ ව්‍යාපෘති සඳහා දිවයින පුරා සේවා සපයන්නෙමු.",
+      "descriptionEn": "At DENETH ELECTRICAL (PVT) LTD., we provide dependable electrical solutions with a strong commitment to safety, quality workmanship and customer satisfaction. New electrical installations and projects are available islandwide."
     },
     {
       "id": "whatsapp-qr",
